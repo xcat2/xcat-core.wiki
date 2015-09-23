@@ -68,3 +68,5 @@
 ## Key Bug fixes
 
 ## Restrictions and Known Problems
+
+* Issue #71: The package util-linux cannot be upgraded to latest version in Ubuntu 14.04.3 diskless system. The root cause was the dependency of this package has been changed. Work around: Run the 'apt-get dist-upgrade' by yourself after chroot to the rootimage.
