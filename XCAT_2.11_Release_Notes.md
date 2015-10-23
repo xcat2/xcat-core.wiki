@@ -31,6 +31,14 @@
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
 
+* OpenPower Servers
+  * NeuCloud OpenPOWER
+  * ZoomNet RedPower
+  * Basic Hardware Control
+  * Diskful OS Deployment
+
+### New Features
+
 * Add xCAT Troubleshooting Log
   * Log output of each xcat command execution in "/var/log/xcat/commands.log"
   * Add more debug messages for xcatd
