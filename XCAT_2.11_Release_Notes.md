@@ -1,6 +1,6 @@
 ## New Functions and Changes in Behavior
 ### New OS Support
-* RHEL 7.2
+* RHEL 7.2 LE
   * Diskful / Diskless OS deployment
   * Install CUDA for NVidia GPU
   * Install driver and do config for Mellanox Infiniband adapter
@@ -11,12 +11,12 @@
 
 * PowerKVM 3.1
   * Diskful PowerKVM 3.1 deployment
-  * KVM virtual machine management
+  * KVM virtual machine management (N/A)
 
 ### New Hardware Support
 * Firestone support (GCA, GTA)
   * Hardware Discovery / Hardware Control
-  * Firmware Update (?)
+  * Firmware Update (N/A)
   * Diskful / Diskless OS deployment for RHEL 7.2
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -26,7 +26,7 @@
 
 * Habanero support
   * Hardware discovery / Hardware control
-  * Firmware update (?)
+  * Firmware update (N/A)
   * Diskful / Diskless OS deployment for RHEL 7.2
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -34,10 +34,20 @@
 * OpenPower Servers
   * NeuCloud OpenPOWER
   * ZoomNet RedPower
-  * Basic Hardware Control
-  * Diskful OS Deployment
+  * Basic Hardware Control (rpower, rcons)
+  * Diskful OS Deployment (Ubuntu/PowerKVM)
 
 ### New Features
+* Nvidia GPU Support for OpenPower
+  * Support to install CUDA for diskful and diskless
+
+* Infiniband Support for OpenPower
+  * Implemented a new OFED install script mlnxofed_ib_install.v2
+  * Support to install OFED for diskful and diskless
+
+* xCAT KIT Support for OpenPower
+  * Support the KIT framework for OpenPower Server
+  * Has HPC software stack supported in KIT for OpenPower Server 
 
 * Add xCAT Troubleshooting Log
   * Log output of each xcat command execution in "/var/log/xcat/commands.log"
@@ -45,7 +55,7 @@
   * Add more verbose and debug messages for commands nodeset and makedhcp
 
 * xCAT Log Classification
-  * Separate the log xcat from system log to a separated log file 	/var/log/xcat/cluster.log
+  * Separate the log xcat from system log to a separated log file /var/log/xcat/cluster.log
   * Support the log rotation
 
 * RAID Configuration for Power Server
