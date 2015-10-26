@@ -2,12 +2,12 @@
 ### New Operating System Support
 * RHEL 7.2 LE
   * Diskful / Diskless OS deployment
-  * Install CUDA for NVidia GPU
+  * Install CUDA for NVIDIA GPUs
   * Install driver and do config for Mellanox Infiniband adapter
 
 * Ubuntu 14.04.03
   * Diskful / Diskless OS deployment
-  * Nvidia GPU / Mellanox IB support
+  * NVIDIA GPUs / Mellanox IB support
 
 * PowerKVM 3.1
   * Diskful PowerKVM 3.1 deployment
@@ -20,7 +20,7 @@
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
-  * NVidia GPU 
+  * NVIDIA GPU 
   * Mellanox Infiniband adapter
   * HPC kit support
 
