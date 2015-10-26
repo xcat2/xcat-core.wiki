@@ -5,7 +5,7 @@
   * Install CUDA for NVidia GPU
   * Install driver and do config for Mellanox Infiniband adapter
 
-* Ubuntu 14.04.03 diskless/diskful
+* Ubuntu 14.04.03
   * Diskful / Diskless OS deployment
   * Nvidia GPU / Mellanox IB support
 
@@ -14,20 +14,20 @@
   * KVM virtual machine management (N/A)
 
 ### New Hardware Support
-* Firestone support (GCA, GTA)
+* IBM Power Systems S822LC support ~~(GCA/GTA)~~
   * Hardware Discovery / Hardware Control
   * Firmware Update (N/A)
-  * Diskful / Diskless OS deployment for RHEL 7.2
+  * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
   * NVidia GPU 
   * Mellanox Infiniband adapter
   * HPC kit support
 
-* Habanero support
+* IBM Power Systems S812LC support
   * Hardware discovery / Hardware control
   * Firmware update (N/A)
-  * Diskful / Diskless OS deployment for RHEL 7.2
+  * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
 
@@ -38,11 +38,11 @@
   * Diskful OS Deployment (Ubuntu/PowerKVM)
 
 ### New Features
-* Nvidia GPU Support for OpenPower
-  * Support to install CUDA for diskful and diskless
+* NVIDIA GPU Support for OpenPower
+  * Support to install CUDA toolkit for diskful and diskless systems
 
 * Infiniband Support for OpenPower
-  * Implemented a new OFED install script mlnxofed_ib_install.v2
+  * Implemented a new OFED install script: ``mlnxofed_ib_install.v2``
   * Support to install OFED for diskful and diskless
 
 * xCAT KIT Support for OpenPower
@@ -50,7 +50,7 @@
   * Has HPC software stack supported in KIT for OpenPower Server 
 
 * Add xCAT Troubleshooting Log
-  * Log output of each xcat command execution in "/var/log/xcat/commands.log"
+  * Log output of each xCAT command execution in "/var/log/xcat/commands.log"
   * Add more debug messages for xcatd
   * Add more verbose and debug messages for commands nodeset and makedhcp
 
@@ -60,14 +60,14 @@
 
 * RAID Configuration for Power Server
   * Discover all the RAID devices and disks which can be used to create raid array
-  * Add a genesis runcmd ‘raidconfig’ to configure the raid array for power server which bases on the ‘iprconfig’
+  * Add a genesis runcmd ``raidconfig`` to configure the raid array for power server which is based on ``iprconfig``
 
-* Accelerate the genimage Command
-  Support to use 'pigz' to accelerate the process to perform genimage command
+* Accelerate the genimage process
+  * Support to use ``pigz`` to accelerate the process of creating diskless images
 
-* Add bmcdiscovery Command
-  * Discover the BMCs in a specified ip range
-  * Support to define the discovered BMC to a xcat node
+* Add ``bmcdiscovery`` Command
+  * Discover the BMCs in a specified IP range
+  * Support to define the discovered BMC to a xCAT node
 
 * Enhance the xcatdebugmode
   * Output more debug message in the syslog of MN
@@ -87,4 +87,4 @@
 
 ## Restrictions and Known Problems
 
-* Issue #71: The package util-linux cannot be upgraded to latest version in Ubuntu 14.04.3 diskless system. The root cause was the dependency of this package has been changed. Work around: Run the 'apt-get dist-upgrade' by yourself after chroot to the rootimage.
+* [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. **Work around**: Run the ``apt-get dist-upgrade`` by yourself after doing a ``chroot`` into the ``rootimgdir``.
