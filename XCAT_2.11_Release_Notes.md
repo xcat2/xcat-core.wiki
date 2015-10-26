@@ -1,5 +1,5 @@
 ## New Functions and Changes in Behavior
-### New OS Support
+### New Operating System Support
 * RHEL 7.2 LE
   * Diskful / Diskless OS deployment
   * Install CUDA for NVidia GPU
