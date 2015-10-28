@@ -15,12 +15,24 @@ Planning Outputs
 
   1). **getadapters** --> a new xcat command coded by perl ::
 
-        usage :  getadapters noderange [-f]
+        usage :  getadapters <noderange> [-f]
         -h   Display usage message.
         -f   Force to rerun the whole network adapter's information scanning process by genesis, 
              not get information from adapters.info file already existed.
 
+  Output :
 
+  index,  consistent_name,      mac,                 location,              remark                             
+    "1","eno1","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1c.0/0000:06:00.0","" 
+  
+    "2","enp6s0f1","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1c.0/0000:06:00.1",""
+
+    "3","enp0s26u1u5u5","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1a.0/usb1/1-1/1-1.5/1-1.5.5/1-1.5.5:1.0",""
+
+    "4","","","20:00.0","Mellanox Technologies MT27500 Family"
+
+    **[Note]** sometime, there are some network adapter without drivers, just like the 4th item shown above, getadapter will provide limited information.
+   
 2. Invisible files for user but need to implement:
 
   1). **getadapter.sh**  --> a new shell script located in genesis. used to scan network adapter's information
@@ -91,4 +103,6 @@ Rhels 7 provides methods to calculate consistent network device name. ``udevadm`
   
 Limitation
 ----------
-Up to now, we just know Rhels 7 support this technology, we are not sure it could be used for SLES and Ubunut, we could do it for rhels7 first and keep investigation.
+* Up to now, we just know Rhels 7 support this technology, we are not sure it could be used for SLES and Ubunut, we do it for rhels7 first and keep investigation for the rest platform.
+
+* Due to using genesis, so when using getadapter command, it will result in target node reboot.
