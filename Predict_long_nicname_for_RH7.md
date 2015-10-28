@@ -21,20 +21,40 @@ Planning Outputs
 
   1). **getadapters** --> a new xcat command coded by perl 
 
-        usage :  getadapters <node> [-f]
+        usage :  getadapters <noderange> [-f]
         -h   Display usage message.
         -f   Force to rerun the whole network adapter's information scanning process by genesis, 
-             not get information from adapters.info file already existed.
+             not get information from DB already existed.
 
-        Output
+        Output :
 
-        index,  consistent_name,      mac,       location,      remark                             
-        "1","eno1","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1c.0/0000:06:00.0","" 
-        "2","enp6s0f1","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1c.0/0000:06:00.1",""
-        "3","enp0s26u1u5u5","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1a.0/usb1/1-1/1-1.5/1-1.5.5/1-1.5.5:1.0",""
-        "4","","","20:00.0","Mellanox Technologies MT27500 Family"
+        node1:1:mac=3440b5b95c9e|pci=/pci0000:00/0000:00:1c.0/0000:06:00.0|prdn=eno1,enp6s0f0,enx3440b5b95c9e
 
-    **[Note]** sometime, there are some network adapter without drivers, just like the 4th item shown above, getadapter will provide limited information.
+        node1:2:mac=3440b5b98b58|pci=/pci0000:00/0000:00:1c.0/0000:06:00.1|prdn=enp6s0f1,enx3440b5b98b58
+
+        node1:3:mac=3640b5b95ca3|pci=/pci0000:00/0000:00:1a.0/usb1/1-1/1-1.5/1-1.5.5/1-1.5.5:1.0|prdn=enp0s26u1u5u5,enx3640b5b95ca3
+
+        node1:4:pci=20:00.0|othinfo=Mellanox Technologies MT27500 Family
+
+        node2:1:mac=112233445566|pci=/pci0000:00/0000:00:1c.0/0000:06:00.0|prdn=eno1,enp6s0f0,enx112233445566
+  
+        ........
+
+    **[Note]** 
+
+    a). getadapter will create one entry for every adapter of every node
+
+    b). Every entry starts at node name, following by a index. if a node have 4 network adapters, the index will be 1-4
+
+    c). Every entry will contain such information
+
+  **mac**: the mac address
+
+  **pci**: the pci location
+
+  **prdn**: all predictable names calculated by redhat depending on each scheme, the first one is the final hit name in running operating system. customer can use any name in this predictable name list to config their network, but one thing need to be mentioned, xCAT won't change the nic name in final running operating system. for example, like the first line of above sample output, one nic of node1 has 3 predictable names, they are eno1,enp6s0f0,enx3440b5b95c9e. you can use enp6s0f0 as attribute of 'confignic' to set ip addr. xCAT will assign the ip to the correct physical adapter, but won't set name enp6s0f0 as this adapter's final name. that means after setting ip address, this adapter maybe still be name eno1 by redhat. maybe one day xcat support customizing nic name, but now.
+
+  **othinfo**: sometime, there are some network adapter without drivers, just like the 4th item shown above, getadapter will provide limited information. such unclassified message will be save here.
    
 2. Invisible files for user but need to implement:
 
