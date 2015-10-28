@@ -9,6 +9,10 @@
   * Diskful / Diskless OS deployment
   * NVIDIA GPUs / Mellanox IB support
 
+* Ubuntu 15.10
+  * Diskful OS deployment
+  * OpenPower, x86_64
+
 * PowerKVM 3.1
   * Diskful PowerKVM 3.1 deployment
   * KVM virtual machine management (N/A)
