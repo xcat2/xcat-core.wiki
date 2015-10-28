@@ -8,6 +8,12 @@ Traditionally, network interfaces in Linux are enumerated as eth[0123…], but t
 
 xCAT plans to provide a tool or solution to help customer to get a consistent and predictable network device name before provision or network configuration.
 
+Limitation
+----------
+* Up to now, we just know Rhels 7 support this technology, we are not sure it could be used for SLES and Ubunut, we do it for rhels7 **first** and keep investigation for the rest platforms.
+
+* Due to using genesis, so when using getadapter command, it will result in target node reboot.
+
 Planning Outputs
 ----------------
 
@@ -98,8 +104,4 @@ Rhels 7 provides methods to calculate consistent network device name. ``udevadm`
     E: ID_NET_NAME_PATH=enp0s26u1u5u5
  
   
-Limitation
-----------
-* Up to now, we just know Rhels 7 support this technology, we are not sure it could be used for SLES and Ubunut, we do it for rhels7 first and keep investigation for the rest platform.
 
-* Due to using genesis, so when using getadapter command, it will result in target node reboot.
