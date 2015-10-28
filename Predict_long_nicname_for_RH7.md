@@ -42,17 +42,17 @@ Planning Outputs
 
     **[Note]** 
 
-    a). getadapter will create one entry for every adapter of every node
+    a). getadapter will create one entry for each adapter of each node
 
     b). Every entry starts at node name, following by a index. if a node have 4 network adapters, the index will be 1-4
 
-    c). Every entry will contain such information
+    c). each entry will contain such information
 
-  **mac**: the mac address
+  **mac**: the mac address info 
 
-  **pci**: the pci location
+  **pci**: the pci location info
 
-  **prdn**: all predictable names calculated by redhat depending on each scheme, the first one is the final hit name in running operating system. customer can use any name in this predictable name list to config their network, but one thing need to be mentioned, xCAT won't change the nic name in final running operating system. for example, like the first line of above sample output, one nic of node1 has 3 predictable names, they are eno1,enp6s0f0,enx3440b5b95c9e. you can use enp6s0f0 as attribute of 'confignic' to set ip addr. xCAT will assign the ip to the correct physical adapter, but won't set name enp6s0f0 as this adapter's final name. that means after setting ip address, this adapter maybe still be name eno1 by redhat. maybe one day xcat support customizing nic name, but now.
+  **prdn**: all predictable names calculated by redhat depending on each scheme, the first one is the final hit name in running operating system. customer can use any name in this predictable name list to config their network, but one thing need to be mentioned, xCAT won't change the nic name in final running operating system. for example, like the first line of above sample output, one nic of node1 has 3 predictable names, they are eno1,enp6s0f0,enx3440b5b95c9e. you can use enp6s0f0 as attribute of 'confignic' to set ip addr. xCAT will assign the ip to the correct physical adapter, but won't set name enp6s0f0 as this adapter's final name. that means after setting ip address, this adapter maybe still be named eno1 by redhat. maybe one day xcat support customizing nic name, but now. so xCAT recommends to use the first name
 
   **othinfo**: sometime, there are some network adapter without drivers, just like the 4th item shown above, getadapter will provide limited information. such unclassified message will be save here.
    
@@ -64,13 +64,13 @@ Planning Outputs
 
   3). **getadapter.pm**  --> a new xcat plugin file. used to handle **getadapters** and **findadapter** commands.
 
-  4). **adapters.info**  --> a text file located under ``/var/lib/xcat/``. used to save network adapters information.
+  4). **adapters<nodename>.info**  -->  text files located under ``/var/lib/xcat/``. used to save network adapters information.
   
   
 Code Logic and Process
 ----------------------
 
-**getadapter.sh can be triggered by discovery process ahead. if it did, ``adapters.info`` existed before below steps**
+**getadapter.sh can be triggered by discovery process ahead. if it did, ``adapters<nodename>.info`` existed before below steps**
 
 **getadapters.pl**
    1. collect and format user input then send to xcatd
@@ -87,17 +87,17 @@ Code Logic and Process
 
      1). check if there is ``-f`` option, if yes to step 4, if no to step 2.
 
-     2). check if there already was a ``/var/lib/xcat/adapters.info``, if yes to step 3, if no to step 5.
+     2). check if there already was a ``/var/lib/xcat/adapters<nodename>.info``, if yes to step 3, if no to step 5.
  
-     3). read out the information from ``/var/lib/xcat/adapters.info``, format a successful response include the network information. then skip to 8.
+     3). read out the information from ``/var/lib/xcat/adapters<nodename>.info``, format a successful response include the network information. then skip to 8.
 
-     4). mv ``/var/lib/xcat/adapters.info`` to ``/var/lib/xcat/adapters.bak`` if ``/var/lib/xcat/adapters.info``existed.
+     4). mv ``/var/lib/xcat/adapters<nodename>.info`` to ``/var/lib/xcat/adapters<nodename>.bak`` if ``/var/lib/xcat/adapters<nodename>.info``existed.
 
      5). issue ``nodeset noderange runcmd="getadapter"`` to xcatd
 
-     6). check if ``/var/lib/xcat/adapters.info`` shows up in loop? if true, break to step 7. if false, sleep a while and check again. if 20 minutes later, ``/var/lib/xcat/adapters.info`` still doesn't show up. mv  ``/var/lib/xcat/adapters.bak`` back to ``/var/lib/xcat/adapters.info``, then format a error response include old network info then skip to 8.
+     6). check if all ``/var/lib/xcat/adapters<nodename>.info`` shows up in loop? if true, break to step 7. if false, sleep a while and check again. if 20 minutes later, there are ``/var/lib/xcat/adapters<nodename>.info`` still doesn't show up. mv these missed ``/var/lib/xcat/adapters<nodename>.bak`` back to ``/var/lib/xcat/adapters<nodename>.info``, then format a error response include network info already collected then skip to 8.
 
-     7). read ``/var/lib/xcat/adapters.info``, format a successful response include the latest network info.
+     7). read ``/var/lib/xcat/adapters<nodename>.info``, format a successful response include the latest network info.
 
      8). send response to xcatd.
 
@@ -105,7 +105,7 @@ Code Logic and Process
 
      1). parse request 
 
-     2). extract all network adapters information then save these to ``/var/lib/xcat/adapters.info``
+     2). extract all network adapters information then save these to ``/var/lib/xcat/adapters<nodename>.info``
 
 Related key technology
 ----------------------
