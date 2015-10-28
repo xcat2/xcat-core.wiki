@@ -3,11 +3,12 @@
 * RHEL 7.2 LE
   * Diskful / Diskless OS deployment
   * Install CUDA for NVIDIA GPUs
-  * Install driver and do config for Mellanox Infiniband adapter
+  * Install Drivers and Configure Mellanox Infiniband adapters
 
 * Ubuntu 14.04.03
   * Diskful / Diskless OS deployment
-  * NVIDIA GPUs / Mellanox IB support
+  * Install CUDA for NVIDIA GPUs
+  * Install Drivers and Configure Mellanox Infiniband adapters
 
 * Ubuntu 15.10
   * Diskful OS deployment
@@ -18,9 +19,9 @@
   * KVM virtual machine management (N/A)
 
 ### New Hardware Support
-* IBM Power Systems S822LC support ~~(GCA/GTA)~~
+* IBM Power Systems S822LC support (GCA/GTA)
   * Hardware Discovery / Hardware Control
-  * Firmware Update (N/A)
+  * Firmware Update (**Not Available for ESP**)
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -30,7 +31,7 @@
 
 * IBM Power Systems S812LC support
   * Hardware discovery / Hardware control
-  * Firmware update (N/A)
+  * Firmware update (**Not Available for ESP**)
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
