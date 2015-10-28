@@ -13,16 +13,16 @@ Planning Outputs
 
 1. User interface:
 
-  1). **getadapters** --> a new xcat command coded by perl ::
+  1). **getadapters** --> a new xcat command coded by perl 
 
         usage :  getadapters <noderange> [-f]
         -h   Display usage message.
         -f   Force to rerun the whole network adapter's information scanning process by genesis, 
              not get information from adapters.info file already existed.
 
-  Output :
+  Output
 
-  index,  consistent_name,      mac,                 location,              remark                             
+    index,  consistent_name,      mac,       location,      remark                             
     "1","eno1","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1c.0/0000:06:00.0","" 
   
     "2","enp6s0f1","xx:xx:xx:xx:xx:xx","/pci0000:00/0000:00:1c.0/0000:06:00.1",""
