@@ -43,58 +43,57 @@
   * Diskful OS Deployment (Ubuntu/PowerKVM)
 
 ### New Features
-* NVIDIA GPU Support for OpenPower [doc](https://xcat-docs.readthedocs.org/en/latest/advanced/gpu/index.html)
-  * Support to install CUDA toolkit for diskful and diskless systems
+* NVIDIA GPU Support for OpenPower [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/gpu/index.html)]
+  * Support installing CUDA Toolkit for diskful and diskless systems
 
-* Infiniband Support for OpenPower [doc](https://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)
+* Infiniband Support for OpenPower [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
   * Implemented a new OFED install script: ``mlnxofed_ib_install.v2``
-  * Support to install OFED for diskful and diskless
+  * Support installing Mellanox OFED drivers for diskful and diskless
 
-* xCAT KIT Support for OpenPower [doc](https://xcat-docs.readthedocs.org/en/latest/advanced/kit/index.html)
+* xCAT KIT Support for OpenPower [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/kit/index.html)]
   * Support the KIT framework for OpenPower Server
-  * Has HPC software stack supported in KIT for OpenPower Server 
+  * HPC software stack supported using KIT for OpenPower Server 
 
 * Add xCAT Troubleshooting Log
-  * Log output of each xCAT command execution in "/var/log/xcat/commands.log"
+  * Log output of each xCAT command execution in ``/var/log/xcat/commands.log``
   * Add more debug messages for xcatd
   * Add more verbose and debug messages for commands nodeset and makedhcp
 
 * xCAT Log Classification
-  * Separate the log xcat from system log to a separated log file /var/log/xcat/cluster.log
-  * Support the log rotation
+  * Separate the log xcat from system log to a separated log file ``/var/log/xcat/cluster.log``
+  * Support log rotation
 
-* RAID Configuration for Power Server [doc](https://xcat-docs.readthedocs.org/en/latest/advanced/raid/index.html)
+* RAID Configuration for Power Server [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/raid/index.html)]
   * Discover all the RAID devices and disks which can be used to create raid array
   * Add a genesis runcmd ``raidconfig`` to configure the raid array for power server which is based on ``iprconfig``
 
 * Accelerate the genimage process
   * Support to use ``pigz`` to accelerate the process of creating diskless images
 
-* Add ``bmcdiscovery`` Command [man page](https://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/bmcdiscover.1.html)
+* Add ``bmcdiscover`` Command [[manpage](https://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/bmcdiscover.1.html)]
   * Discover the BMCs in a specified IP range
   * Support to define the discovered BMC to a xCAT node
 
 * Enhance the xcatdebugmode
-  * Output more debug message in the syslog of MN
-  * Output more debug message in the console of compute node
+  * Output more debug message in the syslog of Management Node
+  * Output more debug message in the console of Compute Node
   * Output more debug message for bootloader grub2
 
-## New xCAT User Guide
-  xCAT Refined the entire document in [New xCAT Doc](https://xcat-docs.readthedocs.org). You are recommended to use this new doc. The original document in Sourceforge can only be a reference.
+## New xCAT USer/Admin Documentation
 
-## Download ESP Build
+  xCAT team has refined the entire documentation and is now hosted at https://xcat-docs.readthedocs.org.  Please use the new documentation and open any issues on GitHub.  The original documentation is left around on SourceForge as a reference. 
+
+## Download Early Ship Program (ESP) Build
 
 * xcat-core 
 
-  [xcat-core - RH/SLES](http://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
-
-  [xcat-core - Ubuntu](http://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
+  [xcat-core-2.11-snap-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
+  [xcat-core-2.11-debs-snap-ESP.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
 
 * xcat-dep 
 
-  [xcat-dep - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
- 
-  [xcat-dep - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
+  [xcat-dep-2.11-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
+  [xcat-dep-ubuntu-2.11-ESP.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
 
 
 ## Test Environment
@@ -104,18 +103,19 @@
 [xcat-dep - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-201510220845.tar.bz)
 
 ###Operating Systems which have been verified:
-* RHELS 7.2
 
+* RHEL 7.2 LE
 * Ubuntu 14.04.03
 
 ###Hardware Platform which have been verified:  
+
 * IBM Power Systems S822LC 
 
 ## Restrictions and Known Problems
 
-* Since the rh7.2 has not be released, xCAT cannot predict its iso ID. You must use **-n** when run the copycds command to copy the install repository.
+* Since the RHEL 7.2 has not yet been GA, xCAT does not have the GA level ISO identifier.  You must use **-n** when run the copycds command to copy the install repository.
 ~~~~
-    copycds <rh7.2.iso> -n rhels7.2
+    copycds <rhels7.2..iso> -n rhels7.2
 ~~~~
 
 * [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. **Work around**: Run the ``apt-get dist-upgrade`` by yourself after doing a ``chroot`` into the ``rootimgdir``.
