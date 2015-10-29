@@ -92,20 +92,23 @@
 
 * xcat-dep 
 
-  [xcat-core - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
+  [xcat-dep - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
  
-  [xcat-core - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
+  [xcat-dep - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
 
 
 ## Test Environment
 ###xCAT dependency package verified with this xCAT release: 
+[xcat-dep - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-201510220842.tar.bz2)
+
+[xcat-dep - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-201510220845.tar.bz)
 
 ### Operating Systems which have been verified:
-
+◦RHELS 7.2
+◦Ubuntu 14.04.03
 
 ### Hardware Platform which have been verified:  
-
-
+◦IBM Power Systems S822LC 
 
 ## Restrictions and Known Problems
 
