@@ -113,19 +113,30 @@
 
 ## Restrictions and Known Problems
 
-* Since the RHEL 7.2 has not yet been GA, xCAT does not have the GA level ISO identifier.  You must use **-n** when run the copycds command to copy the install repository.
-~~~~
-    copycds <rhels7.2..iso> -n rhels7.2
-~~~~
+* RHEL 7.2 LE is not yet GA so xCAT does not have the GA ISO identifier to add to ``copycds``.
 
-* [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. **Work around**: Run the ``apt-get dist-upgrade`` by yourself after doing a ``chroot`` into the ``rootimgdir``.
+  **Work around**:  Use the ``-n`` option to specify the name when running ``copycds``: 
 
-* [Issue #274](https://github.com/xcat2/xcat-core/issues/274): rh7.2 diskless image cannot be booted up. The work around is to disable (or blacklist) the driver "nvidiafb" with the following command:
+   ```
+    # copycds -n rhels7.2 <path_to_iso_file>.iso 
+   ```
 
-```
-    # chdef c910f05c33 -p addkcmdline="modprobe.blacklist=nvidiafb"
-```
+* [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. 
 
-* [Issue 236](https://github.com/xcat2/xcat-core/issues/236): The functionality that using **rspconfig** command to set IP address of BMC for S822LC does not work. The work around is to recycle the server after the IP change with **rspconfig** command.
+  **Work around**: Run the ``apt-get dist-upgrade`` by yourself after doing a ``chroot`` into the ``rootimgdir``.
 
-* [Issue 233](https://github.com/xcat2/xcat-core/issues/233) and [Issue 234](https://github.com/xcat2/xcat-core/issues/234): There are some output messages for **rinv** and **rvitals** commands need be corrected.
+* [Issue #274](https://github.com/xcat2/xcat-core/issues/274): RHEL 7.2 diskless image cannot be booted up. 
+  
+  **Work around**: disable (or blacklist) the ``nvidiafb`` driver by adding to the modprobe.blacklist:
+
+   ```
+    # chdef <noderange> -p addkcmdline="modprobe.blacklist=nvidiafb"
+   ```
+
+* [Issue #236](https://github.com/xcat2/xcat-core/issues/236): The function to set the IP address of the BMC using the ``rspconfig`` for IBM Power System S822LC does not work. 
+  
+  **Work around**: Recycle the power of the server after the IP address has been changed using the ``rspconfig`` to have the IP take effect.
+
+* [Issue #233](https://github.com/xcat2/xcat-core/issues/233): Output messages from ``rinv`` needs to be supported/corrected
+
+* [Issue #234](https://github.com/xcat2/xcat-core/issues/234): Output messages from ``rvitals`` need to be supported/corrected 
