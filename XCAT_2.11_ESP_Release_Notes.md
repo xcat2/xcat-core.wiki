@@ -12,11 +12,11 @@
 
 * Ubuntu 15.10
   * Diskful OS deployment
-  * OpenPower, x86_64
+  * OpenPOWER, x86_64
 
 * PowerKVM 3.1
   * Diskful PowerKVM 3.1 deployment
-  * KVM virtual machine management (N/A)
+  * KVM virtual machine management (**Not Available for ESP**)
 
 ### New Hardware Support
 * IBM Power Systems S822LC support (GCA/GTA)
@@ -36,23 +36,23 @@
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
 
-* OpenPower Servers
+* OpenPOWER Servers
   * NeuCloud OpenPOWER
   * ZoomNet RedPower
   * Basic Hardware Control (rpower, rcons)
   * Diskful OS Deployment (Ubuntu/PowerKVM)
 
 ### New Features
-* NVIDIA GPU Support for OpenPower [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/gpu/index.html)]
+* NVIDIA GPU Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/gpu/index.html)]
   * Support installing CUDA Toolkit for diskful and diskless systems
 
-* Infiniband Support for OpenPower [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
+* Infiniband Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
   * Implemented a new OFED install script: ``mlnxofed_ib_install.v2``
   * Support installing Mellanox OFED drivers for diskful and diskless
 
-* xCAT KIT Support for OpenPower [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/kit/index.html)]
-  * Support the KIT framework for OpenPower Server
-  * HPC software stack supported using KIT for OpenPower Server 
+* xCAT KIT Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/kit/index.html)]
+  * Support the KIT framework for OpenPOWER Server
+  * HPC software stack supported using KIT for OpenPOWER Server 
 
 * Add xCAT Troubleshooting Log
   * Log output of each xCAT command execution in ``/var/log/xcat/commands.log``
@@ -122,9 +122,9 @@
 
 * [Issue #274](https://github.com/xcat2/xcat-core/issues/274): rh7.2 diskless image cannot be booted up. The work around is to disable (or blacklist) the driver "nvidiafb" with the following command:
 
-~~~~
+```
     # chdef c910f05c33 -p addkcmdline="modprobe.blacklist=nvidiafb"
-~~~~
+```
 
 * [Issue 236](https://github.com/xcat2/xcat-core/issues/236): The functionality that using **rspconfig** command to set IP address of BMC for S822LC does not work. The work around is to recycle the server after the IP change with **rspconfig** command.
 
