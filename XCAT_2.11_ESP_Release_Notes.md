@@ -98,18 +98,18 @@
 
 
 ## Test Environment
-*xCAT dependency package verified with this xCAT release: 
+###xCAT dependency package verified with this xCAT release: 
 [xcat-dep - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-201510220842.tar.bz2)
 
 [xcat-dep - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-201510220845.tar.bz)
 
-*Operating Systems which have been verified:
-◦RHELS 7.2
+###Operating Systems which have been verified:
+*RHELS 7.2
 
-◦Ubuntu 14.04.03
+*Ubuntu 14.04.03
 
-*Hardware Platform which have been verified:  
-◦IBM Power Systems S822LC 
+###Hardware Platform which have been verified:  
+*IBM Power Systems S822LC 
 
 ## Restrictions and Known Problems
 
