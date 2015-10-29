@@ -21,7 +21,7 @@
 ### New Hardware Support
 * IBM Power Systems S822LC support (GCA/GTA)
   * Hardware Discovery / Hardware Control
-  * Firmware Update (**Not Available for ESP**)
+  * Firmware Update (**Not Available for ESP**, see below for work around)
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -31,7 +31,7 @@
 
 * IBM Power Systems S812LC support
   * Hardware discovery / Hardware control
-  * Firmware update (**Not Available for ESP**)
+  * Firmware update (**Not Available for ESP**, see below for work around)
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -120,6 +120,10 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
    ```
     # copycds -n rhels7.2 <path_to_iso_file>.iso 
    ```
+
+* Firmware Update using xCAT ``rflash`` is not available at this time
+
+  **Work around**: Update the firmware directly using [ipmitool 1.8.15](http://sourceforge.net/projects/ipmitool/)
 
 * [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. 
 
