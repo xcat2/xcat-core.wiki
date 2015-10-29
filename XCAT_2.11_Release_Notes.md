@@ -102,9 +102,12 @@
 
 * [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. **Work around**: Run the ``apt-get dist-upgrade`` by yourself after doing a ``chroot`` into the ``rootimgdir``.
 
-* [Issue #274](https://github.com/xcat2/xcat-core/issues/274): rh7.2 diskless image cannot be booted up. The work around is to disable (or blacklist) the driver "nvidiafb" with the following command and run "nodeset "
+* [Issue #274](https://github.com/xcat2/xcat-core/issues/274): rh7.2 diskless image cannot be booted up. The work around is to disable (or blacklist) the driver "nvidiafb" with the following command:
+
 ~~~~
     # chdef c910f05c33 -p addkcmdline="modprobe.blacklist=nvidiafb"
 ~~~~
 
-*[Issue ](https://github.com/xcat2/xcat-core/issues/236): The functionality that using rspconfig command to set IP address of BMC for S222LC does not work.
+* [Issue 236](https://github.com/xcat2/xcat-core/issues/236): The functionality that using **rspconfig** command to set IP address of BMC for S822LC does not work. The work around is to recycle the server after the IP change with **rspconfig** command.
+
+* [Issue 233](https://github.com/xcat2/xcat-core/issues/233) and [Issue 234](https://github.com/xcat2/xcat-core/issues/234): There are some output messages for **rinv** and **rvitals** commands need be corrected.
