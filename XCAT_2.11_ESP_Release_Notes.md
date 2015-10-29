@@ -79,9 +79,9 @@
   * Output more debug message in the console of Compute Node
   * Output more debug message for bootloader grub2
 
-## NEW xCAT User/Admin Documentation
+## NEW xCAT Documentation
 
-  xCAT team has refined the entire documentation and is now hosted at https://xcat-docs.readthedocs.org.  Please use the new documentation and open any issues on GitHub.  The original documentation is left around on SourceForge as a reference. 
+xCAT documentation has been refined and is now hosted at https://xcat-docs.readthedocs.org.  Please use the new documentation and open any issues on GitHub.  The original documentation is still left around on SourceForge as a reference.
 
 ## Download Early Ship Program (ESP) Build
 
