@@ -105,6 +105,7 @@
 
 ### Operating Systems which have been verified:
 ◦RHELS 7.2
+
 ◦Ubuntu 14.04.03
 
 ### Hardware Platform which have been verified:  
