@@ -79,7 +79,7 @@
   * Output more debug message in the console of Compute Node
   * Output more debug message for bootloader grub2
 
-## New xCAT USer/Admin Documentation
+## NEW xCAT User/Admin Documentation
 
   xCAT team has refined the entire documentation and is now hosted at https://xcat-docs.readthedocs.org.  Please use the new documentation and open any issues on GitHub.  The original documentation is left around on SourceForge as a reference. 
 
@@ -87,27 +87,27 @@
 
 * xcat-core 
 
-  [xcat-core-2.11-snap-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
-  [xcat-core-2.11-debs-snap-ESP.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
+  - [xcat-core-2.11-snap-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
+  - [xcat-core-2.11-debs-snap-ESP.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
 
 * xcat-dep 
 
-  [xcat-dep-2.11-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
-  [xcat-dep-ubuntu-2.11-ESP.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
+  - [xcat-dep-2.11-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
+  - [xcat-dep-ubuntu-2.11-ESP.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
 
 
 ## Test Environment
-###xCAT dependency package verified with this xCAT release: 
-[xcat-dep - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-201510220842.tar.bz2)
+#### xCAT dependency package verified with this xCAT release: 
 
-[xcat-dep - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-201510220845.tar.bz)
+- [xcat-dep-2.11-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
+- [xcat-dep-ubuntu-2.11-ESP.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
 
-###Operating Systems which have been verified:
+#### Operating Systems which have been verified:
 
 * RHEL 7.2 LE
 * Ubuntu 14.04.03
 
-###Hardware Platform which have been verified:  
+#### Hardware Platform which have been verified:  
 
 * IBM Power Systems S822LC 
 
