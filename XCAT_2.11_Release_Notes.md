@@ -16,12 +16,12 @@
 
 * PowerKVM 3.1
   * Diskful PowerKVM 3.1 deployment
-  * KVM virtual machine management (**Not Available for ESP**)
+  * KVM virtual machine management (**Not Available**)
 
 ### New Hardware Support
 * IBM Power Systems S822LC support (GCA/GTA)
   * Hardware Discovery / Hardware Control
-  * Firmware Update (**Not Available for ESP**, see below for work around)
+  * Firmware Update (**Not Available**, see below for work around)
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -31,7 +31,7 @@
 
 * IBM Power Systems S812LC support
   * Hardware discovery / Hardware control
-  * Firmware update (**Not Available for ESP**, see below for work around)
+  * Firmware update (**Not Available**, see below for work around)
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -83,24 +83,21 @@
 
 xCAT documentation has been refined and is now hosted at https://xcat-docs.readthedocs.org.  Please use the new documentation and open any issues on GitHub.  The original documentation is still left around on SourceForge as a reference.
 
-## Download Early Ship Program (ESP) Build
+## Download xCAT
 
 * xcat-core 
 
-  - [xcat-core-2.11-snap-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
-  - [xcat-core-2.11-debs-snap-ESP.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
+  TBD
 
 * xcat-dep 
 
-  - [xcat-dep-2.11-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
-  - [xcat-dep-ubuntu-2.11-ESP.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
+  TBD
 
 
 ## Test Environment
 #### xCAT dependency package verified with this xCAT release: 
 
-- [xcat-dep-2.11-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11-ESP.tar.bz2)
-- [xcat-dep-ubuntu-2.11-ESP.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11-ESP.tar.bz)
+TBD
 
 #### Operating Systems which have been verified:
 
