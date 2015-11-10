@@ -16,9 +16,17 @@
 
     Diskful Install
 
-    Verified updatenode mechanism
+    Verified updatenode command
 
     Verified syncfile mechanism
+
+* Enabled the **TLSv1** in the connections among the xcat_client<->xcatd<->compute_node. 
+
+~~~~
+# lsdef -t site clustersite -i xcatsslversion
+Object name: clustersite
+    xcatsslversion=TLSv1
+~~~~
 
 ## Test Environment
 ###xCAT dependency package verified with this xCAT release: 
@@ -36,4 +44,4 @@
 
 ## Restrictions and Known Problems
 
-* 
+* Sometimes the command ``rspconfig <node> sshcfg`` cannot output correct status of ssh without password configuration.  The work around is you can try to ssh to the hmc to test whether the key has been set correctly. [Issue 352](https://github.com/xcat2/xcat-core/issues/352)
