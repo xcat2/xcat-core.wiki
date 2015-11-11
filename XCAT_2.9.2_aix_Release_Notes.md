@@ -29,7 +29,7 @@ Object name: clustersite
 ~~~~
 
 ## Test Environment
-###xCAT core package verified with this xCAT release: 
+###xCAT core packages tar ball: 
 * core-aix-2.9.2.tar.gz(http://sourceforge.net/projects/xcat/files/xcat/2.9.x_AIX/core-aix-2.9.2.tar.gz)
 
 ###xCAT dependency package verified with this xCAT release: 
