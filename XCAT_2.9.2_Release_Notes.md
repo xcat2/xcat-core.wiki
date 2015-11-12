@@ -21,7 +21,7 @@
 
     Verified syncfile mechanism
 
-* Enabled the **TLSv1** in the connections among the xcat_client<->xcatd<->compute_node. 
+* Enabled the **TLSv1** in the connections between xcat client, xcatd, and compute node.
 
 ~~~~
 # lsdef -t site clustersite -i xcatsslversion
