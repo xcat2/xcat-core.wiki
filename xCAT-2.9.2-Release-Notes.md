@@ -1,5 +1,5 @@
 
-# Note: xCAT 2.9.2 is ONLY released for AIX 
+# xCAT 2.9.2 is ONLY released for AIX 
 
 ## New Functions and Changes in Behavior
 
@@ -9,11 +9,11 @@
 
     For the hardware control, only HMC-based hardware management is supported.
 
-    The hardware control commands rpower/rcons/rinv/rvitals/rspconfig/rflash have been verified.
+    The following hardware control commands have been verified: ``rpower,rcons,rinv,rvitals,rspconfig,rflash``
 
 * New Operating System Support
 
-  * AIX 6.1.9.30 and 7.1.3.45
+  * AIX 6.1.9.30 and AIX 7.1.3.45
 
     Diskful Install
 
@@ -31,10 +31,10 @@ Object name: clustersite
 
 ## Test Environment
 ###xCAT core packages tar ball: 
-* core-aix-2.9.2.tar.gz(http://sourceforge.net/projects/xcat/files/xcat/2.9.x_AIX/core-aix-2.9.2.tar.gz)
+* [core-aix-2.9.2.tar.gz](http://sourceforge.net/projects/xcat/files/xcat/2.9.x_AIX/core-aix-2.9.2.tar.gz)
 
 ###xCAT dependency package verified with this xCAT release: 
-* dep-aix-201505060154.tar.gz(http://xcat.org/files/xcat/xcat-dep/2.x_AIX/dep-aix-201505060154.tar.gz)
+* [dep-aix-201505060154.tar.gz](http://xcat.org/files/xcat/xcat-dep/2.x_AIX/dep-aix-201505060154.tar.gz)
 
 ### Operating Systems which have been verified:
 * AIX6.1 TL8 SP6
