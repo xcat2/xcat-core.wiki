@@ -1,4 +1,5 @@
-**NOTE:** This 2.9.2 release notes is only for AIX version.
+
+# Note: xCAT 2.9.2 is ONLY released for AIX 
 
 ## New Functions and Changes in Behavior
 
