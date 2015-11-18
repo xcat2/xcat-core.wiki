@@ -16,12 +16,12 @@
 
 * PowerKVM 3.1
   * Diskful PowerKVM 3.1 deployment
-  * KVM virtual machine management (**Not Available**)
+  * KVM virtual machine management
 
 ### New Hardware Support
 * IBM Power Systems S822LC support (GCA/GTA)
   * Hardware Discovery / Hardware Control
-  * Firmware Update (**Not Available**, see below for work around)
+  * Firmware Update
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -31,7 +31,7 @@
 
 * IBM Power Systems S812LC support
   * Hardware discovery / Hardware control
-  * Firmware update (**Not Available**, see below for work around)
+  * Firmware update
   * Diskful / Diskless OS deployment for RHEL 7.2 LE
   * Diskful / Diskless OS deployment for Ubuntu 14.04.3
   * PowerKVM 3.1 Diskful 
@@ -53,6 +53,14 @@
 * xCAT KIT Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/kit/index.html)]
   * Support the KIT framework for OpenPOWER Server
   * HPC software stack supported using KIT for OpenPOWER Server 
+
+* renergy command support for OpenPOWER server
+  * Query Power Usage
+  * Query temparature
+
+* rflash command support for OpenPOWER server
+  * Get Firmware information
+  * Execute Firmware update
 
 * Add xCAT Troubleshooting Log
   * Log output of each xCAT command execution in ``/var/log/xcat/commands.log``
