@@ -143,7 +143,9 @@ TBD
    ```
 
 * [Issue #236](https://github.com/xcat2/xcat-core/issues/236): The function to set the IP address of the BMC using the ``rspconfig`` for IBM Power System S822LC does not work. 
-  **I THINK 236 IS NOT THE RIGHT ISSUE, TODO**
+  
+  **I THINK 236 IS NOT THE RIGHT ISSUE for this problem**
+  
   **Work around**: Recycle the power of the server after the IP address has been changed using the ``rspconfig`` to have the IP take effect.
 
 * [Issue #233](https://github.com/xcat2/xcat-core/issues/233): Output messages from ``rinv`` needs to be supported/corrected
