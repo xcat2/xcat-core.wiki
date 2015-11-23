@@ -118,14 +118,6 @@ TBD
 
 ## Restrictions and Known Problems
 
-* RHEL 7.2 LE is not yet GA so xCAT does not have the GA ISO identifier to add to ``copycds``.
-
-  **Work around**:  Use the ``-n`` option to specify the name when running ``copycds``: 
-
-   ```
-    # copycds -n rhels7.2 <path_to_iso_file>.iso 
-   ```
-
 * Firmware Update using xCAT ``rflash`` is not available at this time
 
   **Work around**: Update the firmware directly using [ipmitool 1.8.15](http://sourceforge.net/projects/ipmitool/)
