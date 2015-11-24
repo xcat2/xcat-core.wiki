@@ -10,9 +10,9 @@ xCAT plans to provide a tool or solution to help customer to get a consistent an
 
 Limitation
 ----------
-* Up to now, we just know Rhels 7 support this technology, we are not sure it could be used for SLES and Ubunut, we do it for rhels7 **first** and keep investigation for the rest platforms.
+* Up to now, we just know RHELs 7 support this technology, we are not sure it could be used for SLES and Ubunut, we do it for rhels7 **first** and keep investigation for the rest platforms.
 
-* Due to using genesis, so when using getadapter command, it will result in target node reboot.
+* Due to using genesis, so when using ``getadapters`` command, it will result in target node reboot.
 
 Planning Outputs
 ----------------
@@ -23,38 +23,42 @@ Planning Outputs
 
         usage :  getadapters <noderange> [-f]
         -h   Display usage message.
-        -f   Force to rerun the whole network adapter's information scanning process by genesis, 
+        -f   Force to rerun the whole network adapter's information scanning process, 
              not get information from DB already existed.
 
         Output :
 
-        node1:1:mac=3440b5b95c9e|pci=/pci0000:00/0000:00:1c.0/0000:06:00.0|prdn=eno1,enp6s0f0,enx3440b5b95c9e
+        node1:1:hitname=enp6s0f0|mac=3440b5b95c9e|pci=/pci0000:00/0000:00:1c.0/0000:06:00.0|candidatename=eno1,enp6s0f0,enx3440b5b95c9e
 
-        node1:2:mac=3440b5b98b58|pci=/pci0000:00/0000:00:1c.0/0000:06:00.1|prdn=enp6s0f1,enx3440b5b98b58
+        node1:2:hitname=enp6s0f1|mac=3440b5b98b58|pci=/pci0000:00/0000:00:1c.0/0000:06:00.1|candidatename=enp6s0f1,enx3440b5b98b58
 
-        node1:3:mac=3640b5b95ca3|pci=/pci0000:00/0000:00:1a.0/usb1/1-1/1-1.5/1-1.5.5/1-1.5.5:1.0|prdn=enp0s26u1u5u5,enx3640b5b95ca3
+        node1:3:hitname=enp0s26u1u5u5|mac=3640b5b95ca3|pci=/pci0000:00/0000:00:1a.0/usb1/1-1/1-1.5/1-1.5.5/1-1.5.5:1.0|candidatename=enp0s26u1u5u5,enx3640b5b95ca3
 
-        node1:4:pci=20:00.0|othinfo=Mellanox Technologies MT27500 Family
+        node1:4:pci=20:00.0|modle=Mellanox Technologies MT27500 Family
 
-        node2:1:mac=112233445566|pci=/pci0000:00/0000:00:1c.0/0000:06:00.0|prdn=eno1,enp6s0f0,enx112233445566
+        node2:1:mac=112233445566|pci=/pci0000:00/0000:00:1c.0/0000:06:00.0|candidatename=eno1,enp6s0f0,enx112233445566
   
         ........
 
     **[Note]** 
 
-    a). getadapter will create one entry for each adapter of each node
+    a). getadapters will create one entry for each adapter of each node
 
     b). Every entry starts at node name, following by a index. if a node have 4 network adapters, the index will be 1-4
 
     c). each entry will contain such information
 
+  **hitname**: the consistent name which can be used by confignic directly in operating system which follow the same naming scheme with rhels7
+
   **mac**: the mac address info 
 
   **pci**: the pci location info
 
-  **prdn**: all predictable names calculated by redhat depending on each scheme, the first one is the final hit name in running operating system. customer can use any name in this predictable name list to config their network, but one thing need to be mentioned, xCAT won't change the nic name in final running operating system. for example, like the first line of above sample output, one nic of node1 has 3 predictable names, they are eno1,enp6s0f0,enx3440b5b95c9e. you can use enp6s0f0 as attribute of 'confignic' to set ip addr. xCAT will assign the ip to the correct physical adapter, but won't set name enp6s0f0 as this adapter's final name. that means after setting ip address, this adapter maybe still be named eno1 by redhat. maybe one day xcat support customizing nic name, but now. so xCAT recommends to use the first name
+  **candidatename**: all predictable names calculated by redhat depending on each scheme. customer can use any name in this predictable name list to config their network, but one thing need to be mentioned, xCAT won't change the nic name in final running operating system. for example, like the first line of above sample output, one nic of node1 has 3 predictable names, they are eno1,enp6s0f0,enx3440b5b95c9e. you can use enp6s0f0 as attribute of 'confignic' to set ip addr. xCAT will assign the ip to the correct physical adapter, but won't set name enp6s0f0 as this adapter's final name. that means after setting ip address, this adapter maybe still be named eno1 by redhat. maybe one day xcat support customizing nic name, but now. so xCAT recommends to use the hitname.
 
-  **othinfo**: sometime, there are some network adapter without drivers, just like the 4th item shown above, getadapter will provide limited information. such unclassified message will be save here.
+  **vender**:  the vender of network device
+
+  **model**:  the modle of network device
    
 2. Invisible files for user but need to implement:
 
