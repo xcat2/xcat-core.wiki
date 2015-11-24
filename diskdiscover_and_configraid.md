@@ -43,3 +43,106 @@ Command: diskdiscover
        ------ ------------------------- ------------------------- -----------------
        sda    0001:08:00.0/0:2:0:0       RAID 10 Disk Array        Optimized
 
+Part2: Configure RAID
+---------------------
+
+Script: configraid
+
+Function: delete RAID arrays, create RAID arrays
+
+Command format:
+  
+    configraid delete_raid=[all|raid_array_list|null] stripe_size_in_kb=[16|64|256] create_raid = rl#[0,10,5,6] | [PCI_ID#<num>|PCI_SLOT_name#<pci_slot_name>]|disk_num#<number of disks for one raid> create_raid = rl#[0,10,5,6] | [PCI_ID#<num>|PCI_SLOT_name#<pci_slot_name>]|disk_num#<number of disks for one raid> ...
+
+Description:
+
+1. Input parameters:
+
+   delete_raid:
+        1). delete_raid list raid arrays which should be removed. If its value is all, all raid arrays detected should be deleted.
+        2). If its value is a list of raid names, these raid arrays will be deleted. Raid array names should be seperated by ``#``. If its value is null, no raid array will be deleted.If there is no delete_raid, the default value is null.
+        3). format is : delete_raid = [all|raid_array_list|null]
+        4). example: 
+            delete_raid = sda#sdd
+
+   create_raid:
+
+       1). When we want to create a raid array, we can add a line begginning with create_raid.
+       2). The format is : create_raid="rl#<raidlevel>|[pci_id#<num>|pci_slot_name#<pci_slot_name>|disk_names#<sg0>#..#<sgn>]|disk_num#<number>" ...
+       3). rl means RAID level, RAID level can be any supported RAID level for the given adapter, such as 0, 10,  5,  6.
+       4). pci_id is PCI vender and device ID; refer to http://pci-ids.ucw.cz/read/PC/1014/034a;
+       5). disk_num is the number of disk this RAID will contain;
+       6). pci_slot_name is the specified PCI location. If specify pci_slot_name, this raid will be created using disks from this PCI_SLOT;
+       7). If specify pci_id, configraid will detect all disks under pci_id.
+       8). If specify disk_names, configraid will configure raid using specified disks.
+
+   stripe_size_in_kb:
+       1). Currently  supported  stripe  sizes  in  kb  include 16, 64, and 256.
+       2). If  stripe size is not specified, it will default to the recommended stripe size for the selected RAID level.
+
+2. Framework main process
+   1). load input parameters;
+   2). If delete_raid is not null:
+       If delete_raid is all:
+            collect all the RAID arrays;
+            delete all RAID array or specifed RAID arrays from delete_raid list;
+       else:
+            give information that no need to delete RAID arrays;
+   3). If there are several input parameters of create_raid, handle each create_raid, find target number disks and create raid;
+
+       If there is PCI_ID and there is no PCI_SLOT_name:
+             find out all ipr ioa pci locations based on PCI_ID
+             reorder ipr ioa pci locations by its primary and secondary state
+             return ordered groups name pci_slot_group with PCI_SLOT_name
+       If there is PCI_SLOT_name or there are both PCI_SLOT_name and PCI_ID:
+             use PCI_SLOT_name, so empty pci_slot_group
+             let PCI_SLOT_name into pci_slot_group
+       If there is no PCI_ID or PCI_SLOT_name, but disk_names:
+             find out specified disks;
+       If there is pci_slot_group:
+             for each PCI_SLOT_name in pci_slot_group:
+             find out all member disks in IPR raid adapter, we will get multilines, sloc_of_disks_group, such as <pciloc_of_ioa1>=<sloc_of_disk1>,<sloc_of_disk2>......<pciloc_of_ioa2>=<sloc_of_disk1>,<sloc_of_disk2>......
+
+        for each create_raid :
+             if sloc_of_disks_group is not null:
+                  find out its <pciloc_of_ioa1>=<sloc_of_disk1>,<sloc_of_disk2>,
+                  sort disk devices by resource path
+                  find the required number disks, disk_num is disks number, these disks are af disks, save as af_disks_group
+                  if af_disks_group is not null:
+                       if disk_num is not null:
+                            if there is not enough disks on adapter, break current loop;
+                            if all target disks were already in use, reuse this array, break current loop;
+                       else:
+                            disk_num is the number of all disks in af_disks_group
+                            pick up af disks to form a list
+                            create an array using specified raid_level, stripe_size_in_kb, list of af disks;
+                            check if the array is ready or not.
+   4). log files are saved in /tmp/
+
+3. Other common functions called by main process:
+
+   a). load configure file
+   b). log utils
+   c). delete ipr arrays
+   d). create ipr arrays
+   e). check ipr device status
+   f). wait for ipr device status
+   g). check disk format, af or jbod
+   h). order resource path
+   i). convert between disk scsi location and device_name
+   j). sort disk devices by resource path
+   k). reorder ipr ioa pci locations by its primary and secondary state
+   l). format jbod disks into advanced format
+   m). pick up specified number of disks from af_disks_group
+   n). other
+
+4. Work process:
+
+   1). Execute commands in xcat MN, for example ppc64, delete all raid arrays, create a raid10 using pci_slot 0001:08:00.0 first 2 disks:
+
+     nodeset <compute_node> cmd=configRAID delete_raid=all  create_raid=rl#10|pci_slot_name#0001:08:00.0|disk_num#2,shell
+     rpower <compute_node> reset
+
+   2). Use xdsh to monitor the process of raid building.
+   3). In current stage, we will focus on the framework process, the monitor of raid building process can be considered in the future.
+
