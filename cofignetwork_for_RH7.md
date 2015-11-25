@@ -45,7 +45,7 @@
 ## User interface
 
 Here gives an example for easier understanding user interface.
-Physical nics are eth1 and eth2; bonding eth1 and eth2 as bond1; from bond1, make 2 vlans: vlan1 and vlan2; make bridge br1 using vlan1, make bridge br2 using vlan2, br1 ip is 10.0.0.1, br2 ip is 20.0.0.1.
+Physical nics are eth2 and eth3; bonding eth2 and eth3 as bond0; from bond0, make 2 vlans: bond0.1 and bond0.2; make bridge br1 using bond0.1, make bridge br2 using bond0.2, br1 ip is 10.0.0.1, br2 ip is 20.0.0.1.
 
 Reuse the nics table
 --------------------
@@ -59,19 +59,34 @@ We use mkdef/chdef to add nicips,nictypes and nicnetworks for compute node.
 
 In nics table, a new column nicdevice will be added to resolve relationships among physical nics/bond/vlan/bridge; We can use chdef/mkdef to add  relationships attributes for node definition, then save these relationships in nics table.
 
-`chdef cn1 nicips.br1=10.0.0.1 nicips.br2=20.0.0.1 nicdevice.br1=vlan1 nicdevice.br2=vlan2 nicdevice.vlan1=bond1 nicdevice.vlan2=bond1 nicdevice.bond1=eth1|eth2`
+     a). Use chdef to add nicdevice to define nics relationship:
 
-Use chdef to add nictypes and nicnetworks:
+         `chdef cn1 nicdevice.br1=bond0.1 nicdevice.br2=bond0.2 nicdevice.bond0.1=bond0 nicdevice.bond0.2=bond0 nicdevice.bond0=eth2|eth3`
 
-chdef cn1 nictypes.br1=bridge 
+     b). Use chdef to add nictypes and nicnetworks:
 
-After executing above chdef command, we can get data from nics table as following:
+         `chdef cn1 nictypes.eth2=ethernet nictypes.eth3=ethernet nictypes.bond0=bond nictypes.bond0.1=vlan nictypes.bond0.2=vlan nictypes.br1=bridge nictypes.br2=bridge nicips.br1=10.0.0.1 nicips.br2=20.0.0.1 nicnetworks.br1="10_0_0_0-255_0_0_0" nicnetworks.br2="20_0_0_0-255_0_0_0"`
 
-nicips column:
-br1!10.0.0.1,br2!20.0.0.1
+     After executing above chdef command, we can get data from nics table as following:
 
-nicdevice column ( nics table use "!" and "|" to separate value ) :
-br1!vlan1,vlan2!bond1,bond1!eth1|eth2,br2!vlan2,vlan1!bond1
+          nicips column:
 
-nictypes column:
-br1!bridge,br2!bridge,vlan1!vlan,vlan2!vlan,
+          `br1!10.0.0.1,br2!20.0.0.1`
+
+          nicdevice column ( nics table use "!" and "|" to separate value ) :
+
+          `br1!bond0.1,bond0!eth2|eth3,bond0.2!bond0,br2!bond0.2,bond0.1!bond0`
+
+          nictypes column:
+
+          `br1!bridge,eth2!ethernet,eth3!ethernet,bond0.2!vlan,bond0!bond,br2!bridge,bond0.1!vlan`
+
+          nicnetworks column:
+
+          `br1!30_0_0_0-255_0_0_0,br2!40_0_0_0-255_0_0_0`
+
+     c). execute updatenode command to configure bond/blan/bridge in compute node
+
+          `updatenode cn1 confignetwork`
+
+     e). confignetwork can also be added in node definition postscripts or postbootscripts to configure bond/vlan/bridge.
