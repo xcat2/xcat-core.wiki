@@ -19,7 +19,7 @@ Table of Contents
 ## xCAT 2.11 Mini-Designs
   * [Predict_long_nicname_for_RH7](Predict_long_nicname_for_RH7) (Wei Hua)
   * [diskdiscover_and_configraid](diskdiscover_and_configraid) (Bai Yuan)
-  * [confignetwork_for_RH7](cofignetwork_for_RH7) (Bai Yuan)
+  * [configure_bond/vlan/bridge_for_RH7](cofignetwork_for_RH7) (Bai Yuan)
 
 ## xCAT 2.10 Mini-Designs
   * [Proposal_for_docker_Support_in_xCAT](Proposal_for_docker_Support_in_xCAT) (XiaoPeng)
