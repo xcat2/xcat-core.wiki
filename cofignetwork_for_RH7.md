@@ -42,6 +42,8 @@
        `bond1.11---br11`
        `bond1.12---br12`
 
+   g). if one nic nicdevice exists in compute node, configure this nic based on its nicdevice. For example, bond0 exists, then configure bridge br1 using bond0, bond0---br1
+
 ## User interface
 
 Here gives an example for easier understanding user interface.
