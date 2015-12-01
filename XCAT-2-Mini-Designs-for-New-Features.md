@@ -17,6 +17,8 @@ Table of Contents
 - [xCAT 2.4 Mini-Designs](#xcat-24-mini-designs)
 - [xCAT 2.3 Mini-Designs](#xcat-23-mini-designs)
 
+## xCAT 2.12 Mini-Designs
+
 ## xCAT 2.11 Mini-Designs
   * [Predict_long_nicname_for_RH7](Predict_long_nicname_for_RH7) (Wei Hua)
   * [diskdiscover_and_configraid](diskdiscover_and_configraid) (Bai Yuan)
