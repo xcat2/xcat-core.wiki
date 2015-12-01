@@ -59,6 +59,8 @@ Planning Outputs
 
 When xcatdebugmode is on, the log information will be saved.
 
+1. The system will sleep for a while to get ready, the output will looks like.
+
     sleep 16
 
 2. Before download postscripts from the management node, exam whether the openssl is installed or not, if not the output will looks like:
