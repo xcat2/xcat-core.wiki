@@ -25,14 +25,14 @@ The mypostscript file is used to generate the mypostscript.post and other files.
 
 **plain error**
 
-Solution: write this error information on the node and MN, but not halt the system.
+Solution: write this error information on the node and MN, but not halt the system. ::
 
-1. download the precreate mypostscript file failure
-2. create the mypostscript.post file failure
-3. create the xcatpostinit1 file failure
-4. create the xcatinstallpost file failure
-5. create the xcatdsklspost file failure
-6. create the mypostscript file failure
+    1. download the precreate mypostscript file failure
+    2. create the mypostscript.post file failure
+    3. create the xcatpostinit1 file failure
+    4. create the xcatinstallpost file failure
+    5. create the xcatdsklspost file failure
+    6. create the mypostscript file failure
 
 Code Logic and Process
 ----------------------
