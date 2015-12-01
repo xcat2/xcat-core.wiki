@@ -18,6 +18,7 @@ Table of Contents
 - [xCAT 2.3 Mini-Designs](#xcat-23-mini-designs)
 
 ## xCAT 2.12 Mini-Designs
+  * [post.xcat restructure](post.xcat restructure) (Yang Peng)
 
 ## xCAT 2.11 Mini-Designs
   * [Predict_long_nicname_for_RH7](Predict_long_nicname_for_RH7) (Wei Hua)
