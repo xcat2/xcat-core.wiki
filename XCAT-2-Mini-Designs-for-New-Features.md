@@ -1,4 +1,5 @@
 Table of Contents
+- [xCAT 2.12 Mini-Designs](#xcat-212-mini-designs)
 - [xCAT 2.11 Mini-Designs](#xcat-211-mini-designs)
 - [xCAT 2.10 Mini-Designs](#xcat-210-mini-designs)
 - [xCAT 2.9.1 Mini-Designs](#xcat-291-mini-designs)
