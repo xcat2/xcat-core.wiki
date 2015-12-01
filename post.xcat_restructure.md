@@ -10,22 +10,19 @@ As the code logic in original post.xcat file has some problem. We should identif
 
 Solution: write this error information on the node and MN, halt the system.
 
-1. openssl is not installed on the system
-2. download the postscripts failure
-
+    1. openssl is not installed on the system
+    2. download the postscripts failure
     We use wget command to download the postscripts from the http://$i$INSTALLDIR/postscripts/ on MN, it maybe failure for a serial reasons.
-
     1) Without wget command
     2) The network is unreachable
-
-3. getpostscript.awk not exist
-First we try to download the mypostscript.$NODE file from the MN, we will rename it to mypostscript if MN have this file. If MN don't have this file, we will try to create mypostscript file using getpostscript.awk. If the getpostscript.awk file is not in the /xcatpost folder, then the error happens.
-4. create the mypostscript failure
-The mypostscript file is used to generate the mypostscript.post and other files. If this file can't generate with these two methods, then the error happens. 
+    3. getpostscript.awk not exist
+    First we try to download the mypostscript.$NODE file from the MN, we will rename it to mypostscript if MN have this file. If MN don't have this file, we will try to create mypostscript file using getpostscript.awk. If the getpostscript.awk file is not in the /xcatpost folder, then the error happens.
+    4. create the mypostscript failure
+    The mypostscript file is used to generate the mypostscript.post and other files. If this file can't generate with these two methods, then the error happens. 
 
 **plain error**
 
-Solution: write this error information on the node and MN, but not halt the system. ::
+Solution: write this error information on the node and MN, but not halt the system.
 
     1. download the precreate mypostscript file failure
     2. create the mypostscript.post file failure
