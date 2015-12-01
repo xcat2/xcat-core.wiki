@@ -31,6 +31,7 @@ Solution: write this error information on the node and MN, but not halt the syst
     5. create the xcatdsklspost file failure
     6. create the mypostscript file failure
 
+
 Code Logic and Process
 ----------------------
 
@@ -52,12 +53,11 @@ Code Logic and Process
 13. Finally create the mypostscript file according sed command to delete the items between postbootscripts-start-here and postbootscripts-end-here
 14. update the node status using updateflag.awk
 
+
 Planning Outputs
 ----------------
 
 When xcatdebugmode is on, the log information will be saved.
-
-1. The system will sleep for a while to get ready, the output will looks like
 
     sleep 16
 
