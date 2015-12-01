@@ -12,9 +12,12 @@ Solution: write this error information on the node and MN, halt the system.
 
 1. openssl is not installed on the system
 2. download the postscripts failure
-We use wget command to download the postscripts from the http://$i$INSTALLDIR/postscripts/ on MN, it maybe failure for a serial reasons.
-1) Without wget command
-2) The network is unreachable
+
+    We use wget command to download the postscripts from the http://$i$INSTALLDIR/postscripts/ on MN, it maybe failure for a serial reasons.
+
+    1) Without wget command
+    2) The network is unreachable
+
 3. getpostscript.awk not exist
 First we try to download the mypostscript.$NODE file from the MN, we will rename it to mypostscript if MN have this file. If MN don't have this file, we will try to create mypostscript file using getpostscript.awk. If the getpostscript.awk file is not in the /xcatpost folder, then the error happens.
 4. create the mypostscript failure
