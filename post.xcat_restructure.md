@@ -8,7 +8,7 @@ As the code logic in original post.xcat file has some problem. We should identif
 
 **critical error**
 
-Solution: write this error information on the node and MN, halt the system.
+Solution: write this error information on the node and MN, halt the system. And update the node status to ``failed`` on MN.
 
     1. openssl is not installed on the system
     2. download the postscripts failure
