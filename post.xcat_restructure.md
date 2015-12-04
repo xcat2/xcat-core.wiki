@@ -4,11 +4,11 @@ The mini-design of post.xcat restructure
 Background
 ----------
 
-As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node.
+As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. For redhat7, enhance the output of log information.
 
 **critical error**
 
-Solution: write this error information on the node and MN, halt the system. And update the node status to ``failed`` on MN about this node. For redhat7, enhance the output of log information.
+Solution: write this error information on the node and MN, halt the system. And update the node status to ``failed`` on MN about this node.
 
     1. openssl is not installed on the system
     2. download the postscripts failure
