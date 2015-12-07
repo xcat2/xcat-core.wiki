@@ -5,6 +5,7 @@ Note: this wiki is only for designs, wish list, release notes and security notic
 
 ## Security Notices
 
+  * 2015-12-03 [OpenSSL vulnerabilities](OpenSSL vulnerabilities)
   * [Logjam vulnerability](Logjam vulnerability)
   * [VENOM vulnerability](VENOM vulnerability)
   * [RC4 Bar Mitzvah Attack for SSL/TLS](RC4 Bar Mitzvah Attack)
@@ -13,6 +14,8 @@ Note: this wiki is only for designs, wish list, release notes and security notic
   * [SSLv3 POODLE Attack CVE-2014-3566](SSLv3 POODLE Attack CVE-2014-3566)
   * [Heartbleed bug vulnerability CVE-2014-0160](Heartbleed bug vulnerability CVE-2014-0160)
   * [Bash vulnerablity CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278](Bash vulnerablity CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278)
+
+
 
   
 
