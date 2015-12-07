@@ -5,7 +5,7 @@ Note: this wiki is only for designs, wish list, release notes and security notic
 
 ## Security Notices
 
-  * 12-03-2015 [OpenSSL vulnerabilities](OpenSSL vulnerabilities)
+  * 12/03/2015 [OpenSSL vulnerabilities](OpenSSL vulnerabilities)
   * [Logjam vulnerability](Logjam vulnerability)
   * [VENOM vulnerability](VENOM vulnerability)
   * [RC4 Bar Mitzvah Attack for SSL/TLS](RC4 Bar Mitzvah Attack)
