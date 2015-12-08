@@ -87,8 +87,8 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 
 * xcat-core 
 
-  - [xcat-core-2.11-snap-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
-  - [xcat-core-2.11-debs-snap-ESP.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
+  - [xcat-core-2.11-snap-ESP.tar.bz2 - RH/SLES](http://xcat.org/files/xcat/xcat-core/2.11.x_Linux/core-snap/xcat-core-2.11-snap-ESP.tar.bz2)
+  - [xcat-core-2.11-debs-snap-ESP.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/2.11.x_Ubuntu/core-snap/xcat-core-2.11-debs-snap-ESP.tar.bz2)
 
 * xcat-dep 
 
