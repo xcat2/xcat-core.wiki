@@ -118,9 +118,7 @@ TBD
 
 ## Restrictions and Known Problems
 
-* If the current firmware version of the any component is lower than 2.11, do not use rflash to upgrade the firmware.
-
-* Firmware Update using xCAT ``rflash`` is not stable enough to choose a accurate wait time before upgrading. You'd better set the attribute ``rflash_delay`` in site table to adjust the wait time before running ``rflash`` command. We suggest setting this value to 70 which means waiting 70 seconds after BMC reset cold.  
+* [Issue #471]Firmware Update using xCAT ``rflash`` is not stable enough to select a accurate wait time before upgrading. You'd better set the attribute ``rflash_delay`` in site table to adjust the wait time before running ``rflash`` command. We suggest setting this value to 70 which means waiting 70 seconds after BMC reset cold.  
 
 * [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. 
 
