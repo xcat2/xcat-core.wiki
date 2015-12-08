@@ -93,13 +93,15 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 
 ## Download xCAT
 
-* xcat-core 
+* xcat-core  
 
-  TBD
+  - [xcat-core-2.11-linux.tar.bz2 - RHEL/SLES](http://xcat.org/files/xcat/xcat-core/2.11.x_Linux/xcat-core/xcat-core-2.11-linux.tar.bz2)
+  - [xcat-core-2.11-ubuntu.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/2.11.x_Ubuntu/xcat-core/xcat-core-2.11-ubuntu.tar.bz2)
 
 * xcat-dep 
 
-  TBD
+  - [xcat-dep-2.11.tar.bz2 - RHEL/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11.tar.bz2)
+  - **TODO** RESPIN DEP??? [xcat-dep-ubuntu-2.11.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.tar.bz)
 
 
 ## Test Environment
