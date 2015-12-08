@@ -7,4 +7,4 @@ Advisory CVEs:
 * CVE-2015-3196 
 * CVE-2015-1794
 
-xCAT does not ship OpenSSL and the above issues should not affect xCAT operation.  However, it is always recommended to keep your OpenSSL levels up-to-date with the indicated versions to prevent any potential security issues. 
+xCAT uses OpenSSL for client-server communication but does not ship it.  It is always recommended to keep your OpenSSL levels up-to-date with the indicated versions to prevent any potential security issues. 
