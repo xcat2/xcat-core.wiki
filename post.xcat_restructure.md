@@ -65,7 +65,10 @@ When xcatdebugmode is on, the log information will be saved.
     2. Before download postscripts from the management node, exam whether the openssl is installed or not, if not the output will looks like.
     /usr/bin/openssl does not exist, hang ...
 
-    3. When download postscripts file from the management node
+    3. Generate the xcatinfo file. Output:
+    /opt/xcat/xcatinfo generated
+
+    4. When download postscripts file from the management node
         1. Show this message as a reminder that we are going to download the postscripts
         trying to download postscripts from http:///install/postscripts/
         2. If the system have no wget command, we can't download. Output:
@@ -73,12 +76,10 @@ When xcatdebugmode is on, the log information will be saved.
         3. It's time to download the postscripts file from the management node.
             1. If the postscripts downloaded sucessfully, the output will looks like:
             postscripts downloaded successfully
-                1. After downloaded the postscripts, generate the xcatinfo file. Output:
-                /opt/xcat/xcatinfo generated
             2. If we can't download the postscripts, the output will looks like:
             failed to download postscripts from http://$i$INSTALLDIR/postscripts/, hang ...
 
-    4. Now we generate the getpostscript file
+    5. Now we generate the getpostscript file
         1. According the precreated mypostscript file
             1. Show this message as a reminder that we are going to download the precreated mypostscript file. 
             trying to download precreated mypostscript file http://$i$TFTPDIR/mypostscripts/mypostscript.$NODE
@@ -94,37 +95,37 @@ When xcatdebugmode is on, the log information will be saved.
         4. If this file generated successfully, output:
         generate mypostscript file successfully
 
-    5. Now we output the run_ps subroutine and append the mypostscript file content to recreate mypostscript file.
+    6. Now we output the run_ps subroutine and append the mypostscript file content to recreate mypostscript file.
         1. If successfully generated, output:
         mypostscript generated successfully
         2. If failed to generate, output:
         failed to generate mypostscript file, hang ...
 
-    6. Time to generate mypostscript.post
+    7. Time to generate mypostscript.post
         1. If successfully generated, output:
         /xcatpost/mypostscript.post generated
         2. If failed to generate, output:
         failed to generate /xcatpost/mypostscript.post
 
-    7. Time to generate xcatpostinit1
+    8. Time to generate xcatpostinit1
         1. If successfully generated, output:
         /etc/init.d/xcatpostinit1 generated
         2. If failed to generate, output:
         failed to generate /etc/init.d/xcatpostinit1
 
-    8. Time to generate xcatinstallpost
+    9. Time to generate xcatinstallpost
         1. If successfully generated, output:
         /opt/xcat/xcatinstallpost generated
         2. If failed to generate, output:
         failed to generate /opt/xcat/xcatdsklspost
 
-    9. Time to generate xcatdsklspost
+    10. Time to generate xcatdsklspost
         1. If successfully generated, output:
         /opt/xcat/xcatdsklspost generated
         2. If failed to generate, output:
         failed to generate /opt/xcat/xcatdsklspost
 
-    10. Time to generate mypostscript
+    11. Time to generate mypostscript
         1. If successfully generated, output:
         /xcatpost/mypostscript generated
         2. If failed to generate, output:
@@ -134,8 +135,8 @@ When xcatdebugmode is on, the log information will be saved.
         4. show this message as a reminder that mypostscript return
         mypostscript returned
 
-    11. show this message as a reminder that grub has updated
+    12. show this message as a reminder that grub has updated
         /boot/grub/grub.conf updated
 
-    12. report the installation status
+    13. report the installation status
         finished node installation, reporting status...
