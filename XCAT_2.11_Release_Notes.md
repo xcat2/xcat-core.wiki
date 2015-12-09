@@ -43,14 +43,14 @@
   * Diskful OS Deployment (Ubuntu/PowerKVM)
 
 ### New Features
-* NVIDIA GPU Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/gpu/index.html)]
+* NVIDIA GPU Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/2.11/advanced/gpu/index.html)]
   * Support installing CUDA Toolkit for diskful and diskless systems
 
-* Infiniband Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
+* Infiniband Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/2.11/advanced/networks/infiniband/index.html)]
   * Implemented a new OFED install script: ``mlnxofed_ib_install.v2``
   * Support installing Mellanox OFED drivers for diskful and diskless
 
-* xCAT KIT Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/kit/index.html)]
+* xCAT KIT Support for OpenPOWER [[doc](https://xcat-docs.readthedocs.org/en/2.11/advanced/kit/index.html)]
   * Support the KIT framework for OpenPOWER Server
   * HPC software stack supported using KIT for OpenPOWER Server 
 
@@ -71,14 +71,14 @@
   * Separate the log xcat from system log to a separated log file ``/var/log/xcat/cluster.log``
   * Support log rotation
 
-* RAID Configuration for Power Server [[doc](https://xcat-docs.readthedocs.org/en/latest/advanced/raid/index.html)]
+* RAID Configuration for Power Server [[doc](https://xcat-docs.readthedocs.org/en/2.11/advanced/raid/index.html)]
   * Discover all the RAID devices and disks which can be used to create raid array
   * Add a genesis runcmd ``raidconfig`` to configure the raid array for power server which is based on ``iprconfig``
 
 * Accelerate the genimage process
   * Support to use ``pigz`` to accelerate the process of creating diskless images
 
-* Add ``bmcdiscover`` Command [[manpage](https://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/bmcdiscover.1.html)]
+* Add ``bmcdiscover`` Command [[manpage](https://xcat-docs.readthedocs.org/en/2.11/guides/admin-guides/references/man1/bmcdiscover.1.html)]
   * Discover the BMCs in a specified IP range
   * Support to define the discovered BMC to a xCAT node
 
@@ -95,13 +95,13 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 
 * xcat-core  
 
-  - [xcat-core-2.11-linux.tar.bz2 - RHEL/SLES](http://xcat.org/files/xcat/xcat-core/2.11.x_Linux/xcat-core/xcat-core-2.11-linux.tar.bz2)
-  - [xcat-core-2.11-ubuntu.tar.bz2 - Ubuntu](http://xcat.org/files/xcat/xcat-core/2.11.x_Ubuntu/xcat-core/xcat-core-2.11-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.11-linux.tar.bz2](http://xcat.org/files/xcat/xcat-core/2.11.x_Linux/xcat-core/xcat-core-2.11-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.11-ubuntu.tar.bz2](http://xcat.org/files/xcat/xcat-core/2.11.x_Ubuntu/xcat-core/xcat-core-2.11-ubuntu.tar.bz2)
 
 * xcat-dep 
 
-  - [xcat-dep-2.11.tar.bz2 - RHEL/SLES](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11.tar.bz2)
-  - **TODO** RESPIN DEP??? [xcat-dep-ubuntu-2.11.tar.bz - Ubuntu](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.tar.bz)
+  - RHEL/SLES - [xcat-dep-2.11.tar.bz2](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11.tar.bz2) [xcat-dep-ubuntu-201511181553.tar.bz2]
+  - Ubuntu - [xcat-dep-ubuntu-2.11.tar.bz](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.tar.bz) [xcat-dep-ubuntu-201511181553.tar.bz]
 
 
 ## Test Environment
@@ -120,7 +120,7 @@ TBD
 
 ## Restrictions and Known Problems
 
-* [Issue #471](https://github.com/xcat2/xcat-core/issues/471): Firmware Update using xCAT ``rflash`` is not stable enough to select accurate wait time before upgrading. You'd better set the ``rflash_delay`` attribute in site table to adjust the wait time before running ``rflash`` command. We suggest setting this value to 70 which means waiting 70 seconds after BMC reset cold.  
+* [Issue #471](https://github.com/xcat2/xcat-core/issues/471): Firmware Update using xCATs ``rflash`` command is not stable enough to select accurate delay time after issuing a ``reset cold`` and starting the firmware update on IBM Power S822LC systems. If ``rflash`` fails, modify the ``rflash_delay`` attribute in site table to adjust the delay time.  The default value is 120 seconds and we suggest setting this value to 70 and retry. 
 
 * [Issue #71](https://github.com/xcat2/xcat-core/issues/71): The package ``util-linux`` cannot be upgraded to latest version in Ubuntu 14.04.3 diskless systems. The root cause is a dependency of this package has been changed. 
 
