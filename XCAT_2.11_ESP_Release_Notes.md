@@ -144,3 +144,5 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 * [Issue #233](https://github.com/xcat2/xcat-core/issues/233): Output messages from ``rinv`` needs to be supported/corrected
 
 * [Issue #234](https://github.com/xcat2/xcat-core/issues/234): Output messages from ``rvitals`` need to be supported/corrected 
+
+* [Issue #398](https://github.com/xcat2/xcat-core/issues/398): Install OFED fail for diskful compute node.
