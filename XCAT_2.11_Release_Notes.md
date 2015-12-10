@@ -105,18 +105,11 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 
 
 ## Test Environment
-#### xCAT dependency package verified with this xCAT release: 
-
-TBD
-
-#### Operating Systems which have been verified:
-
-* RHEL 7.2 LE
-* Ubuntu 14.04.03
-
-#### Hardware Platform which have been verified:  
-
-* IBM Power Systems S822LC 
+#### Hardware Platform and Operating Systems which have been verified:
+|                     |                        | 
+|---------------------|------------------------|
+| Hardware  Platform  |   Operation System     |
+| IBM Power S822LC    |   RHELS7.2             |  
 
 ## Restrictions and Known Problems
 
