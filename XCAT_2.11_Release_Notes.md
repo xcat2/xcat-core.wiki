@@ -106,10 +106,18 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
-|                     |                        | 
+| Hardware  Platform  | Operation System       | 
 |---------------------|------------------------|
-| Hardware  Platform  |   Operation System     |
 | IBM Power S822LC    |   RHELS7.2             |  
+| IBM Power S822LC    |   Ubuntu14.04.3        |  
+| IBM Power S822LC    |   SLES12               |
+| IBM Power S822LC    |   SLES12 SP1           |
+| IBM Power 750       |   RHELS7.2             |
+| IBM Power 750       |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   RHELS7.2             |
+| iDataPlex M4 DX360  |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   Ubuntu14.04.3        |
+| IBM Power S822LC    |   PowerKVM3.1          |
 
 ## Restrictions and Known Problems
 
