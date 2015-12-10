@@ -134,9 +134,7 @@ TBD
     # chdef <noderange> -p addkcmdline="modprobe.blacklist=nvidiafb"
    ```
 
-* [Issue #236](https://github.com/xcat2/xcat-core/issues/236): The function to set the IP address of the BMC using the ``rspconfig`` for IBM Power System S822LC does not work. 
-  
-  **I THINK 236 IS NOT THE RIGHT ISSUE for this problem**
+* The function to set the IP address of the BMC using the ``rspconfig`` for IBM Power System S822LC does not work. 
   
   **Work around**: Recycle the power of the server after the IP address has been changed using the ``rspconfig`` to have the IP take effect.
 
