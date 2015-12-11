@@ -101,7 +101,7 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 * xcat-dep 
 
   - RHEL/SLES - [xcat-dep-2.11.tar.bz2](http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11.tar.bz2) [xcat-dep-ubuntu-201511181553.tar.bz2]
-  - Ubuntu - [xcat-dep-ubuntu-2.11.tar.bz](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.tar.bz) [xcat-dep-ubuntu-201511181553.tar.bz]
+  - Ubuntu - [xcat-dep-ubuntu-2.11.tar.bz2](http://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.tar.bz2) [xcat-dep-ubuntu-201511181553.tar.bz2]
 
 
 ## Test Environment
