@@ -4,7 +4,7 @@ The mini-design of post.xcat restructure
 Background
 ----------
 
-As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. For redhat7, enhance the output of log information.
+As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. For redhat7 and SLES 12, enhance the output of log information.
 
 **critical error**
 
