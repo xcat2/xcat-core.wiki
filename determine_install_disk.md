@@ -43,6 +43,7 @@ In the purpose of making maintenance easier and resolving the potential issue, a
 4. If the install_disk still can not be found, the install_disk will be “/dev/sda”
 
 **The problems are:**
+
 1. There is no edd_id command in RH7.x and Sles 12.x
 
 2. The disk name /dev/sd* may change, the current logic may return another hard disk when reinstalling. 
