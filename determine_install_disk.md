@@ -1,19 +1,16 @@
-Mini-design for determining proper install disk
-===============================================
+#Mini-design for determining proper install disk
 
-Background
----------- 
+##Background
+ 
 For RedHat/Ubuntu/Sles/PowerKVM, the method to choose installation disk are different, but with similar logic. It is inconvenient for maintenance.
  
 The current logic also contain a potential issue that it may choose different installation disk when reinstalling which will cause multiple OS be installed on the sever. 
 
 In the purpose of making maintenance easier and resolving the potential issue, a new single getinstdisk script is needed for all of those 4 OS.
 
-The current method
-``````````````````
+##The current method
 
-For RedHat and Sles
-'''''''''''''''''''
+###For RedHat and Sles
 
 1. check /dev/vd*
 
@@ -50,8 +47,7 @@ For RedHat and Sles
 
 2. The disk name /dev/sd* may change, the current logic may return another hard disk when reinstalling. 
 
-For PowerKVM
-''''''''''''
+###For PowerKVM
 
 1. check disks in /proc/partitions
 
@@ -75,8 +71,7 @@ For each disk
 
 2. More steps are same with the script for Redhat and Sles.
 
-For Ubuntu
-''''''''''
+###For Ubuntu
 
 1. check partitions that list by “list-devices partition”
   
@@ -100,8 +95,7 @@ For Ubuntu
 2. Sort disk with DEVPATH will fail if the disk is put to another slot. 
 
 
-The final solution
-``````````````````
+##The final solution
 
   Based on the analysis above and the fact that each physical disk must have an unique WWN(for more info about WWN, pls reference https://en.wikipedia.org/wiki/World_Wide_Name), the new solution are like this:
 
