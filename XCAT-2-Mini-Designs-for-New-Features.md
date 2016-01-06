@@ -21,6 +21,7 @@ Table of Contents
   * [post.xcat_restructure](post.xcat_restructure) (Yang Peng)
   * [enhancement_for_determining_install_disk](determine_install_disk) (Xu Wei)
   * [confignetwork_configure_consistent_devicename](confignetwork_configure_consistent_devicename) (Bai Yuan)
+  * [docker instances lifecycle management] (docker_instances_lifecycle_management) (Er Tao)
 
 ## xCAT 2.11 Mini-Designs
   * [Predict_long_nicname_for_RH7](Predict_long_nicname_for_RH7) (Wei Hua)
