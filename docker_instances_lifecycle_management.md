@@ -32,80 +32,79 @@ Notes: The dockerflag is a JSON string which will be used as parameters to creat
 ##  The docker instance management commands
 
 ### Create a docker instance
-
-#mkdocker <node> [image=<image_name>  [command=<command>] [addkcmdline=<docker_flags>]]
+    mkdocker <node> [image=<image_name>  [command=<command>] [addkcmdline=<docker_flags>]]
 
 This command can be used to create a docker instance with the image and command specified. 
 If addkcmdline is used, its parameter will also be included in the request to create docker instance.
 For more information about the parameters can be specified for “addkcmdline”, please reference https://docs.docker.com/engine/reference/api/docker_remote_api_v1.21/.
 
 Note:  You can also use *def command to modify the image, command, addkcmdline attribute for a docker node. 
-       For example, to have the docker node “host1c1” running “ubuntu” image and with “date” command:  
-       #chdef host1c1 provmethod=ubuntu:date
+
+For example, to have the docker node “host1c1” running “ubuntu” image and with “date” command:  
+
+    chdef host1c1 provmethod=ubuntu:date
 
 ### Remove a docker instance
-
-#rmdocker <node>
+    rmdocker <node>
 
 ### List docker information
-
-#lsdocker <node> [-l|—logs]
+    lsdocker <node> [-l|—logs]
 
 The command will output the docker info in JSON format. If the node is a docker host, all the running containers will be returned. 
 
 If option -l or —logs specified, the docker logs will be returned.
 
-Operate docker
+### Operate docker
 
-# rpower <node>  on/off/restart/pause/unpause/state
+    rpower <node>  on/off/restart/pause/unpause/state
 
-For rpower on, it can be used to start a docker container.
-For rpower off, it can be used to stop a docker container.
-For rpower restart, it can be used to restart a docker container.
-For rpower pause, it can be used to pause all processes within a docker container.
-For rpower unpause, it can be used to unpause all processes within a docker container..
-For rpower state, it can be used to check the container status, running/stop/exited/created.…
+ For rpower on, it can be used to start a docker container.\
+ For rpower off, it can be used to stop a docker container.\
+ For rpower restart, it can be used to restart a docker container.\
+ For rpower pause, it can be used to pause all processes within a docker container.\
+ For rpower unpause, it can be used to unpause all processes within a docker container. \
+ For rpower state, it can be used to check the container status, running/stop/exited/created.…
 
 ## The commands internal interfaces
 
 Basically, the commands above are done through a series of RESTAPI operations. The interfaces are:
 
-**For mkdocker**
+### For mkdocker
+    POST  /containers/create
 
-# POST  /containers/create
+### For rmdocker
+    DELETE /containers/(docker_name)
 
-**For rmdocker**
-
-# DELETE /containers/(docker_name)
-
-**For lsdocker**
+### For lsdocker
 
 If the destination node is a docker host: 
-# GET /containers/json
+
+    GET /containers/json
 
 If the destination node is a docker container:
-# GET /containers/(docker_name)/json
+
+    GET /containers/(docker_name)/json
 
 To get docker logs:
-# GET /containers/(docker_name)/logs?stderr=1&stdout=1
 
-**For rpower**
-rpower on:
-# POST /containers/(docker_name)/start
+    GET /containers/(docker_name)/logs?stderr=1&stdout=1
 
-rpower off:
-# POST /containers/(docker_name)/stop
+### For rpower
+#### rpower on:
+    POST /containers/(docker_name)/start
 
-rpower restart:
-# POST /containers/(docker_name)/restart
+#### rpower off:
+    POST /containers/(docker_name)/stop
 
-rpower pause:
-# POST /containers/(docker_name)/pause
+#### rpower restart:
+    POST /containers/(docker_name)/restart
 
-rpower unpause:
-# POST /containers/(docker_name)/unpause
+#### rpower pause:
+    POST /containers/(docker_name)/pause
 
-rpower state:
-# GET /containers/(docker_name)/json
+#### rpower unpause:
+    POST /containers/(docker_name)/unpause
+
+#### rpower state:
+    GET /containers/(docker_name)/json
 Note: For rpower state, the State.Status attribute in the response needed to be returned.
- 
