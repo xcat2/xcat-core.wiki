@@ -108,3 +108,101 @@ To get docker logs:
 #### rpower state:
     GET /containers/(docker_name)/json
 Note: For rpower state, the State.Status attribute in the response needed to be returned.
+
+# The implementation details
+
+The main code logic include 3 parts
+ * The hash table that store the mapping of command and its state_machine_engine.
+ * The hash variable that store the SSL connection and its corresponding node, state…
+ * The main loop to send and read packages to and from docker host
+
+## The hash table
+
+The hash table will be like this:
+
+    %command_states = (
+        rpower => {
+            on => {
+                state_machine_engine => \&signle_state_state_machine_engine,
+                init_method => “POST”,
+                init_url => “/container/#NODE#/start”,
+            },
+            off => {
+                state_machine_engine => \&signle_state_state_machine_engine,
+                init_method => “POST”,
+                init_url => “/container/#NODE#/stop”,
+            },
+            …
+        },
+    );
+
+## The hash variable to store node related info
+
+The hash variable structure will be like this:
+
+    %node_hash_variable = (
+        $SSL_connection => {
+            node => $node,
+            state => $current_state,
+            state_machine_engine => $state_machine_for_the_command,
+        },
+    );
+
+This hash variable is generated dynamically only after the SSL connection is created, so there will be no where that define this structure. 
+
+## The main loop
+
+The main loop need to deal with 2 things.
+ * controlling number of sessions can be running in the same time
+ * process the response and start state machine engine for all nodes.
+
+The function deal_with_rsp()
+
+    for the sockets have data received
+        read data and write (data, the corresponding node and state_machine_engine) into a data array.
+        decrease the pending response counter that recording how many response were expected.
+    
+    deal with the data array about the received the data
+        the state_machine_engine will be triggered here        
+
+    return the pending response counter.
+
+The function init_session($node)
+
+    create a SSL connection for the specified node
+    increase the $num_of_concurrent_sessions if SSL connection is created succeed.
+    add the SSL connection into select or epoll waiting fds
+    send out request based on init_method and init_url
+    increase the pending response counter 
+    change state for the node to WAIT_FOR_RES accordingly
+    return whether the SSL connection is created successful
+
+The function state_machine_engine for each command
+
+    parse out the http response status codes
+    based on the current node state and status codes, output msg, such as done or failed
+    If there is nothing more needed to do
+        remove the SSL connection from the select or epoll waiting fds.
+        decrease the $num_of_concurrent_sessions.
+    Else
+        send out the request accordingly from the SSL connection
+        increase the pending response counter
+        change state for the node.
+
+The code logic for main_loop:
+
+    while (1) 
+
+            if (the node array that stores nodes which hadn’t been dealt with is empty) and (pending response counter equal 0)   # It means all nodes have been dealt, and no more response is expected, the loop will end 
+                break;
+    
+            if num_of_concurrent_sessions less than concurrent_sessions_allowed
+                       (# concurrent_sessions_allowed is a variable which can be calculated before)
+
+                init_session($node, …) # The node is shifted from the node_array that stores nodes which hadn’t been dealt with    
+
+            endif (# if num_of_concurrent_sessions…)
+
+            deal_with_rsp();   
+            
+    end of while(1)
