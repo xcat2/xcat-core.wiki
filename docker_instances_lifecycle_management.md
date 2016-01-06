@@ -31,9 +31,9 @@ Notes: The dockerflag is a JSON string which will be used as parameters to creat
 
 ##  The docker instance management commands
 
- ### Create a docker instance
+### Create a docker instance
 
- #mkdocker <node> [image=<image_name>  [command=<command>] [addkcmdline=<docker_flags>]]
+#mkdocker <node> [image=<image_name>  [command=<command>] [addkcmdline=<docker_flags>]]
 
 This command can be used to create a docker instance with the image and command specified. 
 If addkcmdline is used, its parameter will also be included in the request to create docker instance.
@@ -49,7 +49,7 @@ Note:  You can also use *def command to modify the image, command, addkcmdline a
 
 ### List docker information
 
-# lsdocker <node> [-l|—logs]
+#lsdocker <node> [-l|—logs]
 
 The command will output the docker info in JSON format. If the node is a docker host, all the running containers will be returned. 
 
@@ -70,15 +70,15 @@ For rpower state, it can be used to check the container status, running/stop/exi
 
 Basically, the commands above are done through a series of RESTAPI operations. The interfaces are:
 
-For mkdocker
+**For mkdocker**
 
 # POST  /containers/create
 
-For rmdocker
+**For rmdocker**
 
 # DELETE /containers/(docker_name)
 
-For lsdocker
+**For lsdocker**
 
 If the destination node is a docker host: 
 # GET /containers/json
@@ -89,7 +89,7 @@ If the destination node is a docker container:
 To get docker logs:
 # GET /containers/(docker_name)/logs?stderr=1&stdout=1
 
-For rpower
+**For rpower**
 rpower on:
 # POST /containers/(docker_name)/start
 
