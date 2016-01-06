@@ -15,7 +15,7 @@ If you are looking for xCAT documentation, it is located on [ReadTheDocs](http:/
   * [RC4 Bar Mitzvah Attack for SSL/TLS](RC4 Bar Mitzvah Attack)
   * [OpenSSL 1.0.2 ClientHello sigalgs DoS](OpenSSL 1.0.2 ClientHello sigalgs DoS)
   * [FREAK Attack CVE-2015-0204](FREAK Attack)
-  * [SSLv3 POODLE Attack CVE-2014-3566](SSLv3 POODLE Attack CVE-2014-3566)
+  * [SSLv3 POODLE Attack CVE-2014-3566](2014_11_04_Poodle_Attack)
   * [Heartbleed bug vulnerability CVE-2014-0160](Heartbleed bug vulnerability CVE-2014-0160)
   * [Bash vulnerablity CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278](2014_10_01_Bash_vulnerability)
 
