@@ -1,6 +1,10 @@
-Note: this wiki is only for designs, wish list, release notes and security notices, the xCAT user documentation is at [ReadTheDocs](http://xcat-docs.readthedocs.org/en/latest/)
+This wiki page is intended for xCAT mini-designs, wish lists, and security notices.  
+If you are looking for xCAT documentation, it is located on [ReadTheDocs](http://xcat-docs.readthedocs.org)
 
+## Mini-Designs
 * [xCAT Designs](XCAT 2 Mini Designs for New Features)
+
+## Wish List 
 * [Wish List for xCAT](Wish_List_for_xCAT_2)
 
 ## Security Notices
@@ -13,11 +17,7 @@ Note: this wiki is only for designs, wish list, release notes and security notic
   * [FREAK Attack CVE-2015-0204](FREAK Attack)
   * [SSLv3 POODLE Attack CVE-2014-3566](SSLv3 POODLE Attack CVE-2014-3566)
   * [Heartbleed bug vulnerability CVE-2014-0160](Heartbleed bug vulnerability CVE-2014-0160)
-  * [Bash vulnerablity CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278](Bash vulnerablity CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278)
-
-
-
-  
+  * [Bash vulnerablity CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278](2014_10_01_Bash_vulnerability)
 
 
 * * *
