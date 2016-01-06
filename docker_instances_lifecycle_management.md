@@ -206,3 +206,19 @@ The code logic for main_loop:
             deal_with_rsp();   
             
     end of while(1)
+
+# Other Design Considerations
+
+    Required reviewers: Cheng Long, Wang Jun Xia
+    Required approvers: Wang Xiao Peng
+    Database schema changes: N/A
+    Affect on other components: N/A
+    External interface changes, documentation, and usability issues: N/A
+    Packaging, installation, dependencies: N/A
+    Portability and platforms (HW/SW) supported: N/A
+    Performance and scaling considerations: N/A
+    Migration and coexistence: N/A
+    Serviceability: N/A
+    Security: N/A
+    NLS and accessibility: N/A
+    Invention protection: N/A
