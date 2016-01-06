@@ -24,9 +24,9 @@ The docker instance will be treat as a normal node in xCAT, the definition can b
         provmethod=<image:command>
         status=<create|running|stop|…>
 
-Notes: The dockerflag is a JSON string which will be used as parameters to create a docker, it will map to vm.othersettings
-The dockerhost is the host on which the docker run, it will map to vm.host.
-The dockercpus is the CPUs in which to allow a container execution, it will map to vm.cpus.
+Notes: The dockerflag is a JSON string which will be used as parameters to create a docker, it will map to vm.othersettings. 
+The dockerhost is the host on which the docker run, it will map to vm.host. 
+The dockercpus is the CPUs in which to allow a container execution, it will map to vm.cpus. 
 The dockermemory means the size of memory available to a container, it will map to vm.memory.
 
 ##  The docker instance management commands
@@ -58,12 +58,12 @@ If option -l or —logs specified, the docker logs will be returned.
 
     rpower <node>  on/off/restart/pause/unpause/state
 
- For rpower on, it can be used to start a docker container.
- For rpower off, it can be used to stop a docker container.
- For rpower restart, it can be used to restart a docker container.
- For rpower pause, it can be used to pause all processes within a docker container.
- For rpower unpause, it can be used to unpause all processes within a docker container.
- For rpower state, it can be used to check the container status, running/stop/exited/created.…
+For rpower on, it can be used to start a docker container.    
+For rpower off, it can be used to stop a docker container.     
+For rpower restart, it can be used to restart a docker container.      
+For rpower pause, it can be used to pause all processes within a docker container.    
+For rpower unpause, it can be used to unpause all processes within a docker container.   
+For rpower state, it can be used to check the container status, running/stop/exited/created.…
 
 ## The commands internal interfaces
 
