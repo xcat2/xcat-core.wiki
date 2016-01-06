@@ -123,12 +123,12 @@ The hash table will be like this:
     %command_states = (
         rpower => {
             on => {
-                state_machine_engine => \&signle_state_state_machine_engine,
+                state_machine_engine => \&single_state_state_machine_engine,
                 init_method => “POST”,
                 init_url => “/container/#NODE#/start”,
             },
             off => {
-                state_machine_engine => \&signle_state_state_machine_engine,
+                state_machine_engine => \&single_state_state_machine_engine,
                 init_method => “POST”,
                 init_url => “/container/#NODE#/stop”,
             },
@@ -177,18 +177,19 @@ The function init_session($node)
     change state for the node to WAIT_FOR_RES accordingly
     return whether the SSL connection is created successful
 
-The function state_machine_engine for each command
+The function single_state_state_machine_engine for state machine engine
 
     parse out the http response status codes
-    based on the current node state and status codes, output msg, such as done or failed
-    If there is nothing more needed to do
-        remove the SSL connection from the select or epoll waiting fds.
-        decrease the $num_of_concurrent_sessions.
-    Else
-        send out the request accordingly from the SSL connection
-        increase the pending response counter
-        change state for the node.
-
+    switch $curr_state
+    case WAIT_FOR_RES:
+        if ($http_status_code OK) print "done"
+        else print "failed"
+    default: 
+        print "failed"
+    
+    remove the SSL connection from the select or epoll waiting fds.
+    decrease the $num_of_concurrent_sessions.
+    
 The code logic for main_loop:
 
     while (1) 
