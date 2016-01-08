@@ -32,11 +32,11 @@ The dockermemory means the size of memory available to a container, it will map 
 ##  The docker instance management commands
 
 ### Create a docker instance
-    mkdocker <node> [image=<image_name>  [command=<command>] [addkcmdline=<docker_flags>]]
+    mkdocker <node> [image=<image_name>  [command=<command>] [dockerflag=<docker_flags>]]
 
 This command can be used to create a docker instance with the image and command specified. 
-If addkcmdline is used, its parameter will also be included in the request to create docker instance.
-For more information about the parameters can be specified for “addkcmdline”, please reference https://docs.docker.com/engine/reference/api/docker_remote_api_v1.21/.
+If dockerflag is used, its parameter will also be included in the request to create docker instance.
+For more information about the parameters can be specified for “dockerflag”, please reference https://docs.docker.com/engine/reference/api/docker_remote_api_v1.21/.
 
 Note:  You can also use *def command to modify the image, command, addkcmdline attribute for a docker node. 
 
@@ -56,10 +56,10 @@ If option -l or —logs specified, the docker logs will be returned.
 
 ### Operate docker
 
-    rpower <node>  on/off/restart/pause/unpause/state
+    rpower <node>  start/stop/restart/pause/unpause/state
 
-For rpower on, it can be used to start a docker container.    
-For rpower off, it can be used to stop a docker container.     
+For rpower start, it can be used to start a docker container.    
+For rpower stop, it can be used to stop a docker container.     
 For rpower restart, it can be used to restart a docker container.      
 For rpower pause, it can be used to pause all processes within a docker container.    
 For rpower unpause, it can be used to unpause all processes within a docker container.   
@@ -90,10 +90,10 @@ To get docker logs:
     GET /containers/(docker_name)/logs?stderr=1&stdout=1
 
 ### For rpower
-#### rpower on:
+#### rpower start:
     POST /containers/(docker_name)/start
 
-#### rpower off:
+#### rpower stop:
     POST /containers/(docker_name)/stop
 
 #### rpower restart:
@@ -122,13 +122,13 @@ The hash table will be like this:
 
     %command_states = (
         rpower => {
-            on => {
-                state_machine_engine => \&single_state_state_machine_engine,
+            start => {
+                state_machine_engine => \&single_state_engine,
                 init_method => “POST”,
                 init_url => “/container/#NODE#/start”,
             },
-            off => {
-                state_machine_engine => \&single_state_state_machine_engine,
+            stop => {
+                state_machine_engine => \&single_state_engine,
                 init_method => “POST”,
                 init_url => “/container/#NODE#/stop”,
             },
