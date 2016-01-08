@@ -177,7 +177,7 @@ The function init_session($node)
     change state for the node to WAIT_FOR_RES accordingly
     return whether the SSL connection is created successful
 
-The function single_state_state_machine_engine for state machine engine
+The function single_state_engine for state machine engine
 
     parse out the http response status codes
     switch $curr_state
