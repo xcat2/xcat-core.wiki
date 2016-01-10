@@ -17,6 +17,7 @@ The docker instance will be treat as a normal node in xCAT, the definition can b
         dockerhost=host1
         dockercpus=xx                                      
         dockermemory=xx
+        dockernics=xx
         groups=docker
         ip=10.0.0.1
         mac=xx:xx:xx:xx:xx:xx
@@ -28,6 +29,7 @@ Notes: The dockerflag is a JSON string which will be used as parameters to creat
 The dockerhost is the host on which the docker run, it will map to vm.host. 
 The dockercpus is the CPUs in which to allow a container execution, it will map to vm.cpus. 
 The dockermemory means the size of memory available to a container, it will map to vm.memory.
+The dockernics is the bridges on which the docker will be created, it will map to vm.nics.
 
 ##  The docker instance management commands
 
