@@ -9,10 +9,12 @@ Currently, the rscan command didn't support to get the kvm guests information fr
 This design will support rscan command to scan kvmhost to get the virtual machine list.
 
 Support Options:
+```
 -w write the different kvm guest information in xCAT tables and output conflict information if occurs.
 -u update the same kvm guest.
 -n write the different kvm guest information in xCAT tables.
 -z stanza output. 
+```
 
 The interfaces details
 ----------------------
