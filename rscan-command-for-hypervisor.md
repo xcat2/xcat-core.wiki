@@ -40,8 +40,10 @@ kvm    kvm2   kvmhost1     21      2       2048       br0     /install/vms/kvm2.
 kvm    kvm1   kvmhost2     43      2       2048       br0     /install/vms/kvm1.hda.qcow2
 kvm    kvm2   kvmhost2             2       2048       br0     /install/vms/kvm2.hda.qcow2
 ```
-And writes or update the kvm guests information in the xCAT database tables. 
+And writes or update the kvm guests information in the xCAT database tables.
+
 These are some scenarios we need to take care of.
+
 2.1 Command: rscan [noderange] -w
 Scenario 1
 If the xCAT database tables don't have the kvm1 guest information. While rscan command find that kvmhost1 have kvm1 guest information and kvmhost2 have another kvm1 guest information. Which kvm1 guest information will be write in the database.
