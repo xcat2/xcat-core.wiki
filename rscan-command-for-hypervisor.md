@@ -44,25 +44,44 @@ And writes or update the kvm guests information in the xCAT database tables.
 
 These are some scenarios we need to take care of.
 
-2.1 Command: rscan [noderange] -w
-Scenario 1
+1. Command: rscan [noderange] -w
+
+a) Scenario 1
+
 If the xCAT database tables don't have the kvm1 guest information. While rscan command find that kvmhost1 have kvm1 guest information and kvmhost2 have another kvm1 guest information. Which kvm1 guest information will be write in the database.
+
 Solution: 
+
 Write the last kvm1 guest information to be found in the database and output the conflict information.
-Scenario 2
+
+b) Scenario 2
+
 If the xCAT database tables have kvm1 guest information, this kvm1 belong to the kvmhost1. While rscan command find that kvmhost2 have another kvm1 guest informaiton. Should this kvm1 guest information from kvmhost1 will be overwrited by the kvm1 guest information from kvmhost2?
+
 Solution:
+
 Don't overwrite the kvm1 guest information from kvm1host1 and output the conflict information.
-2.2 Command: rscan [noderange] -u
-Scenario 1
+
+2. Command: rscan [noderange] -u
+
+a) Scenario 1
+
 If the xCAT database tables don't have the kvm1 guest information. While rscan command find that kvmhost1 have kvm1 guest information and kvmhost2 have another kvm1 guest information. What to do next?
+
 Solution: 
+
 Don't write the kvm1 guest information to the xCAT database tables.
-Scenario 2
+
+b) Scenario 2
+
 If the xCAT database tables have kvm1 guest information. While rscan command find that kvmhost1 have kvm1 guest information and kvmhost2 have another kvm1 guest information. How to identify which kvm1 guest information will be updated?
+
 Solution:
+
 If the kvm1 guest information from xCAT database tables have the same name and vmhost with kvm1 guest information from the kvmhost1. Then update the kvm1 guest information from kvmhost1. 
+
 3. Command: rscan kvm -z
+
 The output will looks like:
 ```
 # <xCAT data object stanza file>
