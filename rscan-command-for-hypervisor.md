@@ -27,8 +27,9 @@ type    name    hypervisor   id      cpu    memory  nic     disk
 kvm    kvm1   kvmhost1     41      2       2048       br0     /install/vms/kvm1.hda.qcow2
 kvm    kvm2   kvmhost1     21      2       2048       br0     /install/vms/kvm2.hda.qcow2
 kvm    kvm1   kvmhost2     43      2       2048       br0     /install/vms/kvm1.hda.qcow2
-kvm    kvm2   kvmhost2               2       2048       br0     /install/vms/kvm2.hda.qcow2
+kvm    kvm2   kvmhost2             2       2048       br0     /install/vms/kvm2.hda.qcow2
 ```
+
 2. Command: **rscan [noderange] -w** or **rscan [noderange] -u** or **rscan [noderange] -n**
 
 The output will looks like:
@@ -37,7 +38,7 @@ type    name    hypervisor   id      cpu    memory  nic     disk
 kvm    kvm1   kvmhost1     41      2       2048       br0     /install/vms/kvm1.hda.qcow2
 kvm    kvm2   kvmhost1     21      2       2048       br0     /install/vms/kvm2.hda.qcow2
 kvm    kvm1   kvmhost2     43      2       2048       br0     /install/vms/kvm1.hda.qcow2
-kvm    kvm2   kvmhost2               2       2048       br0     /install/vms/kvm2.hda.qcow2
+kvm    kvm2   kvmhost2             2       2048       br0     /install/vms/kvm2.hda.qcow2
 ```
 And writes or update the kvm guests information in the xCAT database tables. 
 These are some scenarios we need to take care of.
