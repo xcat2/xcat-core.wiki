@@ -4,11 +4,15 @@ The mini-design of post.xcat restructure
 Background
 ----------
 
-As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. For ``redhat7`` and ``SLES 12``, enhance the output of log information.
+As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN(/var/log/xcat/) and the node(/var/log/xcat/xcat.log). 
+
+This mini-design support the ``redhat`` and ``sles``.
+
+With xcatdebugmode off, only the critical error will output if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
 
 **critical error**
 
-Solution: write this error information on the node and MN, halt the system. And update the node status to ``failed`` on MN about this node.
+Solution: write this error information to the node(/var/log/xcat/xcat.log) and MN(/var/log/xcat/), halt the system. And update the node status to ``failed`` on MN about this node.
 
     1. openssl is not installed on the system
     2. download the postscripts failure
@@ -21,15 +25,13 @@ Solution: write this error information on the node and MN, halt the system. And 
         The mypostscript file is used to generate the mypostscript.post and other files. If this file can't generate with these two methods, then the error happens. 
 
 **plain error**
-
-Solution: write this error information on the node and MN, but not halt the system.
+Solution: write this error information to the node(/var/log/xcat/xcat.log) and MN(/var/log/xcat), but not halt the system.
 
     1. download the precreate mypostscript file failure
     2. create the mypostscript.post file failure
     3. create the xcatpostinit1 file failure
     4. create the xcatinstallpost file failure
     5. create the xcatdsklspost file failure
-    6. create the mypostscript file failure
 
 
 Code Logic and Process
@@ -63,80 +65,72 @@ When xcatdebugmode is on, the log information will be saved.
     sleep 16
 
     2. Before download postscripts from the management node, exam whether the openssl is installed or not, if not the output will looks like.
-    /usr/bin/openssl does not exist, hang ...
+    /usr/bin/openssl does not exist, halt ...
 
     3. Generate the xcatinfo file. Output:
     /opt/xcat/xcatinfo generated
 
     4. When download postscripts file from the management node
         1. Show this message as a reminder that we are going to download the postscripts
-        trying to download postscripts from http:///install/postscripts/
+        trying to download postscripts from http://$MASTER_IP$INSTALLDIR/postscripts/
         2. If the system have no wget command, we can't download. Output:
-        /usr/bin/wget does not exist, hang ...
+        /usr/bin/wget does not exist, halt ...
         3. It's time to download the postscripts file from the management node.
             1. If the postscripts downloaded sucessfully, the output will looks like:
             postscripts downloaded successfully
             2. If we can't download the postscripts, the output will looks like:
-            failed to download postscripts from http://$i$INSTALLDIR/postscripts/, hang ...
+            failed to download postscripts from http://$MASTER_IP$INSTALLDIR/postscripts/, halt ...
 
-    5. Now we generate the getpostscript file
+    5. Now we generate the mypostscript file
         1. According the precreated mypostscript file
             1. Show this message as a reminder that we are going to download the precreated mypostscript file. 
-            trying to download precreated mypostscript file http://$i$TFTPDIR/mypostscripts/mypostscript.$NODE
-            2. If the  precreated mypostscript file download sucessfully, the output will looks like:
+            trying to download precreated mypostscript file http://$MASTER_IP$TFTPDIR/mypostscripts/mypostscript.$NODE
+            2. If the  precreated mypostscript file download successfully, the output will looks like:
             precreated mypostscript downloaded successfully
         2. According the getpostscript.awk
             1. If we can't download the precreated mypostscript, then we will try to generate the getpostscript file using getpostscript.awk. Show this message as a reminder that we are going to generate it.
             failed to download precreated mypostscript, trying to generate with getpostscript.awk
             2. If the getpostscript.awk file don't exist, the output will looks like:
-            /xcatpost/getpostscript.awk does not exist, hang ...
+            /xcatpost/getpostscript.awk does not exist, halt ...
         3. If this file can't generate with these two methods, the output will looks like:
-        generate mypostscript file failure, hang ...
+        generate mypostscript file failure, halt ...
         4. If this file generated successfully, output:
         generate mypostscript file successfully
 
-    6. Now we output the run_ps subroutine and append the mypostscript file content to recreate mypostscript file.
-        1. If successfully generated, output:
-        mypostscript generated successfully
-        2. If failed to generate, output:
-        failed to generate mypostscript file, hang ...
-
-    7. Time to generate mypostscript.post
+    6. Time to generate mypostscript.post
         1. If successfully generated, output:
         /xcatpost/mypostscript.post generated
         2. If failed to generate, output:
         failed to generate /xcatpost/mypostscript.post
 
-    8. Time to generate xcatpostinit1
+    7. Time to generate xcatpostinit1
         1. If successfully generated, output:
         /etc/init.d/xcatpostinit1 generated
         2. If failed to generate, output:
         failed to generate /etc/init.d/xcatpostinit1
+        3. Enable the xcatpostinit1, output:
+        service xcatpostinit1 enabled
 
-    9. Time to generate xcatinstallpost
+    8. Time to generate xcatinstallpost
         1. If successfully generated, output:
         /opt/xcat/xcatinstallpost generated
         2. If failed to generate, output:
-        failed to generate /opt/xcat/xcatdsklspost
+        failed to generate /opt/xcat/xcatinstallpost
 
-    10. Time to generate xcatdsklspost
+    9. Time to generate xcatdsklspost
         1. If successfully generated, output:
         /opt/xcat/xcatdsklspost generated
         2. If failed to generate, output:
         failed to generate /opt/xcat/xcatdsklspost
 
-    11. Time to generate mypostscript
-        1. If successfully generated, output:
-        /xcatpost/mypostscript generated
-        2. If failed to generate, output:
-        failed to generate /xcatpost/mypostscript
-        3. show this message as a reminder that mypostscript will run
+    10. Running mypostscript
+        1. Output this information before running mypostscript:
         running mypostscript
-        4. show this message as a reminder that mypostscript return
+        2. Output this information after running mypostscript:
         mypostscript returned
 
-    12. show this message as a reminder that grub has updated
+    11. show this message as a reminder that grub has updated
         /boot/grub/grub.conf updated
 
-    13. report the installation status
+    12. report the installation status
         finished node installation, reporting status...
