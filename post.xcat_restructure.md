@@ -25,6 +25,7 @@ Solution: write this error information to the node(/var/log/xcat/xcat.log) and M
         The mypostscript file is used to generate the mypostscript.post and other files. If this file can't generate with these two methods, then the error happens. 
 
 **plain error**
+
 Solution: write this error information to the node(/var/log/xcat/xcat.log) and MN(/var/log/xcat), but not halt the system.
 
     1. download the precreate mypostscript file failure
