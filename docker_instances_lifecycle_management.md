@@ -4,6 +4,8 @@ The docker technology is very hot those days, xCAT as a system management tool h
 
 This doc provide more detailed info for basic docker container management with fixed docker host.
 
+Note: This interfaces include in this design are based on docker version 1.9.1 and docker API version 1.21 on linux/x86_64.
+
 # The interfaces
 
 ## The docker instance definition
