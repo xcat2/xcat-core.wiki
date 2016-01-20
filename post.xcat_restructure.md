@@ -15,7 +15,7 @@ On the MN, the error msg will record in the folder ``/var/log/xcat/``
 For ``sles``
 On the node, the running process will output and the critical error will output(/var/log/xcat/xcat.log) too if happens.
 With xcatdebugmode on the plain error will output too if happens.
-On the MN, the error msg will record in the file ``/var/xcat/messages``
+On the MN, the error msg will record in the file ``/var/log/messages``
 
 **critical error**
 
