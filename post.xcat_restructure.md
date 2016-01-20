@@ -12,7 +12,7 @@ For ``redhat7``
 With xcatdebugmode off, only the critical error will output if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
 
 For ``sles``
-The critical error and plain error will output if happens; the running process will output whether xcatdebugmode on or off.
+The running process will output, the critical error and plain error will output too if happens.
 
 **critical error**
 
