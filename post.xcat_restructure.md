@@ -9,10 +9,12 @@ As the code logic in original post.xcat file has some problem. We should identif
 This mini-design support the ``redhat7`` and ``sles11 sles12``.
 
 For ``redhat7``
-With xcatdebugmode off, only the critical error will output if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
+On the node, with xcatdebugmode off, only the critical error will output if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
+On the MN, the error msg will record in the folder ``/var/log/xcat/``
 
 For ``sles``
-The running process will output, the critical error and plain error will output too if happens.
+On the node, the running process will output, the critical error and plain error will output too if happens.
+On the MN, the error msg will record in the folder ``/var/log/xcat/``
 
 **critical error**
 
