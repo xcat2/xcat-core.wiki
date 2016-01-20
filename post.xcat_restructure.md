@@ -8,7 +8,11 @@ As the code logic in original post.xcat file has some problem. We should identif
 
 This mini-design support the ``redhat7`` and ``sles``.
 
+For ``redhat7``
 With xcatdebugmode off, only the critical error will output if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
+
+For ``sles``
+The critical error and plain error will output if happens; the running process will output whether xcatdebugmode on or off.
 
 **critical error**
 
