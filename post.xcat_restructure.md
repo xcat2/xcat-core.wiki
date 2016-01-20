@@ -4,7 +4,7 @@ The mini-design of post.xcat restructure
 Background
 ----------
 
-As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN(/var/log/xcat/) and the node(/var/log/xcat/xcat.log). 
+As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. 
 
 This mini-design support the ``redhat7`` and ``sles11 sles12``.
 
@@ -14,7 +14,7 @@ On the MN, the error msg will record in the folder ``/var/log/xcat/``
 
 For ``sles``
 On the node, the running process will output, the critical error and plain error will output too if happens.
-On the MN, the error msg will record in the folder ``/var/log/xcat/``
+On the MN, the error msg will record in the file ``/var/xcat/messages``
 
 **critical error**
 
