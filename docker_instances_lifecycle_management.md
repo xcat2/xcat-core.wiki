@@ -51,7 +51,7 @@ For example, to have the docker node “host1c1” running “ubuntu” image an
 ### List docker information
     lsdocker <node> [-l|—logs]
 
-The command will output the docker info in JSON format. If the node is a docker host, all the running containers will be returned. 
+The command will list the docker info. If the node is a docker host, all the running containers will be returned. 
 
 If option -l or —logs specified, the docker logs will be returned.
 
