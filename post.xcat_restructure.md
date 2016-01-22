@@ -6,7 +6,7 @@ Background
 
 As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. 
 
-This mini-design support the ``redhat7`` and ``sles11 sles12``.
+This mini-design support the ``redhat6.7 redhat7`` and ``sles11 sles12``.
 
 For ``redhat7``
 On the node, with xcatdebugmode off, only the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
