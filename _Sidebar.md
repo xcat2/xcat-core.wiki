@@ -32,7 +32,7 @@
   * Feb 14, 2011: Watson plays on
 Jeopardy and is managed by xCAT! 
   * [xCAT Release Notes Summary](XCAT_Release_Notes)
-  * [xCAT OS And Hw Support Matrix](XCAT_OS_And_Hardware_Support_Matrix)
+  * [xCAT OS And Hw Support Matrix](http://xcat-docs.readthedocs.org/en/latest/overview/support_matrix.html)
   * [xCAT Test Environment Summary](XCAT_Test_environment_Summary) 
 
 ## History
