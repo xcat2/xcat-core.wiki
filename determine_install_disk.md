@@ -104,39 +104,47 @@ For each disk
 
   For each partition
   
-  1.1 get its disk(move the num in the partition name out) and check whether the disk file(/tmp/$disk)exists. If exists, it means the disk must had OS installed, go to next partition.
+  1.1. Get its disk(move the num in the partition name out) and check whether the disk file(/tmp/xcat.getinstalldisk/$disk)exists. If exists, it means the disk must had OS installed, go to next partition.
 
-  1.2. If the disk file (/tmp/$disk) of the partition does’t exists:
+  1.2. If the disk file (/tmp/xcat.getinstalldisk/$disk) of the partition does’t exist:
 
-    1.2.1. use *udevadm info --query=property —name=/dev/<The partition name> | grep -i ID_FS_TYPE* to check its filesystem type and then mount it to check whether there is kernel file in this partition.
+    1.2.1. Use *udevadm info --query=property —name=/dev/<The partition name> | grep -i ID_FS_TYPE* to check its filesystem type and then mount it to check whether there is kernel file in this partition.
 
-    1.2.2. If the partition have kernel file, use *udevadm info $disk | grep -i ID_WWN* to get WWN for its disk. Then write the diskname and WWN into disk_array. And write the disk file(/tmp/$disk). 
+    1.2.2. If the partition have kernel file, write the disk file(/tmp/xcat.getinstalldisk/$disk). Use *udevadm info $disk | grep -i ID_WWN* and *udevadm info $disk | grep -i DEVPATH* to get WWN and PATH for its disk. If there is WWN information, then write the diskname and WWN into disk_array_wwn.  
+
+    1.2.3. If there is PATH information but no WWN information, write the diskname and PATH into disk_array_path.
+
+    1.2.4. If there is no WWN and PATH information, write the diskname into disk_array_other.
+
+    1.2.5. If there is disk_array_wwn, disk_array is disk_array_wwn. If not, check disk_array_path. If there is disk_array_path, disk_array is disk_array_path. If not, disk_array is disk_array_other.
 
   If there is no disk_array, go to step 2.
 
-  Else, get the disk with the smallest WWN from disk_array and treat it as the install_disk.
+  Else, get the disk with the smallest WWN or PATH from disk_array and treat it as the install_disk. It there is no WWN or PATH, get the first one.
 
 2. Check all disks list in /proc/partitions
 
   For each disk
 
-   use *udevadm info $disk| grep -i ID_WWN* to check whether it have WWN, if not it means it have no physical disk connected, go to next disk.
+   2.1. Use *udevadm info $disk| grep -i ID_WWN* to check whether it have WWN. If has, set the variable prefix as "wwn", has_wwn as 1, and disk_data as WWN information, go to 2.3. If not, check variable has_wwn. If it is 1, check next disk. 
 
-   If the disk have WWN, use *udevadm info --attribute-walk --name /dev/$disk |grep DRIVERS|grep -v '""'|grep -v ‘"sd"'* to check the disk driver and classify it into 3 types:
+   2.2. If has_wwn is 0, use *udevadm info $disk | grep -i DEVPATH* to check whether it have PATH. If has, set the variable prefix as "path", has_path as 1, and disk_data as PATH information, go to 2.3. If not, check variable has_path. If it is 1, check next disk. If it is 0, set prefix as "other" and disk_data as empty.
 
-    **type1: "ata_piix4", "PMC MaxRAID”, ”ahci”, "megaraid_sas"** For the disk whose driver belong to type1, the disk name and WWN will be write into /tmp/class1. 
+   2.3. Use *udevadm info --attribute-walk --name /dev/$disk |grep DRIVERS|grep -v '""'|grep -v ‘"sd"'* to get the disk driver and classify it into 3 types:
+
+    **type1: "ata_piix4", "PMC MaxRAID”, ”ahci”, "megaraid_sas"** For the disk whose driver belong to type1, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class1. 
     
-    **type2: “mptsas”, ”mpt2sas”, "mpt3sas"** For the disk whose driver belong to type2, the disk name and WWN will be write into /tmp/class2.
+    **type2: “mptsas”, ”mpt2sas”, "mpt3sas"** For the disk whose driver belong to type2, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class2.
 
-    **type3: others** For the disk whose driver belong to type3, the disk name and WWN will be write into /tmp/class3.
+    **type3: others** For the disk whose driver belong to type3, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class3.
 
   After disks checking, check the files wrote in the step above.
 
-  If file /tmp/class1 exists, sort it and choose the disk with smallest WWN as the install_disk.
+  If file /tmp/xcat.getinstalldisk/prefix_class1 exists, sort it and choose the disk with smallest disk_data as the install_disk.
 
-  Else, if file /tmp/class2 exists, sort it and choose the disk with smallest WWN as the install_disk.
+  Else, if file /tmp/xcat.getinstalldisk/prefix_class2 exists, sort it and choose the disk with smallest disk_data as the install_disk.
 
-  Else, if file /tmp/class3 exists, sort it and choose the disk with smallest WWN as the install_disk.
+  Else, if file /tmp/xcat.getinstalldisk/prefix_class3 exists, sort it and choose the disk with smallest disk_data as the install_disk.
 
 3. If still no install_disk found, choose “/dev/sda”
 
