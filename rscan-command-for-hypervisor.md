@@ -120,7 +120,7 @@ We need to write the rscan command definition into the kvm.pm file so that the x
 
 * add rscan command in ``handle_commands()`` function
 
-Use the nodehm table in xcat, and the value in mgt column will be uesd to find the kvm.pm file.
+Use the nodehm table in xcat, and the value in mgt column will be used to find the kvm.pm file.
 
 ```
 sub handled_commands {
