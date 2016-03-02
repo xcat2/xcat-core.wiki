@@ -98,7 +98,7 @@ For each disk
 
 ##The final solution
 
-  Based on the analysis above and the fact that each physical disk must have an unique WWN(for more info about WWN, pls reference https://en.wikipedia.org/wiki/World_Wide_Name), the new solution are like this:
+  Based on the analysis above and the fact that each physical disk must have an unique WWN or PATH(for more info about WWN, pls reference https://en.wikipedia.org/wiki/World_Wide_Name), the new solution are like this:
 
 1. Check all partitions list in /proc/partitions
 
@@ -110,17 +110,9 @@ For each disk
 
     1.2.1. Use *udevadm info --query=property —name=/dev/<The partition name> | grep -i ID_FS_TYPE* to check its filesystem type and then mount it to check whether there is kernel file in this partition.
 
-    1.2.2. If the partition have kernel file, write the disk file(/tmp/xcat.getinstalldisk/$disk). Use *udevadm info $disk | grep -i ID_WWN* and *udevadm info $disk | grep -i DEVPATH* to get WWN and PATH for its disk. If there is WWN information, then write the diskname and WWN into disk_array_wwn.  
+    1.2.2. If the partition have kernel file, write the disk file(/tmp/xcat.getinstalldisk/$disk). Add disk name into disk_array.
 
-    1.2.3. If there is PATH information but no WWN information, write the diskname and PATH into disk_array_path.
-
-    1.2.4. If there is no WWN and PATH information, write the diskname into disk_array_other.
-
-    1.2.5. If there is disk_array_wwn, disk_array is disk_array_wwn. If not, check disk_array_path. If there is disk_array_path, disk_array is disk_array_path. If not, disk_array is disk_array_other.
-
-  If there is no disk_array, go to step 2.
-
-  Else, get the disk with the smallest WWN or PATH from disk_array and treat it as the install_disk. It there is no WWN or PATH, get the first one.
+  If there is disk_array, set disks as disk_array. Else, get disks list in /proc/partitions.
 
 2. Check all disks list in /proc/partitions
 
