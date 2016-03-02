@@ -5,7 +5,7 @@
 
 * New Operating System Support
 
-  * AIX 7.2.0
+  * AIX 7.2.0, AIX 7.1.4.1
 
     Diskfull Install
 
