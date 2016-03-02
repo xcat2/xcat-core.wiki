@@ -60,4 +60,31 @@ Only SQLite is supported on AIX 7.2. MySQL and PostgreSQL is not supported on AI
 
 ## Restrictions and Known Problems
 
-* If you want to update both the xCAT and AIX from **AIX7.1 + 2.9.2** to AIX7.2 + xCAT 2.9.3**. please reference: [Issue 691](https://github.com/xcat2/xcat-core/issues/691). The detail steps are listed on issue 691.
+* If you want to update both the xCAT and AIX from **AIX7.1 + xCAT 2.9.2** to **AIX7.2 + xCAT 2.9.3**, following procedure is a good reference:
+
+  1. Update AIX from 7.1 to 7.2 first;
+  2. Remove the incorrect rpm packages which were installed for AIX 7.1
+
+    ~~~~
+     rpm -e perl-Expect-1.21-3 perl-Digest-SHA-5.48-3 perl-IO-Stty-0.03-2 net-snmp-5.7.2-3 net-snmp-devel-5.7.2-3 net-snmp-perl-5.7.2-3  perl-version-0.82-2 perl-Crypt-SSLeay
+    ~~~~
+
+  3. Install xcat dependency packages:
+
+    ~~~~~
+    ./instoss
+    ~~~~~
+  4. If you get the message "ln: 0653-421 /lib/libperl.a exists. Specify -f to remove /lib/libperl.a before linking." when updating xcat-dep , remove symbol link "/lib/libperl.a".
+
+    ~~~~
+    rm /lib/libperl.a
+    ~~~~
+
+  5. Install xCAT
+
+    ~~~~
+    ./instxcat
+    ~~~~
+
+Refer to: [Issue 691](https://github.com/xcat2/xcat-core/issues/691). The detail steps are listed on issue 691.
+
