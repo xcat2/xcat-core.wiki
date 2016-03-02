@@ -56,3 +56,4 @@ Only SQLite is supported on AIX 7.2. MySQL and PostgreSQL is not supported on AI
 
 
 ## Restrictions and Known Problems
+* If you want to update 2.9.2 on aix71 to 2.9.3 on aix72 please reference: https://github.com/xcat2/xcat-core/issues/691. The detail steps are listed on issue 691.
