@@ -17,6 +17,8 @@
 
   * Support the new format 'file -> **(noderange for permitted nodes)** file' in synclist file for file syncing. With this feature you can specify which nodes this entry applies for.
 
+  * Support **updatenode -S -u** for aix to only do update but not install new packages.
+
 ## Test Environment
 ###xCAT core packages tar ball: 
 * [core-aix-2.9.2.tar.gz](http://sourceforge.net/projects/xcat/files/xcat/2.9.x_AIX/core-aix-2.9.2.tar.gz)
@@ -54,5 +56,8 @@ Only SQLite is supported on AIX 7.2. MySQL and PostgreSQL is not supported on AI
 
 * Fix the issue that the customized value in **site.xcatsslversion** will be overwritten when update xCAT. [Issue 569](https://github.com/xcat2/xcat-core/issues/569)
 
+* Fix the issue that the command **rspconfig <node> sshcfg** cannot display the correct state for **sshcfg**. [Issue 352](https://github.com/xcat2/xcat-core/issues/352)
+
 ## Restrictions and Known Problems
-* If you want to update 2.9.2 on aix71 to 2.9.3 on aix72 please reference: https://github.com/xcat2/xcat-core/issues/691. The detail steps are listed on issue 691.
+
+* If you want to update both the xCAT and AIX from **AIX7.1 + 2.9.2** to AIX7.2 + xCAT 2.9.3**. please reference: [Issue 691](https://github.com/xcat2/xcat-core/issues/691). The detail steps are listed on issue 691.
