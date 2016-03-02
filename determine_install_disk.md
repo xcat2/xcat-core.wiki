@@ -114,7 +114,7 @@ For each disk
 
   If there is disk_array, set disks as disk_array. Else, get disks list in /proc/partitions.
 
-2. Check all disks list in /proc/partitions
+2. Check disks get last step
 
   For each disk
 
