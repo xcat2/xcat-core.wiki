@@ -3,17 +3,9 @@
 
 ## New Functions and Changes in Behavior
 
-* New Hardware Support
-
-  * Support IBM Power 8 server
-
-    For the hardware control, only HMC-based hardware management is supported.
-
-    The following hardware control commands have been verified: ``rpower,rcons,rinv,rvitals,rspconfig,rflash``
-
 * New Operating System Support
 
-  * AIX 6.1.9.30 and AIX 7.1.3.45 and AIX 7.2.0
+  * AIX 7.2.0
 
     Diskfull Install
 
@@ -21,7 +13,9 @@
 
     Verified syncfile mechanism
 
+* New Features
 
+  * Support the new format 'file -> **(noderange for permitted nodes)** file' in synclist file for file syncing. With this feature you can specify which nodes this entry applies for.
 
 ## Test Environment
 ###xCAT core packages tar ball: 
@@ -54,6 +48,11 @@ Only SQLite is supported on AIX 7.2. MySQL and PostgreSQL is not supported on AI
 
 ### Hardware Platform which have been verified:  
 
+## Key bug fixes
+
+* Fix the issue that **xcatd** displays error message when performing restart. Fix the issue that restart xcatd causes core dump on AIX. [Issue 573](https://github.com/xcat2/xcat-core/issues/573)
+
+* Fix the issue that the customized value in **site.xcatsslversion** will be overwritten when update xCAT. [Issue 569](https://github.com/xcat2/xcat-core/issues/569)
 
 ## Restrictions and Known Problems
 * If you want to update 2.9.2 on aix71 to 2.9.3 on aix72 please reference: https://github.com/xcat2/xcat-core/issues/691. The detail steps are listed on issue 691.
