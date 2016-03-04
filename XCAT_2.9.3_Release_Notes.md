@@ -46,9 +46,14 @@ The following xCAT dependency packages were built against AIX 7.2
 Only SQLite is supported on AIX 7.2. MySQL and PostgreSQL is not supported on AIX 7.2.
 
 ### Operating Systems which have been verified:
-
+    AIX6.1 TL8 SP6
+    AIX6.1 TL9 SP5
+    AIX7.1 TL4 SP1
+    AIX7.2 
 
 ### Hardware Platform which have been verified:  
+    POWER 7
+    POWER8 BE (HMC version: V8R8.3.0)
 
 ## Issues Fixed
 
