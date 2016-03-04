@@ -24,6 +24,8 @@
 * [core-aix-2.9.2.tar.gz](http://sourceforge.net/projects/xcat/files/xcat/2.9.x_AIX/core-aix-2.9.2.tar.gz)
 
 ###xCAT dependency package verified with this xCAT release: 
+* [dep-aix-2.9.3.tar.gz](http://xcat.org/files/xcat/xcat-dep/2.x_AIX/dep-aix-2.9.3.tar.gz)
+
 
 The following xCAT dependency packages were built against AIX 7.2
 
