@@ -71,7 +71,7 @@ The following key Issues are resolved for this release and highlighted below:
 
 * [Issue #691](https://github.com/xcat2/xcat-core/issues/691): xCAT migration from 2.9.2 on aix71R to 2.9.3 on aix720 failed 
   
-  when updating both **xCAT 2.9.2 => xCAT 2.9.3** and **AIX 7.1 => AIX 7.2**, use the following procedure as a reference: 
+  When updating both **xCAT 2.9.2 => xCAT 2.9.3** and **AIX 7.1 => AIX 7.2**, use the following procedure as a reference: 
 
   1. Update AIX 7.1 to AIX 7.2 first
   2. Remove the incorrect rpm packages installed for AIX 7.1
