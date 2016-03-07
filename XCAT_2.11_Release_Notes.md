@@ -18,6 +18,8 @@
   * Diskful PowerKVM 3.1 deployment
   * KVM virtual machine management
 
+  **Limitation:** You have to use the flag **-n** for copycds command to indicate the distro name for PowerKVM 3.1 ISO.
+
 ### New Hardware Support
 * IBM Power Systems S822LC support (GCA/GTA)
   * Hardware Discovery / Hardware Control
