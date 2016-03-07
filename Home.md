@@ -9,9 +9,9 @@ If you are looking for xCAT documentation, it is located on [ReadTheDocs](http:/
 
 ## Security Notices
 
-  * 01/28/2016 [OpenSSL vulnerabilities CVE-2016-0701,CVE-2015-3197](2016-01-28-OpenSSL_Vulnerabilities)
-  * 01/15/2016 [OpenSSL SLOTH attack vulnerability](SLOTH_vulnerability)
-  * 12/03/2015 [OpenSSL vulnerabilities](OpenSSL vulnerabilities)
+  * 01/28/2016 [OpenSSL vulnerabilities CVE-2016-0701,CVE-2015-3197](20160128_OpenSSL_Vulnerabilities)
+  * 01/15/2016 [OpenSSL SLOTH attack vulnerability](20160115_OpenSSL_Vulnerabilities)
+  * 12/03/2015 [OpenSSL multiple vulnerabilities](20151203_OpenSSL_Vulnerabilities)
   * [Logjam vulnerability](Logjam vulnerability)
   * [VENOM vulnerability](VENOM vulnerability)
   * [RC4 Bar Mitzvah Attack for SSL/TLS](RC4 Bar Mitzvah Attack)
