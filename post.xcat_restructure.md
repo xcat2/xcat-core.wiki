@@ -11,15 +11,15 @@ This mini-design support the ``redhat6.7 redhat7`` ``sles11 sles12`` ``ubuntu14 
 
 For ``redhat``
 On the node, with xcatdebugmode off, only the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
-On the MN, the error msg will record in the folder ``/var/log/xcat/``
+On the MN, the error msg will record in the related file
 
 For ``sles``
 On the node, with xcatdebugmode off, the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens; the running process will output whether debugmode is on or off.
-On the MN, the error msg will record in the file ``/var/log/messages``
+On the MN, the error msg will record in the related file
 
 For ``ubuntu``
 On the node, with xcatdebugmode off, only the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
-On the MN, the error msg will record in the folder ``/var/log/xcat/``
+On the MN, the error msg will record in the related file
 
 **critical error**
 
