@@ -50,7 +50,8 @@ Solution: write this error information to the node(/var/log/xcat/xcat.log) and M
 Code Logic and Process
 ----------------------
 
-1. Export environment variable information, such as MASTER_IP, NODESTATUS, TFTPDIR and etc..
+    1. Export environment variable information, such as MASTER_IP, NODESTATUS, TFTPDIR and etc..
+
 2. Include the library of the xCAT to use some functions.
 3. Set the value for the variable:INSTALLDIR, TFTPDIR if they haven't set.
 4. Sleep for a while, then download the postscripts from management node and write the related information in xcatinfo file.
