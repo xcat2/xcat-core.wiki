@@ -4,22 +4,27 @@ The mini-design of post.xcat restructure
 Background
 ----------
 
-As the code logic in original post.xcat file has some problem. We should identify some critical error and plain error for easy to debug. When error happens, we should record the detail information on MN and the node. 
+As the original post.xcat file is not easy debug. We should identify some critical error and plain error. When error happens, we should record the detail information in log files on MN and the node. 
+Also as there is no big difference between post.ubuntu and post.xcat scripts. So we will merge the post.ubuntu into post.xcat to make sure the post.xcat is consistent for ``redhat`` ``sles`` and ``ubuntu``.
 
-This mini-design support the ``redhat6.7 redhat7`` and ``sles11 sles12``.
+This mini-design support the ``redhat6.7 redhat7`` ``sles11 sles12`` ``ubuntu14 ubuntu15`` and the etc...
 
-For ``redhat7``
+For ``redhat``
 On the node, with xcatdebugmode off, only the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
 On the MN, the error msg will record in the folder ``/var/log/xcat/``
 
 For ``sles``
-On the node, the running process will output and the critical error will output(/var/log/xcat/xcat.log) too if happens.
-With xcatdebugmode on the plain error will output too if happens.
+On the node, with xcatdebugmode off, the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens; the running process will output whether debugmode is on or off.
 On the MN, the error msg will record in the file ``/var/log/messages``
+
+For ``ubuntu``
+On the node, with xcatdebugmode off, only the critical error will output(/var/log/xcat/xcat.log) if happens; with xcatdebugmode on, the plain error and critical error will output if happens and the running process will output too.
+On the MN, the error msg will record in the folder ``/var/log/xcat/``
 
 **critical error**
 
-Solution: write this error information to the node(/var/log/xcat/xcat.log) and MN(/var/log/xcat/), halt the system. And update the node status to ``failed`` on MN about this node.
+Solution: 
+write this error information to the node(/var/log/xcat/xcat.log) and MN(/var/log/xcat/), halt the system. And update the node status to ``failed`` on MN about this node.
 
     1. openssl is not installed on the system
     2. download the postscripts failure
@@ -48,9 +53,9 @@ Code Logic and Process
 1. Export environment variable information, such as MASTER_IP, NODESTATUS, TFTPDIR and etc..
 2. Include the library of the xCAT to use some functions.
 3. Set the value for the variable:INSTALLDIR, TFTPDIR if they haven't set.
-4. Sleep for a while, then download the postscripts from management node.
-5. Before download postscripts form management node, exam whether the openssl is installed or not, if not then the system should **halt**. 
-6. Time to download postscripts, use wget command the postscripts from MN and create a variable GOTALL as a flag to show whether the download is sucessfully, if not then the sytem should **halt**.
+4. Sleep for a while, then download the postscripts from management node and write the related information in xcatinfo file.
+5. Before download postscripts form management node, exam whether the openssl and wget is installed or not, if not then the system should **halt**.
+6. Time to download postscripts, use wget command to download the postscripts from MN and exam whether the download is successful, if not then the system should **halt**.
 7. Fortunately the postscripts have been downloaded sucessfully, then we will create the mypostscript file.
 1. First try to download the mypostscript.$NODE file, this file is created when set the precreatemypostscripts attribute to 1. If this file exists, rename this file to mypostscript.
 2. If there is not mypostscript.$NODE file, then we should generate mypostscript file through getpostscript.awk. If the getpostscript.awk file not exist, then the system should **halt**.
@@ -116,7 +121,7 @@ When xcatdebugmode is on, the log information will be saved.
         /etc/init.d/xcatpostinit1 generated
         2. If failed to generate, output:
         failed to generate /etc/init.d/xcatpostinit1
-        3. Enable the xcatpostinit1, output:
+        3. Enable the xcatpostinit1, output(for redhat and sles):
         service xcatpostinit1 enabled
 
     8. Time to generate xcatinstallpost
@@ -137,7 +142,7 @@ When xcatdebugmode is on, the log information will be saved.
         2. Output this information after running mypostscript:
         mypostscript returned
 
-    11. show this message as a reminder that grub has updated
+    11. show this message as a reminder that grub has updated(for redhat and sles)
         /boot/grub/grub.conf updated
 
     12. report the installation status
