@@ -52,22 +52,34 @@ Code Logic and Process
 
     1. Export environment variable information, such as MASTER_IP, NODESTATUS, TFTPDIR and etc..
 
-2. Include the library of the xCAT to use some functions.
-3. Set the value for the variable:INSTALLDIR, TFTPDIR if they haven't set.
-4. Sleep for a while, then download the postscripts from management node and write the related information in xcatinfo file.
-5. Before download postscripts form management node, exam whether the openssl and wget is installed or not, if not then the system should **halt**.
-6. Time to download postscripts, use wget command to download the postscripts from MN and exam whether the download is successful, if not then the system should **halt**.
-7. Fortunately the postscripts have been downloaded sucessfully, then we will create the mypostscript file.
-7.1. First try to download the mypostscript.$NODE file, this file is created when set the precreatemypostscripts attribute to 1. If this file exists, rename this file to mypostscript.
-7.2. If there is not mypostscript.$NODE file, then we should generate mypostscript file through getpostscript.awk. If the getpostscript.awk file not exist, then the system should **halt**.
-7.3. We use a while loop to generate mypostscript with getpostscript.awk in case there is a failure. 
-8. Use sed command to add run_ps before the commands in the mypostscript file. We output the run_ps subroutine and append the mypostscript file content to recreate mypostscript file. Unfortunately, this file can't be created, so the system will **halt**.
-9. Now we have the mypostscript file. It's time to use the mypostscript file to create the mypostscript.post file according sed command to delete the items between postscripts-start-here and postscripts-end-here
-10. Create the post init file(xcatpostinit1)
-11. Create the xcatinstallpost file
-12. Create the dskls post file(xcatdsklspost)
-13. Finally create the mypostscript file according sed command to delete the items between postbootscripts-start-here and postbootscripts-end-here
-14. update the node status using updateflag.awk
+    2. Include the library of the xCAT to use some functions.
+
+    3. Set the value for the variable:INSTALLDIR, TFTPDIR if they haven't set.
+
+    4. Sleep for a while, then download the postscripts from management node and write the related information in xcatinfo file.
+
+    5. Before download postscripts form management node, exam whether the openssl and wget is installed or not, if not then the system should **halt**.
+
+    6. Time to download postscripts, use wget command to download the postscripts from MN and exam whether the download is successful, if not then the system should **halt**.
+
+    7. Fortunately the postscripts have been downloaded sucessfully, then we will create the mypostscript file.
+        1. First try to download the mypostscript.$NODE file, this file is created when set the precreatemypostscripts attribute to 1. If this file exists, rename this file to mypostscript.
+        2. If there is not mypostscript.$NODE file, then we should generate mypostscript file through getpostscript.awk. If the getpostscript.awk file not exist, then the system should **halt**.
+        3. We use a while loop to generate mypostscript with getpostscript.awk in case there is a failure. 
+
+    8. Use sed command to add run_ps before the commands in the mypostscript file. We output the run_ps subroutine and append the mypostscript file content to recreate mypostscript file. Unfortunately, this file can't be created, so the system will **halt**.
+
+    9. Now we have the mypostscript file. It's time to use the mypostscript file to create the mypostscript.post file according sed command to delete the items between postscripts-start-here and postscripts-end-here
+
+    10. Create the post init file(xcatpostinit1)
+
+    11. Create the xcatinstallpost file
+
+    12. Create the dskls post file(xcatdsklspost)
+
+    13. Finally create the mypostscript file according sed command to delete the items between postbootscripts-start-here and postbootscripts-end-here
+
+    14. update the node status using updateflag.awk
 
 
 Planning Outputs
