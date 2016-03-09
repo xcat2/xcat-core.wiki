@@ -122,7 +122,7 @@ For each disk
 
    2.2. If has WWN information, the variable prefix as "wwn", has_wwn as 1, and disk_data as WWN information, go to 2.4. If not, check variable has_wwn. If it is 1, check next disk("The disk *** has no wwn info. There is other disk has wwn info, so don't record this disk."). 
 
-   2.3. If has_wwn is 0, check whether it have PATH information. If has, set the variable prefix as "path", has_path as 1, and disk_data as PATH information, go to 2.4. If not, check variable has_path. If it is 1, check next disk("The disk $disk has no wwn or path info. There is other disk has path info, so don't record this disk."). If it is 0, set prefix as "other" and disk_data as empty.
+   2.3. If has_wwn is 0, check whether it have PATH information. If has, set the variable prefix as "path", has_path as 1, and disk_data as PATH information, go to 2.4. If not, check variable has_path. If it is 1, check next disk("The disk *** has no wwn or path info. There is other disk has path info, so don't record this disk."). If it is 0, set prefix as "other" and disk_data as empty.
 
    2.4. Classify disks based on disk driver into 3 types:
 
