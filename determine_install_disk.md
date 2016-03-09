@@ -100,35 +100,37 @@ For each disk
 
   Based on the analysis above and the fact that each physical disk must have an unique WWN or PATH(for more info about WWN, pls reference https://en.wikipedia.org/wiki/World_Wide_Name), the new solution are like this:
 
-1. Check all partitions list in /proc/partitions
+1. Check all partitions list in /proc/partitions(All information of /proc/partitions will show in log)
 
-  For each partition
+  For each partition("Check the partition ***." will show in log)
   
-  1.1. Get its disk(move the num in the partition name out) and check whether the disk file(/tmp/xcat.getinstalldisk/$disk)exists. If exists, it means the disk must had OS installed, go to next partition.
+  1.1. Get its disk(move the num in the partition name out) and check whether the disk file(/tmp/xcat.getinstalldisk/$disk)exists. If exists, it means the disk must had OS installed, go to next partition("The disk *** had OS installed, check next partition." will show in log).
 
   1.2. If the disk file (/tmp/xcat.getinstalldisk/$disk) of the partition does’t exist:
 
     1.2.1. Use *udevadm info --query=property —name=/dev/<The partition name> | grep -i ID_FS_TYPE* to check its filesystem type and then mount it to check whether there is kernel file in this partition.
 
-    1.2.2. If the partition have kernel file, write the disk file(/tmp/xcat.getinstalldisk/$disk). Add disk name into disk_array.
+    1.2.2. If the partition have kernel file, write the disk file(/tmp/xcat.getinstalldisk/$disk). Add disk name into disk_array("The partition *** has kernel file." will show in log).
 
-  If there is disk_array, set disks as disk_array. Else, get disks list in /proc/partitions.
+  If there is disk_array, set disks as disk_array("The disks which have kernel: ***" will show in log). Else, get disks list in /proc/partitions.
 
 2. Check disks get last step
 
   For each disk
 
-   2.1. Use *udevadm info $disk| grep -i ID_WWN* to check whether it have WWN. If has, set the variable prefix as "wwn", has_wwn as 1, and disk_data as WWN information, go to 2.3. If not, check variable has_wwn. If it is 1, check next disk. 
+   2.1. Use *udevadm info $disk| grep -i ID_WWN* to check whether it have WWN. Use *udevadm info $disk | grep -i DEVPATH* to check whether it have PATH. Use *udevadm info --attribute-walk --name /dev/$disk |grep DRIVERS|grep -v '""'|grep -v '"sd"'* to get the disk driver.("The disk *** information: disk_wwn=*** disk_path=*** disk_driver=***" will show in log)
 
-   2.2. If has_wwn is 0, use *udevadm info $disk | grep -i DEVPATH* to check whether it have PATH. If has, set the variable prefix as "path", has_path as 1, and disk_data as PATH information, go to 2.3. If not, check variable has_path. If it is 1, check next disk. If it is 0, set prefix as "other" and disk_data as empty.
+   2.2. If has WWN information, the variable prefix as "wwn", has_wwn as 1, and disk_data as WWN information, go to 2.4. If not, check variable has_wwn. If it is 1, check next disk("The disk *** has no wwn info. There is other disk has wwn info, so don't record this disk."). 
 
-   2.3. Use *udevadm info --attribute-walk --name /dev/$disk |grep DRIVERS|grep -v '""'|grep -v ‘"sd"'* to get the disk driver and classify it into 3 types:
+   2.3. If has_wwn is 0, check whether it have PATH information. If has, set the variable prefix as "path", has_path as 1, and disk_data as PATH information, go to 2.4. If not, check variable has_path. If it is 1, check next disk("The disk $disk has no wwn or path info. There is other disk has path info, so don't record this disk."). If it is 0, set prefix as "other" and disk_data as empty.
 
-    **type1: "ata_piix4", "PMC MaxRAID”, ”ahci”, "megaraid_sas"** For the disk whose driver belong to type1, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class1. 
+   2.4. Classify disks based on disk driver into 3 types:
+
+    **type1: "ata_piix4", "PMC MaxRAID”, ”ahci”, "megaraid_sas"** For the disk whose driver belong to type1, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class1.("Add disk: *** *** into *** firstchoicedisks" will show in log) 
     
-    **type2: “mptsas”, ”mpt2sas”, "mpt3sas"** For the disk whose driver belong to type2, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class2.
+    **type2: “mptsas”, ”mpt2sas”, "mpt3sas"** For the disk whose driver belong to type2, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class2.("Add disk: *** *** into *** secondchoicedisks" will show in log) 
 
-    **type3: others** For the disk whose driver belong to type3, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class3.
+    **type3: others** For the disk whose driver belong to type3, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class3.("Add disk: *** *** into *** thirdchoicedisks" will show in log) 
 
   After disks checking, check the files wrote in the step above.
 
@@ -138,6 +140,8 @@ For each disk
 
   Else, if file /tmp/xcat.getinstalldisk/prefix_class3 exists, sort it and choose the disk with smallest disk_data as the install_disk.
 
-3. If still no install_disk found, choose “/dev/sda”
+  ("The install_disk is *** by sorting *** and DRIVER." will show in log.)
+
+3. If still no install_disk found, choose “/dev/sda” ("The default install_disk is ***." will show in log)
 
 4. Write install_disk into /tmp/install_disk in order to be used for the following scripts.
