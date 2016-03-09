@@ -24,6 +24,7 @@ Table of Contents
   * [docker instances lifecycle management] (docker_instances_lifecycle_management) (Er Tao)
   * [rscan command for hypervisor](rscan command for hypervisor) (Yang Peng)
   * [use fifo pipe to enhance getadapter](use fifo pipe to enhance getadapter) (Cheng Long)
+  * [logging pre-script to make debug easy](logging pre-script to make debug easy) (Yang Peng)
 
 ## xCAT 2.11 Mini-Designs
   * [Predict_long_nicname_for_RH7](Predict_long_nicname_for_RH7) (Wei Hua)
