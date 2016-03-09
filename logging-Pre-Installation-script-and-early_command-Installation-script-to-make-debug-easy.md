@@ -1,4 +1,5 @@
-The mini-design of logging Pre-Installation script and early_command Installation script ========================================================================================
+The mini-design of logging Pre-Installation script and early_command Installation script
+========================================================================================
 
 Background
 ----------
@@ -6,6 +7,20 @@ Background
 Currently, the Pre-Installation script for ``redhat`` ``sles`` and early_command Installation script for ``ubuntu`` can't be logging to xcat.log file. Also as a new script ``getinstdisk`` was added to determine the install disk. It's necessary to logging the detail information to make debug easy.
 
 This mini-design support the ``redhat6.7 redhat7`` ``sles11 sles12`` ``ubuntu14 ubuntu15`` and the etc...
+
+Planning Outputs
+----------------
+
+For ``redhat``
+With xcatdebugmode off, only the running result of script will be logged. 
+With xcatdebugmode on, the running procedure and running result both will be logged.
+
+For ``sles``
+The running procedure and running result both will be logged whether xcatdebugmode on or off.
+
+For ``ubuntu``
+With xcatdebugmode off, only the running result of script will be logged. 
+With xcatdebugmode on, the running procedure and running result both will be logged.
 
 Code Logic and Process
 ----------------------
@@ -109,17 +124,3 @@ d-i preseed/late_command string wget http://`cat /tmp/xcatserver`/install/autoin
      chroot /target /root/post.script; \
      } >>/target/var/log/xcat/xcat.log 2>&1; \
 ```
-
-Planning Outputs
-----------------
-
-For ``redhat``
-With xcatdebugmode off, only the running result of script will be logged. 
-With xcatdebugmode on, the running procedure and running result both will be logged.
-
-For ``sles``
-The running procedure and running result both will be logged whether xcatdebugmode on or off.
-
-For ``ubuntu``
-With xcatdebugmode off, only the running result of script will be logged. 
-With xcatdebugmode on, the running procedure and running result both will be logged.
