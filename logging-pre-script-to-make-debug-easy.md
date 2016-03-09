@@ -1,5 +1,5 @@
-The mini-design of logging Pre-Installation script and early_command Installation script
-========================================================================================
+The mini-design of logging pre-script to make debug easy
+========================================================
 
 Background
 ----------
