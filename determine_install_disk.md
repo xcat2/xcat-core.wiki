@@ -126,11 +126,11 @@ For each disk
 
    2.4. Classify disks based on disk driver into 3 types:
 
-    **type1: "ata_piix4", "PMC MaxRAID”, ”ahci”, "megaraid_sas"** For the disk whose driver belong to type1, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class1.("Add disk: *** *** into *** firstchoicedisks" will show in log) 
+    **type1: "ata_piix*", "PMC MaxRAID”, ”ahci”, "megaraid_sas"** For the disk whose driver belong to type1, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class1.("Add disk: ***(disk_name) ***(disk_data) into ***(prefix) firstchoicedisks" will show in log) 
     
-    **type2: “mptsas”, ”mpt2sas”, "mpt3sas"** For the disk whose driver belong to type2, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class2.("Add disk: *** *** into *** secondchoicedisks" will show in log) 
+    **type2: “mptsas”, ”mpt2sas”, "mpt3sas"** For the disk whose driver belong to type2, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class2.("Add disk: ***(disk_name) ***(disk_data) into ***(prefix) secondchoicedisks" will show in log) 
 
-    **type3: others** For the disk whose driver belong to type3, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class3.("Add disk: *** *** into *** thirdchoicedisks" will show in log) 
+    **type3: others** For the disk whose driver belong to type3, the disk name and disk_data will be write into /tmp/xcat.getinstalldisk/prefix_class3.("Add disk: ***(disk_name) ***(disk_data) into ***(prefix) thirdchoicedisks" will show in log) 
 
   After disks checking, check the files wrote in the step above.
 
