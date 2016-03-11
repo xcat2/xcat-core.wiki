@@ -17,8 +17,6 @@
 
   * Support the new format 'file -> **(noderange for permitted nodes)** file' in synclist file for file syncing. With this feature you can specify which nodes this entry applies for.
 
-  * Support **updatenode -S -u** for aix to only do update but not install new packages.
-
 ## Test Environment
 ###xCAT core packages tar ball: 
 * [core-aix-2.9.3.tar.gz](http://xcat.org/files/xcat/xcat-core/2.9.x_AIX/xcat-core/core-aix-2.9.3.tar.gz)
