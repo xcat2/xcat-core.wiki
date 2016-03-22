@@ -18,6 +18,7 @@ A new attribute is provided in the site table called xcatdebugmode.
 
 The following behavior is observed during OS install:
 
+```
 +-----------------+--------------+--------------+--------------+
 |**xcatdebugmode**|      0       |       1      |       2      |
 +-----------------+----+----+----+----+----+----+----+----+----+
@@ -31,9 +32,11 @@ The following behavior is observed during OS install:
 +-----------------+----+----+----+----+----+----+----+----+----+
 | Save Log to CN  | N  | Y  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
+```
 
 Forward and Save the Installation logs
 
+```
 +------------------+--------------+--------------+--------------+
 |**xcatdebugmode** |      0       |       1      |       2      |
 +------------------+----+----+----+----+----+----+----+----+----+
@@ -55,6 +58,7 @@ Forward and Save the Installation logs
 +  log        +----+----+----+----+----+----+----+----+----+----+
 |             | CN | N  | Y  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-------------+----+----+----+----+----+----+----+----+----+----+
+```
 
 Code Logic and Process
 ----------------------
@@ -64,6 +68,7 @@ For scripts
 Using [ "$XCATDEBUGMODE" = "on" ] or [ "$XCATDEBUGMODE" = "off" ] instead of [ "$XCATDEBUGMODE" = "0" ] or [ "$XCATDEBUGMODE" = "1" ] to turn on or turn off xcatdebugmode.
 
 For pm files
+
 Enable ssh when site.xcatdebugmode=2 according to the kernel cmdline.
 
 
