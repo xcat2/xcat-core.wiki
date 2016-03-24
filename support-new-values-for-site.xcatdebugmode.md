@@ -60,16 +60,4 @@ Forward and Save the Installation logs
 +-------------+----+----+----+----+----+----+----+----+----+----+
 ```
 
-Code Logic and Process
-----------------------
-
-For scripts
-
-Using [ "$XCATDEBUGMODE" = "on" ] or [ "$XCATDEBUGMODE" = "off" ] instead of [ "$XCATDEBUGMODE" = "0" ] or [ "$XCATDEBUGMODE" = "1" ] to turn on or turn off xcatdebugmode.
-
-For pm files
-
-Enable ssh when site.xcatdebugmode=2 according to the kernel cmdline.
-
-
 
