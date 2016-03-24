@@ -17,6 +17,8 @@ xCAT provides a batch of techniques to help user debug problems while using xCAT
     "1":  enable basic debug mode
     "2":  enalbe expert debug mode
 
+For the details on "basic debug mode" and "expert debug mode", please refer to xCAT documentation.
+
 The following behavior is observed during OS install:
 
 ```
