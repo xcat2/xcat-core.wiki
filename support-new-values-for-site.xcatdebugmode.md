@@ -11,10 +11,11 @@ This mini-design support the ``redhat6.7 redhat7`` ``sles11 sles12`` ``ubuntu14 
 Planning Outputs
 ----------------
 
-A new attribute is provided in the site table called xcatdebugmode.
-0 = off(default)
-1 = on(debug level 1)
-2 = on(debug level 2)
+xCAT provides a batch of techniques to help user debug problems while using xCAT, especially on OS provision, such as collecting logs of the whole installation process and accessing the installing system via ssh, etc. These techniques will be enabled according to different xCAT debug levels specified by  "xcatdebugmode", currently supported values:
+
+    "0":  disable debug mode
+    "1":  enable basic debug mode
+    "2":  enalbe expert debug mode
 
 The following behavior is observed during OS install:
 
