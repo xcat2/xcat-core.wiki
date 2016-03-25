@@ -16,7 +16,6 @@ xcatprobe <probe_type> [parameters]
 * ``xcatprobe nodedef <noderange>``
 * ``xcatprobe osdef <osimage> ``
 * ``xcatprobe xcatmn``
-* ``xcatprobe DB``
 * ``xcatprobe node <noderange>``
 * ``xcatprobe switch``
 * ``xcatprobe nodeready <noderange> [console] [deployment]``
@@ -67,8 +66,23 @@ Probe the readiness of xCAT MN
 * Check the size of dhcpd.leases file less than 100MB
 * check the disk space of /tmp /var /install
 
-4. xcatd, 
+xcatprobe node <noderange>
+--------------------------
 
+Probe whether the node is ready for using
+
+* ssh without password
+* syslog has been configured
+
+xcatprobe switch
+----------------
+
+Probe the configuration of switches
+
+* Check whether the IP, user, password, auth have been configured
+* Check whether the snmp v1 /v3 are enabled
+* Check the system description/name from snmp
+* Display the mac table for the switch
 
 xcatprobe nodeready <noderange> [console] [deployment]
 ------------------------------------------------------
@@ -87,3 +101,39 @@ Probe the readiness of node.
   * readiness of installer cfg file
 
 * It can handle all the nodes in the <noderange>
+
+xcatprobe nodediscover
+----------------------
+
+Probe the node discovery process
+
+Start a process to check the following stages for a node discovery process
+* node sends dhcp request (syslog)
+* node downloads xnba (syslog/httplog)
+* node downloads xnba cfg (net_cfg for discovery)
+* node downloads genesis (kernel + initrd)
+* node run doxcat
+* node run discovery
+* node finish the info collection
+* node send **findme** request to xCAT MN
+* xcatd handle the **findme** request
+* xcat find or cannot find a matched node for the discovered node
+* update matched node
+* finished the node discovery
+* do the next task: bmcsetup ...
+
+xcatprobe nodedeploy
+--------------------
+
+Probe the process of node deployment
+
+* node sends dhcp request (syslog)
+* node downloads xnba (syslog/httplog)
+* node downloads xnba cfg (node specific cfg file)
+* node downloads installer (kernel + initrd)
+* node downloads cfg file for installer (kickstart, autoyast)
+* node start package install
+* node run postscript (A, B, C)
+* node reboot
+* node run postbootscript
+* node is sshd
