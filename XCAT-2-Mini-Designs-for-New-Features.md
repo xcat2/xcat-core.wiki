@@ -18,6 +18,7 @@ Table of Contents
 - [xCAT 2.3 Mini-Designs](#xcat-23-mini-designs)
 
 ## xCAT 2.12 Mini-Designs
+  * [New xCAT command: xcatprobe](minidesign_xcatprobe) (XiaoPeng WeiHua)
   * [post.xcat_restructure](post.xcat_restructure) (Yang Peng)
   * [enhancement_for_determining_install_disk](determine_install_disk) (Xu Wei)
   * [confignetwork_configure_consistent_devicename](confignetwork_configure_consistent_devicename) (Bai Yuan)
