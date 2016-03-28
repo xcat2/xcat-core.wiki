@@ -6,8 +6,6 @@ Background
 
 Currently, the site.xcatdebugmode support values are 0 and 1. When site.xcatdebugmode=1, the installer will halt for suse and ubuntu. There is a need to add a new value to support logging the operation system installation without halt.
 
-This mini-design support the ``redhat6.7 redhat7`` ``sles11 sles12`` ``ubuntu14 ubuntu15`` and the etc...
-
 Planning Outputs
 ----------------
 
@@ -16,6 +14,12 @@ xCAT provides a batch of techniques to help user debug problems while using xCAT
     "0":  disable debug mode
     "1":  enable basic debug mode
     "2":  enalbe expert debug mode
+
+List of Supported OS. ::
+
+    RHEL: 6.7 and above
+    SLES: 11.4 and above
+    UBT: 14.04.3 and above
 
 For the details on "basic debug mode" and "expert debug mode", please refer to xCAT documentation.
 
