@@ -45,22 +45,38 @@ Forward and Save the Installation logs
 +------------------+----+----+----+----+----+----+----+----+----+
 |                  |RHEL|SLES|UBT |RHEL|SLES|UBT |RHEL|SLES|UBT |
 +=============+====+====+====+====+====+====+====+====+====+====+
-| Pre-Install | MN | N  | N  | N  | N  | N  | N  | N  | N  | N  |
+| Pre-Install | MN | N            | N            | N            |
 +  log        +----+----+----+----+----+----+----+----+----+----+
-|             | CN | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+|             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
-| Installer   | MN | N  | N  | N  | N  | N  | N  | N  | N  | N  |
+| Installer   | MN | N  | N  | N  | Y8 | Y8 | N  | Y8 | Y8 | N  |
 +  log        +----+----+----+----+----+----+----+----+----+----+
-|             | CN | N  | N  | N  | N  | N  | N  | N  | N  | N  |
+|             | CN | Y5 | Y6 | Y7 | Y5 | Y6 | Y7 | Y5 | Y6 | Y7 |
 +-------------+----+----+----+----+----+----+----+----+----+----+
-| Post-Install| MN | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+| Post-Install| MN | Y4           | Y3           | Y3           |
 +  log        +----+----+----+----+----+----+----+----+----+----+
-|             | CN | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+|             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
-| Post-Script | MN | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+| Post-Script | MN | Y4           | Y3           | Y3           |
 +  log        +----+----+----+----+----+----+----+----+----+----+
-|             | CN | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+|             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 ```
+Y1 means the installation logs can be saved to the compute node in /var/log/xcat/xcat.log file without export to subsequent commands.
 
+Y2 means the installation logs can be saved to the compute node in /var/log/xcat/xcat.log file with export to subsequent commands.
+
+Y3 means the installation logs can be forwarded to the logserver in /var/log/xcat/xcat.log file without export to subsequent commands.
+
+Y4 means the error messages can be forwarded to the logserver in /var/log/xcat/xcat.log file only when critical error happens.
+
+Y5 means the installer log can be saved to the compute node in /var/log/anaconda directory.
+
+Y6 means the installer log can be saved to the compute node in /var/log/YaST2 directory.
+
+Y7 means the installer log can be saved to the compute node in /var/log/installer directory.
+
+Y8 means the installer log can be forwarded to the logserver in /var/log/computes.log file.
+
+N means the logs can not be forwarded or saved.
 
