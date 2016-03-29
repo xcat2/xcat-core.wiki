@@ -13,7 +13,7 @@ xCAT provides a batch of techniques to help user debug problems while using xCAT
 
     "0":  disable debug mode
     "1":  enable basic debug mode
-    "2":  enalbe expert debug mode
+    "2":  enable expert debug mode
 
 List of Supported OS. ::
 
