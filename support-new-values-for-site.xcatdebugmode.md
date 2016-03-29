@@ -4,7 +4,7 @@ The mini-design of support new values for site.xcatdebugmode
 Background
 ----------
 
-Currently, the site.xcatdebugmode support values are 0 and 1. When site.xcatdebugmode=1, the installer will halt for suse and ubuntu. There is a need to add a new value to support logging the operation system installation without halt.
+Currently, the site.xcatdebugmode support values are 0 1 or null. When site.xcatdebugmode=0 or site.xcatdebugmode value is null, then xcatdebugmode is off. When site.xcatdebugmode=1, the xcatdebugmode is on, the installer will halt for suse and ubuntu. After install xCAT on MN, the default action for xcatdebugmode is off. There is a need to add a new value to support logging the operation system installation without halt.
 
 Planning Outputs
 ----------------
@@ -21,7 +21,7 @@ List of Supported OS. ::
     SLES: 11.4 and above
     UBT: 14.04.3 and above
 
-For the details on "basic debug mode" and "expert debug mode", please refer to xCAT documentation.
+For the details on "basic debug mode" and "expert debug mode", please refer to xCAT documentation. (http://10.2.9.4/troubleshooting/index.html)
 
 The following behavior is observed during OS install:
 
@@ -35,16 +35,16 @@ The following behavior is observed during OS install:
 +-----------------+----+----+----+----+----+----+----+----+----+
 |Debug Port Enable| N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
-|Forward Log to MN| N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+|Forward Log to MN| Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
-| Save Log to CN  | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+| Save Log to CN  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
 ```
 Y means the behavior is supported by OS at current xcatdebugmode.
 
 N means the opposite meaning.
 
-Forward and Save the Installation logs
+The log details about Save and Forward to MN or CN are below
 
 ```
 +------------------+--------------+--------------+--------------+
@@ -69,21 +69,20 @@ Forward and Save the Installation logs
 |             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 ```
-Y1 means the installation logs can be saved to the compute node in /var/log/xcat/xcat.log file without export to subsequent commands.
+Y1 means the installation logs can be saved to the CN in /var/log/xcat/xcat.log file without export to subsequent commands.
 
-Y2 means the installation logs can be saved to the compute node in /var/log/xcat/xcat.log file with export to subsequent commands.
+Y2 means the installation logs can be saved to the CN in /var/log/xcat/xcat.log file with export to subsequent commands.
 
 Y3 means the installation logs can be forwarded to the logserver in /var/log/xcat/xcat.log file without export to subsequent commands.
 
 Y4 means the error messages can be forwarded to the logserver in /var/log/xcat/xcat.log file only when critical error happens.
 
-Y5 means the installer log can be saved to the compute node in /var/log/anaconda directory.
+Y5 means the installer log can be saved to the CN in /var/log/anaconda directory.
 
-Y6 means the installer log can be saved to the compute node in /var/log/YaST2 directory.
+Y6 means the installer log can be saved to the CN in /var/log/YaST2 directory.
 
-Y7 means the installer log can be saved to the compute node in /var/log/installer directory.
+Y7 means the installer log can be saved to the CN in /var/log/installer directory.
 
 Y8 means the installer log can be forwarded to the logserver in /var/log/computes.log file.
 
 N means the logs can not be forwarded or saved.
-
