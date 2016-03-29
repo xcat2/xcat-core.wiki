@@ -105,18 +105,29 @@ Probe the readiness of node.
 
 * It can handle all the nodes in the <noderange>
 
-xcatprobe nodediscover
+xcatprobe nodediscover [noderange]
 ----------------------
 
 Probe the node discovery process
 
 Start a process to check the following stages for a node discovery process
+* check the dhcp dynamic range for BMC and host
+  * if possible, display the free ips in the range
 * check the readiness of genesis packages first
   * check the genesis has been installed
-  * check the mknb has been run, the genesis kernel+initrd and cfg files have been created
-* node sends dhcp request (syslog)
-* node downloads xnba (syslog/httplog)
-* node downloads xnba cfg (net_cfg for discovery)
+  * check the mknb has been run, the genesis kernel+initrd has been created
+  * check the cfg files have been created and the name is same with the one which has been cfged in the dhcpd.conf
+* for the case the [noderange] is specified 
+  * check the nextbootorder to be network
+* node sends dhcp request and get an ip(syslog)
+  * the ip should be one from the host dynamic ip range
+* node downloads bootloader
+  * for x86_64: xnba (syslog/httplog)
+  * for ppc64le: none
+  * else: error
+* node downloads cfg file for bootloader
+  * for x86_64: xnba cfg (net_cfg for discovery)
+  * for ppc64le: petitboot cfg
 * node downloads genesis (kernel + initrd)
 * node run doxcat
 * node run discovery
