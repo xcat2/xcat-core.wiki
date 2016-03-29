@@ -66,6 +66,8 @@ Probe the readiness of xCAT MN
 * Check the size of dhcpd.leases file less than 100MB
 * check the disk space of /tmp /var /install
 
+* Verify the all the above items for all the service nodes
+
 xcatprobe node <noderange>
 --------------------------
 
@@ -73,6 +75,7 @@ Probe whether the node is ready for using
 
 * ssh without password
 * syslog has been configured
+* verify the parallel commands like xdsh: xdcp
 
 xcatprobe switch
 ----------------
