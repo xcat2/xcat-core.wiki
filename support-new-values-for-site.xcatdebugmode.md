@@ -40,6 +40,9 @@ The following behavior is observed during OS install:
 | Save Log to CN  | N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
 ```
+Y means the behavior is supported by OS at current xcatdebugmode.
+
+N means the opposite meaning.
 
 Forward and Save the Installation logs
 
