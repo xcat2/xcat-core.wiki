@@ -134,7 +134,14 @@ Start a process to check the following stages for a node discovery process
 * node finish the info collection
 * node send **findme** request to xCAT MN
 * xcatd handle the **findme** request
-* xcat find or cannot find a matched node for the discovered node
+* xcat find or cannot find a matched node for the discovered node: 
+* [for findme code specific instead of xcatprobe]
+  * if matched: display the matched node. (Add prefix with the discovery method like: [MTMS], [Switch], [SEQ])
+  * if not matched: display the 
+    * [MTMS]: my MTMS is xxxx, cannot find any pre-defined node;
+    * [Switch]: my mac is xxxx, my switch port is yyyy+zzzz, cannot find any pre-defined node; Display the **mac address table** for the switch;
+    * [SQE]: cannot find free host or bmc
+  * log the findme info if **xcatdebugmode** is enabled
 * update matched node
 * finished the node discovery
 * do the next task: bmcsetup ...
