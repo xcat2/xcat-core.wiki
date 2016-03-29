@@ -111,6 +111,9 @@ xcatprobe nodediscover
 Probe the node discovery process
 
 Start a process to check the following stages for a node discovery process
+* check the readiness of genesis packages first
+  * check the genesis has been installed
+  * check the mknb has been run, the genesis kernel+initrd and cfg files have been created
 * node sends dhcp request (syslog)
 * node downloads xnba (syslog/httplog)
 * node downloads xnba cfg (net_cfg for discovery)
