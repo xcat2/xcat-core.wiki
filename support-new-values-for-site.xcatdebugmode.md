@@ -175,7 +175,29 @@ For UBT
 
 Y3 means the installation logs can be forwarded to the MN in ``/var/log/xcat/computes.log`` file without export to subsequent commands.
 
+```
+/opt/xcat/xcatinfo generated
+postscripts downloaded successfully
+/xcatpost/mypostscript.post generated
+/etc/init.d/xcatpostinit1 generated
+/opt/xcat/xcatinstallpost generated
+/opt/xcat/xcatdsklspost generated
+running mypostscript
+```
+
 Y4 means the error messages can be forwarded to the MN in ``/var/log/xcat/computes.log`` file only when critical error happens.
+
+```
+/usr/bin/openssl does not exist, halt ...
+or
+/usr/bin/wget does not exist, halt ...
+or
+failed to download postscripts from...
+or
+/xcatpost/getpostscript.awk does not exist, halt ...
+or
+generate mypostscript file failure, halt ...
+```
 
 Y5 means the installer log can be saved to the CN in ``/var/log/anaconda`` ``/var/log/YaST2`` ``/var/log/installer`` for RHEL SLES and UBT.
 
