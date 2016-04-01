@@ -9,7 +9,7 @@ Currently, the site.xcatdebugmode support values are 0 1 or null. When site.xcat
 Planning Outputs
 ----------------
 
-xCAT provides a batch of techniques to help user debug problems while using xCAT, especially on OS provision, such as collecting logs of the whole installation process and accessing the installing system via ssh, etc. These techniques will be enabled according to different xCAT debug levels specified by  "xcatdebugmode", currently supported values:
+1. xCAT provides a batch of techniques to help user debug problems while using xCAT, especially on OS provision, such as collecting logs of the whole installation process and accessing the installing system via ssh, etc. These techniques will be enabled according to different xCAT debug levels specified by  "xcatdebugmode", currently supported values:
 
     xcatdebugmode=0: Only diagnose Log will be show in corresponding files.
     xcatdebugmode=1: Diagnose Log will be show in corresponding files and debug port will be opened.
@@ -43,7 +43,7 @@ Y means the behavior is supported by OS at current xcatdebugmode.
 
 N means the opposite meaning.
 
-The ability to collect logs during the installation process can be helpful when debugging installation problems.
+2. The ability to collect logs during the installation process can be helpful when debugging installation problems.
 
 Pre-Install: This section is useful for functions such as determining the install disk.
 
@@ -93,7 +93,7 @@ Y6 means the installer log can be forwarded to the MN in ``/var/log/xcat/compute
 
 N means the logs can not be forwarded or saved.
 
-Use ssh when site.xcatdebugmode=2
+3. Use ssh when site.xcatdebugmode=2
 
 The ssh access to the installer is enabled, the admin can login into the installer through:
 
