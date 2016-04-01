@@ -11,9 +11,9 @@ Planning Outputs
 
 xCAT provides a batch of techniques to help user debug problems while using xCAT, especially on OS provision, such as collecting logs of the whole installation process and accessing the installing system via ssh, etc. These techniques will be enabled according to different xCAT debug levels specified by  "xcatdebugmode", currently supported values:
 
-    "0":  disable debug mode
-    "1":  enable basic debug mode
-    "2":  enable expert debug mode
+    xcatdebugmode=0: Only diagnose Log will be show in corresponding files.
+    xcatdebugmode=1: Diagnose Log will be show in corresponding files and debug port will be opened.
+    xcatdebugmode=2: SSH is supported while installing also with diagnose log show and debug port enable.
 
 List of Supported OS. ::
 
@@ -31,20 +31,29 @@ The following behavior is observed during OS install:
 +-----------------+----+----+----+----+----+----+----+----+----+
 |                 |RHEL|SLES|UBT |RHEL|SLES|UBT |RHEL|SLES|UBT |
 +=================+====+====+====+====+====+====+====+====+====+
-| SSH Enable      | N  | N  | N  | N  | N  | N  | Y  | Y  | Y  |
+| Diagnose Log    | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
-|Debug Port Enable| N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
+|Enable Debug Port| N  | N  | N  | Y  | Y  | Y  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
-|Forward Log to MN| Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  |
-+-----------------+----+----+----+----+----+----+----+----+----+
-| Save Log to CN  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  | Y  |
+|  Enable SSH     | N  | N  | N  | N  | N  | N  | Y  | Y  | Y  |
 +-----------------+----+----+----+----+----+----+----+----+----+
 ```
+
 Y means the behavior is supported by OS at current xcatdebugmode.
 
 N means the opposite meaning.
 
-The log details about Save and Forward to MN or CN are below
+The ability to collect logs during the installation process can be helpful when debugging installation problems.
+
+Pre-Install: This section is useful for functions such as determining the install disk.
+
+Installer: This section is useful for functions such as installing software.
+
+Post-Install: This section is useful for functions such as installing additional software and configuring an additional nameserver. For SLES, this section contains the Chroot-Install.
+
+Post-Script: This section is useful for functions such as updating node status. This section contains the postbootscripts.
+
+The following behavior is observed during OS install:
 
 ```
 +------------------+--------------+--------------+--------------+
@@ -56,9 +65,9 @@ The log details about Save and Forward to MN or CN are below
 +  log        +----+----+----+----+----+----+----+----+----+----+
 |             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
-| Installer   | MN | N  | N  | N  | Y8 | Y8 | N  | Y8 | Y8 | N  |
+| Installer   | MN | N  | N  | N  | Y6 | Y6 | N  | Y6 | Y6 | N  |
 +  log        +----+----+----+----+----+----+----+----+----+----+
-|             | CN | Y5 | Y6 | Y7 | Y5 | Y6 | Y7 | Y5 | Y6 | Y7 |
+|             | CN | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 | Post-Install| MN | Y4           | Y3           | Y3           |
 +  log        +----+----+----+----+----+----+----+----+----+----+
@@ -69,21 +78,18 @@ The log details about Save and Forward to MN or CN are below
 |             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 ```
-Y1 means the installation logs can be saved to the CN in /var/log/xcat/xcat.log file without export to subsequent commands.
 
-Y2 means the installation logs can be saved to the CN in /var/log/xcat/xcat.log file with export to subsequent commands.
+Y1 means the installation logs can be saved to the CN in ``/var/log/xcat/xcat.log`` file without export to subsequent commands.
 
-Y3 means the installation logs can be forwarded to the logserver in /var/log/xcat/xcat.log file without export to subsequent commands.
+Y2 means the installation logs can be saved to the CN in ``/var/log/xcat/xcat.log`` file with export to subsequent commands.
 
-Y4 means the error messages can be forwarded to the logserver in /var/log/xcat/xcat.log file only when critical error happens.
+Y3 means the installation logs can be forwarded to the MN in ``/var/log/xcat/computes.log`` file without export to subsequent commands.
 
-Y5 means the installer log can be saved to the CN in /var/log/anaconda directory.
+Y4 means the error messages can be forwarded to the MN in ``/var/log/xcat/computes.log`` file only when critical error happens.
 
-Y6 means the installer log can be saved to the CN in /var/log/YaST2 directory.
+Y5 means the installer log can be saved to the CN in ``/var/log/anaconda`` ``/var/log/YaST2`` ``/var/log/installer`` for RHEL SLES and UBT.
 
-Y7 means the installer log can be saved to the CN in /var/log/installer directory.
-
-Y8 means the installer log can be forwarded to the logserver in /var/log/computes.log file.
+Y6 means the installer log can be forwarded to the MN in ``/var/log/xcat/computes.log`` file.
 
 N means the logs can not be forwarded or saved.
 
