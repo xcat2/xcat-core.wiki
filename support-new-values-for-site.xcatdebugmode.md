@@ -264,7 +264,7 @@ For sles12, the console output will looks different but similar:
 *** /usr/lib/YaST2/startup/YaST2.ssh ***
 ```
 
-Just as the message above suggests, the admin should run ssh -X root@<node> to access the installer and run yast.ssh to finish the installation.
+Just as the message above suggests, the admin should run ssh -X root@<node> to access the installer and run yast.ssh or /usr/lib/YaST2/startup/YaST2.ssh to finish the installation.
 
 3. For UBT, the installation will halt on the following similar message in the console:
 
