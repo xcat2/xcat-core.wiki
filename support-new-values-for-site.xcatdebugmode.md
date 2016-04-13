@@ -255,7 +255,7 @@ After the installation is finished, the system requires a reboot. The installati
 *** NOTE: after reboot, you have to reconnect and call yast.ssh ***
 ```
 
-For sles12, the console output will looks different but similar:
+For sles11, the console output will looks different but similar:
 
 ```
 *** Starting YaST2 ***
