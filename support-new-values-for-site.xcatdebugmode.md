@@ -255,6 +255,15 @@ After the installation is finished, the system requires a reboot. The installati
 *** NOTE: after reboot, you have to reconnect and call yast.ssh ***
 ```
 
+For sles12, the console output will looks different but similar:
+
+```
+*** Starting YaST2 ***
+*** Preparing SSH installation for reboot ***
+*** NOTE: after reboot, you have to reconnect and call ***
+*** /usr/lib/YaST2/startup/YaST2.ssh ***
+```
+
 Just as the message above suggests, the admin should run ssh -X root@<node> to access the installer and run yast.ssh to finish the installation.
 
 3. For UBT, the installation will halt on the following similar message in the console:
