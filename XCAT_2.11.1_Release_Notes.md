@@ -11,13 +11,13 @@ No new function is introduced in this release
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.11.1-linux.tar.bz2](TODO)
-  - Ubuntu    - [xcat-core-2.11.1-ubuntu.tar.bz2](TODO)
+  - RHEL/SLES - [xcat-core-2.11.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.11.x_Linux/xcat-core/xcat-core-2.11.1-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.11.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.11.x_Ubuntu/xcat-core/xcat-core-2.11.1-ubuntu.tar.bz2)
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.11.1.tar.bz2](TODO)
-  - Ubuntu - [xcat-dep-ubuntu-2.11.1.tar.bz2](TODO)
+  - RHEL/SLES - [xcat-dep-2.11.1.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.11.1.tar.bz2)
+  - Ubuntu - [xcat-dep-ubuntu-2.11.1.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.1.tar.bz2)
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
