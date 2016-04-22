@@ -43,6 +43,7 @@ Please see the known issues documented in the [XCAT_2.11_Release_Notes](https://
 ### Known Issues in xCAT 2.11.1 
 
 * [Issue #942](https://github.com/xcat2/xcat-core/issues/942): CN IP loss after 12 hours due to the dhcp.lease timeout value 43200
+* [Issue #922](https://github.com/xcat2/xcat-core/issues/922): Ping not working for non root users on Diskless PowerKVM guests (rhels7.2)
 
 ### Resolved Issues from 2.11
 
