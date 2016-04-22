@@ -20,7 +20,7 @@ No new function is introduced in this release
   - Ubuntu - [xcat-dep-ubuntu-2.11.1.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.1.tar.bz2)
 
 ## Test Environment
-#### Hardware Platform and Operating Systems which have been verified(all tests are done on KVM/VM):
+#### Hardware Platform and Operating Systems which have been verified(all tests are done on KVM/VM/LPAR):
 
 | Hardware  Platform  | Operation System       | 
 |---------------------|------------------------|
