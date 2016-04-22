@@ -20,9 +20,21 @@ No new function is introduced in this release
   - Ubuntu - [xcat-dep-ubuntu-2.11.1.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-ubuntu-2.11.1.tar.bz2)
 
 ## Test Environment
-#### Hardware Platform and Operating Systems which have been verified:
+#### Hardware Platform and Operating Systems which have been verified(all tests are done on KVM/VM):
 
-TODO
+| Hardware  Platform  | Operation System       | 
+|---------------------|------------------------|
+| IBM Power S822LC    |   RHELS7.2             |  
+| IBM Power S822LC    |   Ubuntu14.04.3        |  
+| IBM Power S822LC    |   SLES12               |
+| IBM Power S822LC    |   SLES12 SP1           |
+| IBM Power 750       |   RHELS6.7             |
+| IBM Power 750       |   RHELS7.2             |
+| IBM Power 750       |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   RHELS7.2             |
+| iDataPlex M4 DX360  |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   Ubuntu14.04.3        |
+
 
 ## Restrictions and Known Problems
 
