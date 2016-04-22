@@ -1,7 +1,7 @@
 <div style="float:right;margin:0 10px 10px 0" markdown="1">
 
 ## News
-  * Apr 22, 2016: [xCAT 2.11](XCAT_2.11.1_Release_Notes) released.
+  * Apr 22, 2016: [xCAT 2.11.1](XCAT_2.11.1_Release_Notes) released.
   * Mar 11, 2016: [xCAT 2.9.3 (AIX only)](XCAT_2.9.3_Release_Notes) released.
   * Dec 11, 2015: [xCAT 2.11](XCAT_2.11_Release_Notes) released.
   * Nov 11, 2015: [xCAT 2.9.2 (AIX only)](XCAT_2.9.2_Release_Notes) released.
