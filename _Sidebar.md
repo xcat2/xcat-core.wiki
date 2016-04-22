@@ -5,32 +5,32 @@
   * Mar 11, 2016: [xCAT 2.9.3 (AIX only)](XCAT_2.9.3_Release_Notes) released.
   * Dec 11, 2015: [xCAT 2.11](XCAT_2.11_Release_Notes) released.
   * Nov 11, 2015: [xCAT 2.9.2 (AIX only)](XCAT_2.9.2_Release_Notes) released.
-  * Jul 30, 2015: [xCAT 2.10](XCAT_2.10_Release_Notes) released.
+  * Jul 30, 2015: [xCAT 2.10](https://sourceforge.net/p/xcat/wiki/XCAT_2.10_Release_Notes/) released.
   * Jul 30, 2015: xCAT migrates from sourceforge to github
-  * Jun 26, 2015: [xCAT 2.7.9](XCAT_2.7.9_Release_Notes) released.
-  * Mar 20, 2015: [xCAT 2.9.1](XCAT_2.9.1_Release_Notes) released.
-  * Dec 12, 2014: [xCAT 2.9](XCAT_2.9_Release_Notes) released.
-  * Sep  5, 2014: [xCAT 2.8.5](XCAT_2.8.5_Release_Notes) released.
-  * May 23, 2014: [xCAT 2.8.4](XCAT_2.8.4_Release_Notes) released. 
-  * Jan 24, 2014: [xCAT 2.7.8](XCAT_2.7.8_Release_Notes) released. 
-  * Nov 15, 2013: [xCAT 2.8.3](XCAT_2.8.3_Release_Notes) released. 
-  * Jun 26, 2013: [xCAT 2.8.2](XCAT_2.8.2_Release_Notes) released. 
-  * May 17, 2013: [xCAT 2.7.7](XCAT_2.7.7_Release_Notes) released. 
-  * May 10, 2013: [xCAT 2.8.1](XCAT_2.8.1_Release_Notes) released. 
-  * Feb 28, 2013: [xCAT 2.8](XCAT_2.8_Release_Notes) released. 
-  * Nov 30, 2012: [xCAT 2.7.6](XCAT_2.7.6_Release_Notes) released. 
-  * Oct 29, 2012: [xCAT 2.7.5](XCAT_2.7.5_Release_Notes) released. 
-  * Aug 27, 2012: [xCAT 2.7.4](XCAT_2.7.4_Release_Notes) released. 
-  * Jun 22, 2012: [xCAT 2.7.3](XCAT_2.7.3_Release_Notes) released. 
-  * May 25, 2012: [xCAT 2.7.2](XCAT_2.7.2_Release_Notes) released. 
-  * Apr 20, 2012: [xCAT 2.7.1](XCAT_2.7.1_Release_Notes) released. 
-  * Mar 19, 2012: [xCAT 2.7](XCAT_2.7_Release_Notes) released. 
-  * Mar 15, 2012: [xCAT 2.6.11](XCAT_2.6.11_Release_Notes) released. 
-  * Jan 23, 2012: [xCAT 2.6.10](XCAT_2.6.10_Release_Notes) released. 
-  * Nov 15, 2011: [xCAT 2.6.9](XCAT_2.6.9_Release_Notes) released. 
-  * Sep 30, 2011: [xCAT 2.6.8](XCAT_2.6.8_Release_Notes) released. 
-  * Aug 26, 2011: [xCAT 2.6.6](XCAT_2.6.6_Release_Notes) released. 
-  * May 20, 2011: [xCAT 2.6](XCAT_2.6_Release_Notes) released. 
+  * Jun 26, 2015: [xCAT 2.7.9](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.9_Release_Notes/) released.
+  * Mar 20, 2015: [xCAT 2.9.1](https://sourceforge.net/p/xcat/wiki/XCAT_2.9.1_Release_Notes/) released.
+  * Dec 12, 2014: [xCAT 2.9](https://sourceforge.net/p/xcat/wiki/XCAT_2.9_Release_Notes/) released.
+  * Sep  5, 2014: [xCAT 2.8.5](https://sourceforge.net/p/xcat/wiki/XCAT_2.8.5_Release_Notes/) released.
+  * May 23, 2014: [xCAT 2.8.4](https://sourceforge.net/p/xcat/wiki/XCAT_2.8.4_Release_Notes/) released. 
+  * Jan 24, 2014: [xCAT 2.7.8](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.8_Release_Notes/) released. 
+  * Nov 15, 2013: [xCAT 2.8.3](https://sourceforge.net/p/xcat/wiki/XCAT_2.8.3_Release_Notes/) released. 
+  * Jun 26, 2013: [xCAT 2.8.2](https://sourceforge.net/p/xcat/wiki/XCAT_2.8.2_Release_Notes/) released. 
+  * May 17, 2013: [xCAT 2.7.7](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.7_Release_Notes/) released. 
+  * May 10, 2013: [xCAT 2.8.1](https://sourceforge.net/p/xcat/wiki/XCAT_2.8.1_Release_Notes/) released. 
+  * Feb 28, 2013: [xCAT 2.8](https://sourceforge.net/p/xcat/wiki/XCAT_2.8_Release_Notes/) released. 
+  * Nov 30, 2012: [xCAT 2.7.6](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.6_Release_Notes/) released. 
+  * Oct 29, 2012: [xCAT 2.7.5](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.5_Release_Notes/) released. 
+  * Aug 27, 2012: [xCAT 2.7.4](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.4_Release_Notes/) released. 
+  * Jun 22, 2012: [xCAT 2.7.3](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.3_Release_Notes/) released. 
+  * May 25, 2012: [xCAT 2.7.2](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.2_Release_Notes/) released. 
+  * Apr 20, 2012: [xCAT 2.7.1](https://sourceforge.net/p/xcat/wiki/XCAT_2.7.1_Release_Notes/) released. 
+  * Mar 19, 2012: [xCAT 2.7](https://sourceforge.net/p/xcat/wiki/XCAT_2.7_Release_Notes/) released. 
+  * Mar 15, 2012: [xCAT 2.6.11](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.11_Release_Notes/) released. 
+  * Jan 23, 2012: [xCAT 2.6.10](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.10_Release_Notes/) released. 
+  * Nov 15, 2011: [xCAT 2.6.9](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.9_Release_Notes/) released. 
+  * Sep 30, 2011: [xCAT 2.6.8](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.8_Release_Notes/) released. 
+  * Aug 26, 2011: [xCAT 2.6.6](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.6_Release_Notes/) released. 
+  * May 20, 2011: [xCAT 2.6](https://sourceforge.net/p/xcat/wiki/XCAT_2.6_Release_Notes/) released. 
   * Feb 14, 2011: Watson plays on
 Jeopardy and is managed by xCAT! 
   * [xCAT Release Notes Summary](XCAT_Release_Notes)
