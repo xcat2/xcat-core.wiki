@@ -18,45 +18,47 @@
 
 ### New Features
 
-* Docker Support Under xCAT
+* Docker Support
 
-   * **Life-cycle management** - Use xCAT to install the docker host and manage your docker containers [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/lifecycle_management.html)]
+   * **Life-cycle management**   
+     Use xCAT to install the docker host and manage your docker containers [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/lifecycle_management.html)]
          
-   * **xCAT inside a container** - xCAT is available on the docker hub https://hub.docker.com/u/xcat/ [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
+   * **xCAT inside a container**   
+     xCAT is available on the docker hub https://hub.docker.com/u/xcat/ [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
 
-   * **Configure Local Docker Registry** - [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/docker_registry.html)]
-     * How to set up local docker registry
-     * how to use local docker registry
-  
-* getadapter - new command [[getadapter](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/getadapter.1.html)]
+   * **Configure Local Docker Registry**   
+     Set up and use a local hosted docker registry [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/docker_registry.html)] 
 
-  Scan the network adapters for compute nodes. It depends on the xCAT genesis to scan all the nics for target nodes. To use this new command, the mac and IP for the nodes must have been configured.
+* New command: `getadapter`  [[getadapter](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/getadapter.1.html)]
+
+  Scan the network adapters on the compute nodes to determine the predictable naming of the network interfaces when the OS is installed.  
 
 * Support [get_first_install_disk]
 
-  During the OS deployment, xCAT will scan all the available disks and choose the one which has OS installed as the first priority. If there are multiple candidates, use the WWN or Device type to sort.
+  During OS deployment, xCAT will scan all the available disks and choose the one which has OS installed as the first priority. If there are multiple candidates, use the World Wide Name (WWN) or Device type to sort.
 
-  This feature works for Rhels, Sles, Ubuntu and PowerKVM3.1
+  This feature works for RHELS, SLES, Ubuntu, and PowerKVM3.1  **VKHU - specify the version of OS? We support ALL?**
 
-* Support [xcatdebugmode] [[doc](http://xcat-docs.readthedocs.org/en/latest/troubleshooting/index.html)]
+* New site table attribute: `xcatdebugmode`  [[doc](http://xcat-docs.readthedocs.org/en/latest/troubleshooting/os_installation/index.html)]
 
-  Enable xcatdebugmode will get more verbose log for debugging.
+  Enabling `xcatdebugmode`  will allow Administrators to get more verbose log during Operating System installation. 
 
-* Support snmp-based switch discovery method [[switchdiscover](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/switchdiscover.1.html)]
+* Added ``snmp`` to the scan methods to the ``switchdiscover`` command [[switchdiscover](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/switchdiscover.1.html)]
 
-  Add the new method '-s snmp' for switchdiscover command to discover switches. The '-s snmp' method will leverage snmpwalk command to collect the switch name and type.
+  The `-s snmp` option to `switchdiscover` command will leverage the `snmpwalk` command to collect switch information.
 
-* BMC IP will be discovered if user did not set it in the pre-defined node
+* BMC IP will be discovered if user did not set it in the pre-defined node **VKHU- why is this a feature?**
 
-* SHA256 is used to digest the xCAT certificates
+* SHA256 is used to digest the xCAT certificates **VKHU <-- "to digest" does not seem correct"
 
-## NEW xCAT Documentation
+## xCAT Documentation
 
-xCAT documentation has been refined and is now hosted at https://xcat-docs.readthedocs.org/2.12.  Please use the new documentation and open any issues on GitHub.  The original documentation is still left around on SourceForge as a reference.
+xCAT documentation is hosted on ReadTheDocs:  https://xcat-docs.readthedocs.org   
+(*The older documentation on SourceForge is still around as reference.*)
 
-Refine the OFED management doc [[OFED doc](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
-
-Refine the MTMS-based Discovery doc [[Discovery doc](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
+Some highlights to documentation improvements: 
+  * Refined the Mellanox ODEF management documentation [[link](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
+  * Refined the MTMS-based Hardware Discovery documentation [[link](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
 
 ## Download xCAT
 
