@@ -49,7 +49,7 @@
 
 * BMC IP will be discovered if user did not set it in the pre-defined node **VKHU- why is this a feature?**
 
-* SHA256 is used to digest the xCAT certificates **VKHU <-- "to digest" does not seem correct"
+* SHA256 is used to digest the xCAT certificates **VKHU <-- "to digest" does not seem correct"**
 
 ## xCAT Documentation
 
