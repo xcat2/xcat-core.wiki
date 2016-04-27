@@ -13,21 +13,20 @@
   * Install CUDA for NVIDIA GPUs
   * Install Drivers and Configure Mellanox Infiniband adapters
 
-* Rhels 6.8
+* RHELS 6.8
   * Diskful / Diskless OS deployment
 
 ### New Features
-* Running xCAT in Docker Container [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
 
-  Ship xCAT in docker image, user can run xCAT in a docker container instead of a full OS. 
+* Docker Support Under xCAT
 
-* Docker Container Life Cycle Management [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/lifecycle_management.html)]
-  * Set up docker host
-  * Manage docker container: create, remove, list, power on/off/state/pause
+   * **Life-cycle management** - Use xCAT to install the docker host and manage your docker containers [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/lifecycle_management.html)]
+         
+   * **xCAT inside a container** - xCAT is available on the docker hub https://hub.docker.com/u/xcat/ [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
 
-* Set up Local Docker Registry [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/docker_registry.html)]
-  * How to set up local docker registry
-  * how to use local docker registry
+   * **Configure Local Docker Registry** - [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/docker_registry.html)]
+     * How to set up local docker registry
+     * how to use local docker registry
   
 * getadapter - new command [[getadapter](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/getadapter.1.html)]
 
