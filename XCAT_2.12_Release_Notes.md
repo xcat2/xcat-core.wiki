@@ -74,11 +74,18 @@ Refine the MTMS-based Discovery doc [[Discovery doc](http://xcat-docs.readthedoc
 |---------------------|------------------------|
 | IBM Power S822LC    |   RHELS7.2             |  
 
+## Key Bug Fixes
+
+* [rflash]
+
+* [IB Support]
+
+
 
 ## Restrictions and Known Problems
 
-* [Issue #???](https://github.com/xcat2/xcat-core/issues/471): Firmware Update using xCATs ``rflash`` command is not stable enough to select accurate delay time after issuing a ``reset cold`` and starting the firmware update on IBM Power S822LC systems. If ``rflash`` fails, modify the ``rflash_delay`` attribute in site table to adjust the delay time.  The default value is 120 seconds and we suggest setting this value to 70 and retry. 
+* [Issue 827](https://github.com/xcat2/xcat-core/issues/827) 
+  The WWN for the disk will be changed after OS deployment. It only impacts the install disk selection when the target compute node has two or more OS installed.
 
-*[rflash]
-
-*[IB Support]
+* [Issue 827](https://github.com/xcat2/xcat-core/issues/672) 
+  This issue only happens when enabling xcatdebugmode=2 for sles12.
