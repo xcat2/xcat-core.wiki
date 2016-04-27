@@ -29,7 +29,7 @@
   * How to set up local docker registry
   * how to use local docker registry
   
-* getadapter - new command [[manpage](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/getadapter.1.html)]
+* getadapter - new command [[getadapter](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/getadapter.1.html)]
 
   Scan the network adapters for compute nodes. It depends on the xCAT genesis to scan all the nics for target nodes. To use this new command, the mac and IP for the nodes must have been configured.
 
@@ -43,7 +43,7 @@
 
   Enable xcatdebugmode will get more verbose log for debugging.
 
-* Support snmp-based switch discovery method [[man page](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/switchdiscover.1.html)]
+* Support snmp-based switch discovery method [[switchdiscover](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/switchdiscover.1.html)]
 
   Add the new method '-s snmp' for switchdiscover command to discover switches. The '-s snmp' method will leverage snmpwalk command to collect the switch name and type.
 
@@ -54,6 +54,10 @@
 ## NEW xCAT Documentation
 
 xCAT documentation has been refined and is now hosted at https://xcat-docs.readthedocs.org/2.12.  Please use the new documentation and open any issues on GitHub.  The original documentation is still left around on SourceForge as a reference.
+
+Refine the OFED management doc [[OFED doc](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
+
+Refine the MTMS-based Discovery doc [[Discovery doc](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
 
 ## Download xCAT
 
@@ -76,3 +80,5 @@ xCAT documentation has been refined and is now hosted at https://xcat-docs.readt
 * [Issue #???](https://github.com/xcat2/xcat-core/issues/471): Firmware Update using xCATs ``rflash`` command is not stable enough to select accurate delay time after issuing a ``reset cold`` and starting the firmware update on IBM Power S822LC systems. If ``rflash`` fails, modify the ``rflash_delay`` attribute in site table to adjust the delay time.  The default value is 120 seconds and we suggest setting this value to 70 and retry. 
 
 *[rflash]
+
+*[IB Support]
