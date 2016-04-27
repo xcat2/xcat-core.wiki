@@ -2,7 +2,8 @@
 
 ## New Functions and Changes in Behavior
 ### New Operating System Support
-* RHEL 7.3 LE
+
+* Ubuntu 16.04
   * Diskful / Diskless OS deployment
   * Install CUDA for NVIDIA GPUs
   * Install Drivers and Configure Mellanox Infiniband adapters
@@ -12,10 +13,19 @@
   * Install CUDA for NVIDIA GPUs
   * Install Drivers and Configure Mellanox Infiniband adapters
 
-### New Hardware Support
-
 ### New Features
-* 
+* Running xCAT in Docker Container [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
+
+  Ship xCAT in docker image, user can run xCAT in a docker container instead of a full OS. 
+
+* Docker Container Life Cycle Management [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/lifecycle_management.html)]
+  * Set up docker host
+  * Manage docker container: create, remove, list, power on/off/state/pause
+
+* Set up Local Docker Registry [doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/docker_registry.html)
+  * How to set up local docker registry
+  * how to use local docker registry
+  
 
 ## NEW xCAT Documentation
 
