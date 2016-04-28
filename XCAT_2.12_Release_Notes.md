@@ -37,7 +37,7 @@
 
   During OS deployment, xCAT will scan all the available disks and choose the one which has OS installed as the first priority. If there are multiple candidates, use the World Wide Name (WWN) or Device type to sort.
 
-  This feature works for RHELS, SLES, Ubuntu, and PowerKVM3.1  **VKHU - specify the version of OS? We support ALL?**
+  This feature works for RHELS, SLES, Ubuntu, and PowerKVM3.1
 
 * New site table attribute: `xcatdebugmode`  [[doc](http://xcat-docs.readthedocs.org/en/latest/troubleshooting/os_installation/index.html)]
 
@@ -47,9 +47,9 @@
 
   The `-s snmp` option to `switchdiscover` command will leverage the `snmpwalk` command to collect switch information.
 
-* BMC IP will be discovered if user did not set it in the pre-defined node **VKHU- why is this a feature?**
+* BMC IP will be discovered if user did not set it in the pre-defined node
 
-* SHA256 is used to digest the xCAT certificates **VKHU <-- "to digest" does not seem correct"**
+* SHA256 is used to digest the xCAT certificates
 
 ## xCAT Documentation
 
@@ -57,7 +57,7 @@ xCAT documentation is hosted on ReadTheDocs:  https://xcat-docs.readthedocs.org
 (*The older documentation on SourceForge is still around as reference.*)
 
 Some highlights to documentation improvements: 
-  * Refined the Mellanox ODEF management documentation [[link](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
+  * Refined the Mellanox OFED management documentation [[link](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
   * Refined the MTMS-based Hardware Discovery documentation [[link](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
 
 ## Download xCAT
