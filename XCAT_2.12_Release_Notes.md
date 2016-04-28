@@ -51,6 +51,8 @@
 
 * SHA256 is used to digest the xCAT certificates
 
+* For the new installed xCAT, the auditlog will be disabled by default to improve the performance. If you want to enable it, change the site.auditskipcmds attribute. 
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  https://xcat-docs.readthedocs.org   
