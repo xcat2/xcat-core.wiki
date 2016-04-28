@@ -53,6 +53,9 @@
 
 * For the new installed xCAT, the auditlog will be disabled by default to improve the performance. If you want to enable it, change the site.auditskipcmds attribute. 
 
+* Added a new site attribute `heirarchicalattrs` to aggregate the values from all groups for the specific node attributes.
+
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  https://xcat-docs.readthedocs.org   
