@@ -97,4 +97,4 @@ Some highlights to documentation improvements:
   This issue only happens when enabling xcatdebugmode=2 for sles12.
 
 * [Issue 869](https://github.com/xcat2/xcat-core/issues/869)
-  The ubuntu 14.04.3 diskful provision might hang when (1) The node attribute "nfsserver" is set to the hostname of MN or (2) the "nfsserver" is not set and the node attribute "xcatmaster" is set to the hostname of MN. Please refer to the issue for details and work around.  
+  The ubuntu 14.04.3 diskful provision on x86_64 servers might hang when (1) The node attribute "nfsserver" is set to the hostname of MN or (2) the "nfsserver" is not set and the node attribute "xcatmaster" is set to the hostname of MN. Please refer to the issue for details and work around.  
