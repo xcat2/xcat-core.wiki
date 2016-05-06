@@ -9,6 +9,7 @@ If you are looking for xCAT documentation, it is located on [ReadTheDocs](http:/
 
 ## Security Notices
 
+  * 05/05/2016 [OpenSSL vulnerabilities including ASN.1 encoder (CVE-2016-2108)](20160505_OpenSSL_Vulnerabilities)
   * 03/01/2016 [OpenSSL vulnerabilities including DROWN(CVE-2016-0800)](20160301_OpenSSL_Vulnerabilities)
   * 01/28/2016 [OpenSSL vulnerabilities CVE-2016-0701,CVE-2015-3197](20160128_OpenSSL_Vulnerabilities)
   * 01/15/2016 [OpenSSL SLOTH attack vulnerability](20160115_OpenSSL_Vulnerabilities)
