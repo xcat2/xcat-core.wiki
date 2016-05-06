@@ -6,7 +6,7 @@ Background
 
 Currently, the rscan command didn't support to get the kvm guests information from the kvmhost/hypervisor, and can't write the kvm guests information into the xCAT database if required.
 
-This design will support rscan command to scan kvmhost to get the virtual machine list. Note: currently rscan can only get the information of the "disk" device on the kvm guest with the underlying source as a "file" on the KVM host.
+This design will support rscan command to scan kvmhost to get the virtual machine list. 
 
 Support Options:
 
