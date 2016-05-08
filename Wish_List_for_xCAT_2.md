@@ -7,6 +7,7 @@ Table of Contents
   - [Priority 1](#priority-1)
   - [Priority 2](#priority-2)
   - [Priority 3](#priority-3)
+  - [Customer](#customer-requirements)
 - [Candidates for xCAT 2.10 or Later](#candidates-for-xcat-210-or-later)
 - [Someday...](#someday)
     - [Jarrod Johnson:](#jarrod-johnson)
@@ -229,3 +230,28 @@ We want to hear your requirements and input on the roadmap. New features can be 
   * Virtualization/container assistance/framework (libvirt managed ones and VMWare?) (feature 1905355) 
   * Replace port 3001 on installing nodes/stage with ssh (or somehow otherwise authenticate using private/public key, encryption not a must?). bmcsetup is encrypted in 2.x and in 2.1 forward is authenticated through privileged port usage. 
   * setupxcat if failing to detect sufficient site configuration to act as it usually does, enters an interactive mode to prompt with common defaults for them 
+
+##Customer Requirements
+
+* Request for Barriers
+
+There are situations, where one would like to synchronize the installation process across a group of nodes. One example for this is the situation where certain node groups have to be installed in a certain order. Of course, the island cats have to be installed and xCAT be configured, BEFORE all the dependent client nodes (e.g. compute or login nodes) can be installed.
+
+Another, more sophisticated, example is the installation of Mellanox UFM in HA mode. Here, one first has to install the basic operating system on two nodes. This OS installation can happen in parallel. Afterwards, however, one has to execute Mellanox's UFM-HA installation script on only one of the nodes. Of course, this UFM-HA installation may start only AFTER the OS installation has been finished on both nodes and AFTER the required HA network connection between both nodes has been established. After the UFM-HA installation is finished a proper start up of the UFMHA service is required, e.g. by rebooting both machines. Again, of course, this reboot may happen only AFTER the UFM-HA installation has finished successfully.
+
+At LRZ, we developed a mechanism based on lockfiles, to accomplish all of this. However, it is desirable, that xCAT offers such a mechanism on its own, similar to the corresponding mechanism defined by the MPI standard. Following the MPI standard, one can use the routine MPI_Comm_Create() to create a communicator, which comprises a given number of processes. Calling the routine MPI_Barrier() with the above communicator as argument, then guarantees that all processes have hit this barrier before they proceed.
+
+Similarly, in xCAT we would like to see two scripts/programs, which allow to create and hit a barrier with a given name for a given xCAT node group. Creating a barrier should happen with a call like this:
+
+~~~~
+create_barrier(${XCAT_NODE_GROUP}, ${BARRIER_NAME})
+~~~~
+
+Subsequently, calling
+
+~~~~
+hit_barrier(${BARRIER_NAME})
+~~~~
+in the post- and postboot-scripts of all nodes belonging to the node group ${XCAT_NODE_GROUP} shall lead to a synchronization of the installation process on all these nodes, such that they proceed only after all nodes have hit this barrier. In case something went terribly wrong, it would be appreciated to have a an additional program/script called erase_all_barriers() which can be used to reset the backend storage, where all information concerning barriers is managed.
+
+Herewith, we request, that xCAT is extended to support the synchronization of the installation process across multiple nodes by offering the possibility of creating, hitting, and erasing barriers as detailed above.
