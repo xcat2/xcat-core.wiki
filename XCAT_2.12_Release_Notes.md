@@ -72,7 +72,11 @@ Some highlights to documentation improvements:
 
 * xcat-dep 
 
-  * Added ipmitool-xcat-1.8.15 for xxx (We need to give a support list)
+  * xCAT currently provides `ipmitool-xcat-1.8.15` for the following Operating systems: 
+      * RHEL 7  (ppc64le, ppc64, x86_64)
+      * SLES 12 (ppc64le)
+
+    1.8.15 or higher must be installed on an xCAT MN that manages OpenPower machines.
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
