@@ -93,8 +93,8 @@ Some highlights to documentation improvements:
 * [Issue 827](https://github.com/xcat2/xcat-core/issues/827) 
   The WWN for the disk will be changed after OS deployment. It only impacts the install disk selection when the target compute node has two or more OS installed.
 
-* [Issue 672](https://github.com/xcat2/xcat-core/issues/672) 
-  This issue only happens when enabling xcatdebugmode=2 for sles12.
+* [Issue 731](https://github.com/xcat2/xcat-core/issues/731) 
+  The OS installation and boot message cannot be seen from the rcons for x86_64 kvm virtual machine. You can refer to the workaround in the issue comment.
 
 * [Issue 869](https://github.com/xcat2/xcat-core/issues/869)
   The ubuntu 14.04.3 diskful provision on x86_64 servers might hang when (1) The node attribute "nfsserver" is set to the hostname of MN or (2) the "nfsserver" is not set and the node attribute "xcatmaster" is set to the hostname of MN. Please refer to the issue for details and work around.  
