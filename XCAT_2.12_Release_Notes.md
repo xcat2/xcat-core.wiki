@@ -83,6 +83,16 @@ Some highlights to documentation improvements:
 | Hardware  Platform  | Operation System       | 
 |---------------------|------------------------|
 | IBM Power S822LC    |   RHELS7.2             |  
+| IBM Power S822LC    |   Ubuntu14.04.3        |  
+| IBM Power S822LC    |   SLES12               |
+| IBM Power S822LC    |   SLES12 SP1           |
+| IBM Power 750       |   RHELS7.2             |
+| IBM Power 750       |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   RHELS7.2             |
+| iDataPlex M4 DX360  |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   Ubuntu14.04.3        |
+| iDataPlex M4 DX360  |   SLES12 SP1           |
+
 
 ## Key Bug Fixes
 
