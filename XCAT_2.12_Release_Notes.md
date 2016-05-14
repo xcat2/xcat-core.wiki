@@ -86,6 +86,8 @@ Some highlights to documentation improvements:
 |---------------------|------------------------|
 | IBM Power S822LC    |   RHELS7.2             |  
 | IBM Power S822LC    |   Ubuntu14.04.3        |  
+| IBM Power S822LC    |   Ubuntu14.04.4        | 
+| IBM Power S822LC    |   Ubuntu16.04          | 
 | IBM Power S822LC    |   SLES12               |
 | IBM Power S822LC    |   SLES12 SP1           |
 | IBM Power 750       |   RHELS7.2             |
