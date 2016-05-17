@@ -5,12 +5,10 @@
 
 * Ubuntu 16.04 (ppc64le, x86_64)
   * Diskful / Diskless OS deployment
-  * Install Drivers and Configure Mellanox Infiniband adapters (Beta)
+  * Install Drivers and Configure Mellanox Infiniband adapters (MLNX_OFED_LINUX-3.2-2 Beta)
 
 * Ubuntu 14.04.04 (ppc64le, x86_64)
   * Diskful / Diskless OS deployment
-  * Install CUDA for NVIDIA GPUs ??
-  * Install Drivers and Configure Mellanox Infiniband adapters
 
 * RHELS 6.8 (ppc64, x86_64)
   * Diskful / Diskless OS deployment
