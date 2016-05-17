@@ -122,3 +122,6 @@ Some highlights to documentation improvements:
 
 * [Issue 869](https://github.com/xcat2/xcat-core/issues/869)
   The ubuntu 14.04.3 diskful provision on x86_64 servers might hang when (1) The node attribute "nfsserver" is set to the hostname of MN or (2) the "nfsserver" is not set and the node attribute "xcatmaster" is set to the hostname of MN. Please refer to the issue for details and work around.  
+
+* [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090)
+  rcons command does not work 1 minute after restart of conserver.
