@@ -112,6 +112,15 @@ Some highlights to documentation improvements:
 * [Issue 1103](https://github.com/xcat2/xcat-core/issues/1103) [Issue 1080](https://github.com/xcat2/xcat-core/issues/1080) [Issue 969](https://github.com/xcat2/xcat-core/issues/969)
   Fix the issue to select the correct disk for OS deployment
 
+* [Issue 989](https://github.com/xcat2/xcat-core/issues/989)
+  Take back the dhcp logs to /var/log/messages for xCAT management node
+ 
+* [Issue 864](https://github.com/xcat2/xcat-core/issues/864)
+  To improve the xCAT performance, the audit log is disabled by default. The attribute ``site.auditskipcmds=ALL`` is set by default.
+
+* [Issue 942](https://github.com/xcat2/xcat-core/issues/942)
+  Fix the issue that rh7.x compute node might lose IP before the reboot.
+
 ## Restrictions and Known Problems
 
 * [Issue 827](https://github.com/xcat2/xcat-core/issues/827) 
