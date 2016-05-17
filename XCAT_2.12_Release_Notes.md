@@ -32,7 +32,7 @@
 
   Scan the network adapters on the compute nodes to determine the predictable naming of the network interfaces when the OS is installed.  
 
-* Support [get_first_install_disk]
+* Support [get_install_disk]
 
   During OS deployment, xCAT will scan all the available disks and choose the one which has OS installed as the first priority. If there are multiple candidates, use the World Wide Name (WWN) or Device type to sort.
 
@@ -48,8 +48,6 @@
 
 * BMC IP will be discovered if user did not set it in the pre-defined node
 
-* SHA256 is used to digest the xCAT certificates
-
 * For the new installed xCAT, the auditlog will be disabled by default to improve the performance. If you want to enable it, change the site.auditskipcmds attribute. 
 
 * Added a new site attribute `hierarchicalattrs` to aggregate the values from all groups for the specific node attributes.
@@ -57,8 +55,7 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  https://xcat-docs.readthedocs.org   
-(*The older documentation on SourceForge is still around as reference.*)
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/latest/
 
 Some highlights to documentation improvements: 
   * Refined the Mellanox OFED management documentation [[link](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
@@ -113,9 +110,6 @@ Some highlights to documentation improvements:
 
 * [Issue 989](https://github.com/xcat2/xcat-core/issues/989)
   Take back the dhcp logs to /var/log/messages for xCAT management node
- 
-* [Issue 864](https://github.com/xcat2/xcat-core/issues/864)
-  To improve the xCAT performance, the audit log is disabled by default. The attribute ``site.auditskipcmds=ALL`` is set by default.
 
 * [Issue 942](https://github.com/xcat2/xcat-core/issues/942)
   Fix the issue that rh7.x compute node might lose IP before the reboot.
