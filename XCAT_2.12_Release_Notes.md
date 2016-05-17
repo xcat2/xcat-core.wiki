@@ -100,11 +100,17 @@ Some highlights to documentation improvements:
 
 ## Key Bug Fixes
 
-* [rflash]
+* [Issue 471](https://github.com/xcat2/xcat-core/issues/471)
+  Fix the ``rflash`` failure against the OpenPOWER server.
 
-* [IB Support]
+* [Issue 505](https://github.com/xcat2/xcat-core/issues/505) 
+  How to install OFED for Infiniband device.
 
+* [Issue 1102](https://github.com/xcat2/xcat-core/issues/1102)
+  Make new xCAT dependency package ``ipmitool-xcat-1.8.15`` for Rhels6/7, SLES11/12 and Ubuntu.
 
+* [Issue 1103](https://github.com/xcat2/xcat-core/issues/1103) [Issue 1080](https://github.com/xcat2/xcat-core/issues/1080) [Issue 969](https://github.com/xcat2/xcat-core/issues/969)
+  Fix the issue to select the correct disk for OS deployment
 
 ## Restrictions and Known Problems
 
