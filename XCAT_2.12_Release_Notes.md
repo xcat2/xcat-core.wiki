@@ -125,3 +125,6 @@ Some highlights to documentation improvements:
 
 * [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090)
   rcons command does not work 1 minute after restart of conserver.
+
+* [Issue 1158](https://github.com/xcat2/xcat-core/issues/1158)
+  postscript ``syncfiles`` has problem to be run against Ubuntu compute node. See the workaround in the issue comment.
