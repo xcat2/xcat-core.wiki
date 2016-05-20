@@ -16,15 +16,15 @@
 * Docker Support
 
    * **Life-cycle management**   
-     Use xCAT to install the docker host and manage your docker containers [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/lifecycle_management.html)]
+     Use xCAT to install the docker host and manage your docker containers [[doc](http://xcat-docs.readthedocs.io/en/2.12/advanced/docker/lifecycle_management.html)]
          
    * **xCAT inside a container**   
-     xCAT is available on the docker hub https://hub.docker.com/u/xcat/ [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
+     xCAT is available on the docker hub https://hub.docker.com/u/xcat/ [[doc](http://xcat-docs.readthedocs.org/en/2.12/advanced/docker/dockerized_xcat/dockerized_xcat.html)]
 
    * **Configure Local Docker Registry**   
-     Set up and use a local hosted docker registry [[doc](http://xcat-docs.readthedocs.org/en/latest/advanced/docker/docker_registry.html)] 
+     Set up and use a local hosted docker registry [[doc](http://xcat-docs.readthedocs.org/en/2.12/advanced/docker/docker_registry.html)] 
 
-* New command: `getadapter`  [[getadapter](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/getadapter.1.html)]
+* New command: `getadapter`  [[getadapter](http://xcat-docs.readthedocs.org/en/2.12/guides/admin-guides/references/man1/getadapter.1.html)]
 
   Scan the network adapters on the compute nodes to determine the predictable naming of the network interfaces when the OS is installed.  
 
@@ -34,11 +34,11 @@
 
   This feature works for RHELS, SLES, Ubuntu, and PowerKVM3.1
 
-* New site table attribute: `xcatdebugmode`  [[doc](http://xcat-docs.readthedocs.org/en/latest/troubleshooting/os_installation/index.html)]
+* New site table attribute: `xcatdebugmode`  [[doc](http://xcat-docs.readthedocs.org/en/2.12/troubleshooting/os_installation/index.html)]
 
   Enabling `xcatdebugmode`  will allow Administrators to get more verbose log during Operating System installation. 
 
-* Added ``snmp`` to the scan methods to the ``switchdiscover`` command [[switchdiscover](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/references/man1/switchdiscover.1.html)]
+* Added ``snmp`` to the scan methods to the ``switchdiscover`` command [[switchdiscover](http://xcat-docs.readthedocs.org/en/2.12/guides/admin-guides/references/man1/switchdiscover.1.html)]
 
   The `-s snmp` option to `switchdiscover` command will leverage the `snmpwalk` command to collect switch information.
 
@@ -51,11 +51,11 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/latest/
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/
 
 Some highlights to documentation improvements: 
-  * Refined the Mellanox OFED management documentation [[link](http://xcat-docs.readthedocs.org/en/latest/advanced/networks/infiniband/index.html)]
-  * Refined the MTMS-based Hardware Discovery documentation [[link](http://xcat-docs.readthedocs.org/en/latest/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
+  * Refined the Mellanox OFED management documentation [[link](http://xcat-docs.readthedocs.org/en/2.12/advanced/networks/infiniband/index.html)]
+  * Refined the MTMS-based Hardware Discovery documentation [[link](http://xcat-docs.readthedocs.org/en/2.12/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
 
 ## Download xCAT
 
@@ -125,13 +125,17 @@ Some highlights to documentation improvements:
   The OS installation and boot message cannot be seen from the rcons for x86_64 kvm virtual machine. You can refer to the workaround in the issue comment.
 
 * [Issue 869](https://github.com/xcat2/xcat-core/issues/869)
-  The ubuntu 14.04.3 diskful provision on x86_64 servers might hang when (1) The node attribute "nfsserver" is set to the hostname of MN or (2) the "nfsserver" is not set and the node attribute "xcatmaster" is set to the hostname of MN. Please refer to the issue for details and work around.  
+  The Ubuntu 14.04.3 diskful provision on x86_64 servers might hang in the following scenarios:   
 
-* [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090)
-  rcons command does not work 1 minute after restart of conserver.
+    1. The node attribute "nfsserver" is set to the hostname of MN 
+    2. The "nfsserver" is not set and the node attribute "xcatmaster" is set to the hostname of MN. 
+
+  Refer to the issue for details and work around.  
+
+* [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090)  On OpenPower systems, ``rcons`` will hang if you open a connection within 1 minute of closing it.  See issue for details.  
 
 * [Issue 1139](https://github.com/xcat2/xcat-core/issues/1139)
-  ``genimage ubuntu16.04-ppc64el-netboot-compute`` might fail with ``cannnot create bootstraps for rootimage. Make sure you specified full http mirror path``, this is due to a behavior change of ``debootstrap``, please remove the previously generated osimage with ``rmimage ubuntu16.04-ppc64el-netboot-compute`` before you run ``genimage`` against the existed osimage. See the issue for details.  
+  ``genimage ubuntu16.04-ppc64el-netboot-compute`` may fail with ``cannnot create bootstraps for rootimage. Make sure you specified full http mirror path``.  This is caused by a behavior change of ``debootstrap``.  Remove the previously generated osimage using: ``rmimage ubuntu16.04-ppc64el-netboot-compute`` before running ``genimage``.  See the issue for details. 
 
 * [Issue 1171](https://github.com/xcat2/xcat-core/issues/1171)
-  On **Ubuntu 16.04 xCAT management node**, following commands ``pping,ppping,pasu,psh,pscp,prsync`` do NOT work. You need to use the workaround which is mentioned in the issue.
+  On **Ubuntu 16.04 xCAT management node**, following commands ``pping,ppping,pasu,psh,pscp,prsync`` do NOT work. Use the workaround which are mentioned in the issue.
