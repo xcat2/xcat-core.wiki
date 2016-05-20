@@ -126,8 +126,5 @@ Some highlights to documentation improvements:
 * [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090)
   rcons command does not work 1 minute after restart of conserver.
 
-* [Issue 1158](https://github.com/xcat2/xcat-core/issues/1158)
-  postscript ``syncfiles`` has problem to be run against Ubuntu compute node. See the workaround in the issue comment.
-
 * [Issue 1139](https://github.com/xcat2/xcat-core/issues/1139)
   ``genimage ubuntu16.04-ppc64el-netboot-compute`` might fail with ``cannnot create bootstraps for rootimage. Make sure you specified full http mirror path``, this is due to a behavior change of ``debootstrap``, please remove the previously generated osimage with ``rmimage ubuntu16.04-ppc64el-netboot-compute`` before you run ``genimage`` against the existed osimage. See the issue for details.  
