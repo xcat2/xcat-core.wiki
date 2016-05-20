@@ -128,3 +128,6 @@ Some highlights to documentation improvements:
 
 * [Issue 1139](https://github.com/xcat2/xcat-core/issues/1139)
   ``genimage ubuntu16.04-ppc64el-netboot-compute`` might fail with ``cannnot create bootstraps for rootimage. Make sure you specified full http mirror path``, this is due to a behavior change of ``debootstrap``, please remove the previously generated osimage with ``rmimage ubuntu16.04-ppc64el-netboot-compute`` before you run ``genimage`` against the existed osimage. See the issue for details.  
+
+* [Issue 1171](https://github.com/xcat2/xcat-core/issues/1171)
+  On **Ubuntu 16.04 xCAT management node**, following commands ``pping,ppping,pasu,psh,pscp,prsync`` do NOT work. You need to use the workaround which is mentioned in the issue.
