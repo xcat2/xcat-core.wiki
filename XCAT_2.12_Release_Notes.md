@@ -1,5 +1,3 @@
-**Note: This doc is under editing and not ready for using.**
-
 ## New Functions and Changes in Behavior
 ### New Operating System Support
 
@@ -63,8 +61,14 @@ Some highlights to documentation improvements:
 
 * xcat-core  
 
+  - RHEL/SLES - [xcat-core-2.12-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Linux/xcat-core/xcat-core-2.12-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.12-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Ubuntu/xcat-core/xcat-core-2.12-ubuntu.tar.bz2)
+
 
 * xcat-dep 
+
+  - RHEL/SLES - [xcat-dep-2.12-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.12-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.12-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.12-ubuntu-2.12.tar.bz2) 
 
   * xCAT currently provides `ipmitool-xcat-1.8.15` for the following Operating systems: 
       * RHEL 7  (ppc64le, ppc64, x86_64)
