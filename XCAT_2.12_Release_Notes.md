@@ -93,6 +93,8 @@ Some highlights to documentation improvements:
 | iDataPlex M4 DX360  |   RHELS7.2             |
 | iDataPlex M4 DX360  |   SLES11 SP4           |
 | iDataPlex M4 DX360  |   Ubuntu14.04.3        |
+| iDataPlex M4 DX360  |   Ubuntu14.04.4        | 
+| iDataPlex M4 DX360  |   Ubuntu16.04          |
 | iDataPlex M4 DX360  |   SLES12 SP1           |
 
 
