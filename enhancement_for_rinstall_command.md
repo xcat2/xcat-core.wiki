@@ -18,9 +18,6 @@ rinstall [noderange] -O [osimage]
 rinstall [noderange] -c
 rinstall -h
 rinstall -v
-rinstall [noderange] -o [osver]
-rinstall [noderange] -p [profile]
-rinstall [noderange] -a [arch]
 ~~~~~~~~
 
 rinstall -h
@@ -48,13 +45,3 @@ rinstall [noderange] -c
 
 If -c is specified, it will then run rcons on the node
 This is allowed only if one node in the noderange
-
-rinstall [noderange] -a [arch]
-------------------------------
-
-Specifies what architecture of the OS to provision
-
-rinstall [noderange] -o [osver]
--------------------------------
-
-Specifies which os version to provision
