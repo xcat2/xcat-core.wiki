@@ -73,13 +73,19 @@ The usage of ``xcatprobe`` like below:
 
 ## The Rule Checking Tools Need to Follow
 
-Checking tools can be developed by any language and any contributor. As long as these checking tools follow below rules, they can be load and trigger by ``xcatprobe``.
+Checking tools can be developed by any language and any contributor. As long as these checking tools follow below rules, they can be loaded and triggered by ``xcatprobe``.
 
-* The output of checking tool must follow below format:
+* The output of checking tool 
+  If checking tool works singly, it can output information to STDOUT in any format it like, But if checking tool communicates with ``xcatprobe``, the output must follow below format:
   
-     ``[flag] : message``
+     [flag] : message
 
   * The valid flag are ``ok``, ``warning``, ``failed`` and ``debug``.
   * The ``ok``, ``warning``, ``failed`` level messages are output by default, ``debug`` level message is output when ``-v`` is enabled.
 
+
 * Checking tool must reserve and support two option (``-t`` and ``-f``) for working with ``xcatprobe``
+
+  * ``-t``: ``xcatprobe`` will call checking tool with ``-t`` then it tries to load this checking tool, the output of ``checktool -t`` will result in whether ``xcatprobe`` loads it or not. The output must follow ``[flag]:message`` format. The flag can be any one of valid flags. The message will describe what the checking tool is used for, limitation and prerequisite and so on. These message will be display when ``xcatporbe -l`` run.
+
+  * ``-f``: ``xcatprobe`` use the value of ``-f`` build a communicate channel with checking tool. checking tool will return its output to ``xcatprobe`` through this channel. Now this channel is a temporary file under ``/tmp/``
