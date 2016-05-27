@@ -77,7 +77,7 @@ Checking tools can be developed by any language and any contributor. As long as 
 
 * If checking tool works singly, it can output information to STDOUT in any format it like, But if checking tool communicates with ``xcatprobe``, the output must follow below format:
   
-     [flag] : message
+     ``[flag] : message``
 
   * The valid flag are ``ok``, ``warning``, ``failed`` and ``debug``.
   * The ``ok``, ``warning``, ``failed`` level messages are output by default, ``debug`` level message is output when ``-v`` is enabled.
