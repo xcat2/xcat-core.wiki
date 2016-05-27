@@ -87,4 +87,4 @@ Checking tools can be developed by any language and any contributor. As long as 
 
   * ``-t``: ``xcatprobe`` will call ``checktool -t`` then it tries to load this checking tool, the output of ``checktool -t`` will result in whether ``xcatprobe`` loads it or not. The output must follow ``[flag]:one line message`` format. The flag can be any one of valid flags. The message will describe what the checking tool is used for, limitation and prerequisite and so on. These message will be display when ``xcatporbe -l`` run.
 
-  * ``-f``: ``xcatprobe`` use the value of ``-f`` build a communicate channel with checking tool. checking tool will return its output to ``xcatprobe`` through this channel. Now this channel is a temporary file under ``/tmp/``
+  * ``-f``: ``xcatprobe`` use the value of ``-f`` build a communication channel with checking tool. Checking tool will return its output to ``xcatprobe`` through this channel. Now this channel is a temporary file under ``/tmp/``
