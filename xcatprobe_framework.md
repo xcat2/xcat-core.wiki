@@ -1,6 +1,5 @@
 # xCAT Probe Framework
 
-
 ## The Directory Structure of xCAT Probe
 
 After installation, xCAT probe is going to work like below:
@@ -74,3 +73,13 @@ The usage of ``xcatprobe`` like below:
 
 ## The Rule Checking Tools Need to Follow
 
+Checking tools can be developed by any language and any contributor. As long as these checking tools follow below rules, they can be load and trigger by ``xcatprobe``.
+
+* The output of checking tool must follow below format:
+  
+     ``[flag] : message``
+
+  * The valid flag are ``ok``, ``warning``, ``failed`` and ``debug``.
+  * The ``ok``, ``warning``, ``failed`` level messages are output by default, ``debug`` level message is output when ``-v`` is enabled.
+
+* Checking tool must reserve and support two option (``-t`` and ``-f``) for working with ``xcatprobe``
