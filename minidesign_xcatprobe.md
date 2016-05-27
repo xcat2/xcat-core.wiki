@@ -57,7 +57,7 @@ xcatprobe xcatmn
 
 Probe the readiness of xCAT MN
 
-* check he hostname, long name
+* check the hostname, long name
 * Check xcatd has been started sucessfully(six processes is working)
 * check xcatd is listening on 2 important port
 * check the basic configuration of xcat: site table, passwd table, network table
