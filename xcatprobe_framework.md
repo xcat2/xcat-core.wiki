@@ -75,8 +75,7 @@ The usage of ``xcatprobe`` like below:
 
 Checking tools can be developed by any language and any contributor. As long as these checking tools follow below rules, they can be loaded and triggered by ``xcatprobe``.
 
-* The output of checking tool 
-  If checking tool works singly, it can output information to STDOUT in any format it like, But if checking tool communicates with ``xcatprobe``, the output must follow below format:
+* If checking tool works singly, it can output information to STDOUT in any format it like, But if checking tool communicates with ``xcatprobe``, the output must follow below format:
   
      [flag] : message
 
