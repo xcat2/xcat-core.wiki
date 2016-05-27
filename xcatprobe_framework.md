@@ -71,7 +71,7 @@ The usage of ``xcatprobe`` like below:
  * The arguments between ``xcatprobe`` and checking tool are treated as arguments of ``xcatprobe`` itself 
  * The arguments behind checking tool are treated as arguments of checking tool
 
-## The Rule Checking Tools Need to Follow
+## The Rules Checking Tools Need to Follow
 
 Checking tools can be developed by any language and any contributor. As long as these checking tools follow below rules, they can be loaded and triggered by ``xcatprobe``.
 
