@@ -57,14 +57,14 @@ xcatprobe xcatmn
 
 Probe the readiness of xCAT MN
 
-* check the hostname, long name
+* Check the hostname, long name
 * Check xcatd has been started sucessfully(six processes is working)
-* check xcatd is listening on 2 important port
-* check the basic configuration of xcat: site table, passwd table, network table
-* check if mnip is configured on current server and is a static ip
-* check the selinux has been disabled
-* check the firewall has been closed
-* check the free disk space of /tmp /var /install
+* Check xcatd is listening on 2 important port
+* Check the basic configuration of xcat: site table, passwd table, network table
+* Check mnip is configured on current server and is a static ip
+* Check the selinux has been disabled
+* Check the firewall has been closed
+* Check the free disk space of /tmp /var /install
 * Check the size of dhcpd.leases file less than 100MB
 * Check the network services are running configured properly: dhcpd, named, tftpd, httpd
 * Verify the all the above items for all the service nodes
