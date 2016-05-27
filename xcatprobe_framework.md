@@ -60,8 +60,7 @@ The usage of ``xcatprobe`` like below:
     Usage:
         xcatprobe -h
         xcatprobe -l
-        xcatprobe -v
-        xcatprobe [-n] <subcommand>  <attrbute_to_subcommand>
+        xcatprobe [-n][-v] <subcommand>  <attrbute_to_subcommand>
 
     Options:
         -h : get usage information of xcatprobe
@@ -69,9 +68,9 @@ The usage of ``xcatprobe`` like below:
         -v : print verbose information of xcatprobe itself
         -n : print output without colors, with colors by default
 
-The first argument without starting by ``-`` in command line will be treated as checking tool name
-The arguments between ``xcatprobe`` and checking tool are treated as arguments of ``xcatprobe`` itself 
-The arguments behind checking tool are treated as arguments of checking tool
+ * The first argument without starting by ``-`` in command line will be treated as checking tool name
+ * The arguments between ``xcatprobe`` and checking tool are treated as arguments of ``xcatprobe`` itself 
+ * The arguments behind checking tool are treated as arguments of checking tool
 
 ## The Rule Checking Tools Need to Follow
 
