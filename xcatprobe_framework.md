@@ -59,12 +59,12 @@ The usage of ``xcatprobe`` like below:
     Usage:
         xcatprobe -h
         xcatprobe -l
-        xcatprobe [-n][-v] <subcommand>  <attrbute_to_subcommand>
+        xcatprobe [-n][-V] <subcommand>  <attrbute_to_subcommand>
 
     Options:
         -h : get usage information of xcatprobe
         -l : list all valid sub commands
-        -v : print verbose information of xcatprobe itself
+        -V : print verbose information of xcatprobe itself
         -n : print output without colors, with colors by default
 
  * The first argument without starting by ``-`` in command line will be treated as checking tool name
@@ -75,16 +75,13 @@ The usage of ``xcatprobe`` like below:
 
 Checking tools can be developed by any language and any contributor. As long as these checking tools follow below rules, they can be loaded and triggered by ``xcatprobe``.
 
-* If checking tool works singly, it can output information to STDOUT in any format it like, But if checking tool communicates with ``xcatprobe``, the output must follow below format:
+* The output of checking tool must follow below format:
   
      ``[flag] : one line message``
 
   * The valid flag are ``ok``, ``warning``, ``failed`` and ``debug``.
-  * The ``ok``, ``warning``, ``failed`` level messages are output by default, ``debug`` level message is output when ``-v`` is enabled.
+  
 
-
-* Checking tool must reserve and support two option (``-t`` and ``-f``) for working with ``xcatprobe``.
+* Checking tool must reserve and support one option (``-t`) for working with ``xcatprobe``.
 
   * ``-t``: ``xcatprobe`` will call ``checktool -t`` then it tries to load this checking tool, the output of ``checktool -t`` will result in whether ``xcatprobe`` loads it or not. The output must follow ``[flag]:one line message`` format. The flag can be any one of valid flags. The message will describe what the checking tool is used for, limitation and prerequisite and so on. These message will be display when ``xcatporbe -l`` run.
-
-  * ``-f``: ``xcatprobe`` use the value of ``-f`` build a communication channel with checking tool. Checking tool will return its output to ``xcatprobe`` through this channel. Now this channel is a temporary file under ``/tmp/``.
