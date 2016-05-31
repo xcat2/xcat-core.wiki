@@ -82,6 +82,6 @@ Checking tools can be developed by any language and any contributor. As long as 
   * The valid flag are ``ok``, ``warning``, ``failed`` and ``debug``.
   
 
-* Checking tool must reserve and support one option (``-t`) for working with ``xcatprobe``.
+* Checking tool must reserve and support one option (``-t``) for working with ``xcatprobe``.
 
   * ``-t``: ``xcatprobe`` will call ``checktool -t`` then it tries to load this checking tool, the output of ``checktool -t`` will result in whether ``xcatprobe`` loads it or not. The output must follow ``[flag]:one line message`` format. The flag can be any one of valid flags. The message will describe what the checking tool is used for, limitation and prerequisite and so on. These message will be display when ``xcatporbe -l`` run.
