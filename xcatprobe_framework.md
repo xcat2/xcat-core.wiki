@@ -79,7 +79,7 @@ Checking tools can be developed by any language and any contributor. As long as 
   
      ``[flag] : one line message``
 
-  * The valid flag are ``ok``, ``warning``, ``failed`` and ``debug``.
+  * The valid flag are ``ok``, ``warning``, ``failed``, ``info`` and ``debug``.
   
 
 * Checking tool must reserve and support one option (``-t``) for working with ``xcatprobe``.
