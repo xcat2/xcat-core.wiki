@@ -14,7 +14,6 @@ Support Options:
 -w write the different kvm guest information in xCAT tables and output conflict information if occurs.
 -u update the same kvm guest.
 -n write the different kvm guest information in xCAT tables.
--z stanza output. 
 ```
 
 The interfaces details
@@ -81,35 +80,6 @@ If the xCAT database tables have kvm1 guest information. While rscan command fin
 Solution:
 
 If the kvm1 guest information from xCAT database tables have the same name and vmhost with kvm1 guest information from the kvmhost1. Then update the kvm1 guest information from kvmhost1. 
-
-**c) Command: rscan [noderange] -z**
-
-   The output will looks like:
-
-```
-# <xCAT data object stanza file>
-
-kvm1
-    arch=x86_64
-    mac=42:a5:c0:a8:00:0b
-    mgt=kvm
-    vmcpus=1
-    vmhost=c910f04x20
-    vmmemory=1024
-    vmnicnicmodel=virtio
-    vmnics=virbr0
-    vmstorage=/install/vms/kvm1.hda.qcow2
-kvm2
-    arch=x86_64
-    mac=42:59:0a:06:14:02
-    mgt=kvm
-    vmcpus=2
-    vmhost=c910f04x20
-    vmmemory=1024
-    vmnicnicmodel=virtio
-    vmnics=virbr0
-    vmstorage=/install/vms/kvm2.hda.qcow2
-```
 
 The implementation details
 --------------------------
