@@ -284,6 +284,8 @@ Y2 means the installation logs and debug trace("set -x" or "-o xtrace") of bash 
 running /opt/xcat/xcatdsklspost
 running //xcatpost/mypostscript
 Running postscript: syslog
++
+++
 Running postscript: remoteshell
 Running postscript: syncfiles
 Running postscript: otherpkgs
@@ -312,6 +314,8 @@ Y4 means the installation logs and debug trace("set -x" or "-o xtrace") of bash 
 running /opt/xcat/xcatdsklspost
 running //xcatpost/mypostscript
 Running postscript: syslog
++
+++
 Running postscript: remoteshell
 Running postscript: syncfiles
 Running postscript: otherpkgs
