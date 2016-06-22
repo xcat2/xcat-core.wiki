@@ -12,19 +12,25 @@ After install xCAT on MN, the default action for xcatdebugmode is off. There is 
 Planning Outputs
 ----------------
 
-1. xCAT provides a batch of techniques to help user debug problems while using xCAT, especially on OS provision, such as collecting logs of the whole installation process and accessing the installing system via ssh, etc. These techniques will be enabled according to different xCAT debug levels specified by  "xcatdebugmode", currently supported values:
+**1. support values for xcatdebugmode**
 
-    xcatdebugmode=0: Only diagnose Log will be show in corresponding files.
-    xcatdebugmode=1: Diagnose Log will be show in corresponding files and debug port will be opened.
-    xcatdebugmode=2: SSH is supported while installing also with diagnose log show and debug port enable.
+xCAT provides a batch of techniques to help user debug problems while using xCAT, especially on OS provision, such as collecting logs of the whole installation process and accessing the installing system via ssh, etc. These techniques will be enabled according to different xCAT debug levels specified by  "xcatdebugmode".
 
-List of Supported O
+planning support values:
 
-    RHEL: 6.7 and above
-    SLES: 11.4 and above
-    UBT: 14.04.3 and above
+```
+xcatdebugmode=0: Only diagnose Log will be show in corresponding files.
+xcatdebugmode=1: Diagnose Log will be show in corresponding files and debug port will be opened.
+xcatdebugmode=2: SSH is supported while installing also with diagnose log show and debug port enable.
+```
 
-For the details on "basic debug mode" and "expert debug mode", please refer to xCAT documentation. (http://10.2.9.4/troubleshooting/index.html)
+List of Supported OS:
+
+```
+RHEL: 6.7 and above
+SLES: 11.4 and above
+UBT: 14.04.3 and above
+```
 
 The following behavior is observed during OS install:
 
@@ -46,15 +52,17 @@ Y means the behavior is supported by OS at current xcatdebugmode.
 
 N means the opposite meaning.
 
-2. The ability to collect logs during the installation process can be helpful when debugging installation problems.
+**2. collect logs during the diskfull installation process**
 
-Pre-Install: This section is useful for functions such as determining the install disk.
+The ability to collect logs during the diskfull installation process can be helpful when debugging installation problems.
 
-Installer: This section is useful for functions such as installing software.
+* Pre-Install logs: the logs of pre-installation scripts, the pre-installation scripts include “%pre” section in anaconda, “<pre-scripts/>” section for SUSE and “partman/early_command” and “preseed/early_command” sections for ubuntu. The logs include the STDOUT and STDERR of the scripts as well as the debug trace output of bash scripts with “set -x”
 
-Post-Install: This section is useful for functions such as installing additional software and configuring an additional nameserver. For SLES, this section contains the Chroot-Install.
+* Installer logs: the logs from the os installer itself, i.e, the logs of installation program(anaconda, autoyast and preseed,etc.)
 
-Post-Script: This section is useful for functions such as updating node status. This section contains the postbootscripts.
+* Post-Install logs: the logs of post-installation scripts, the post-installation scripts include “%post” section in anaconda, “<chroot-scripts/>” and “<post-scripts/>” sections for SUSE and “preseed/late_command” section for ubuntu. The logs include the STDOUT and STDERR of the scripts as well as the debug trace output of bash scripts with “set -x”
+
+* PostBootScript logs: the logs during the post boot scripts execution, which are specified in “postbootscripts” attribute of node and osimage definition and run during the 1st reboot after installation.
 
 The following behavior is observed during OS install:
 
@@ -65,19 +73,19 @@ The following behavior is observed during OS install:
 |                  |RHEL|SLES|UBT |RHEL|SLES|UBT |RHEL|SLES|UBT |
 +=============+====+====+====+====+====+====+====+====+====+====+
 | Pre-Install | MN | N            | N            | N            |
-+  log        +----+----+----+----+----+----+----+----+----+----+
++  logs       +----+----+----+----+----+----+----+----+----+----+
 |             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 | Installer   | MN | N  | N  | N  | Y6 | Y6 | Y6 | Y6 | Y6 | Y6 |
-+  log        +----+----+----+----+----+----+----+----+----+----+
++  logs       +----+----+----+----+----+----+----+----+----+----+
 |             | CN | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 | Y5 |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 | Post-Install| MN | Y4           | Y3           | Y3           |
-+  log        +----+----+----+----+----+----+----+----+----+----+
++  logs       +----+----+----+----+----+----+----+----+----+----+
 |             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 | Post-Script | MN | Y4           | Y3           | Y3           |
-+  log        +----+----+----+----+----+----+----+----+----+----+
++  logs       +----+----+----+----+----+----+----+----+----+----+
 |             | CN | Y1           | Y2           | Y2           |
 +-------------+----+----+----+----+----+----+----+----+----+----+
 ```
@@ -235,13 +243,14 @@ Y6 means the installer log can be forwarded to the MN in ``/var/log/xcat/compute
 
 N means the logs can not be forwarded or saved.
 
-3. Use ssh when site.xcatdebugmode=2
+**4. Use ssh when site.xcatdebugmode=2**
 
 The ssh access to the installer is enabled, the admin can login into the installer through:
 
 1. For RHEL, the installation won’t halt, just login into the installer with ssh root@<node>.
 
 2. For SLES, the installation will halt after the ssh server is started, the console output looks like:
+
 ```
 ***  sshd has been started  ***
 
@@ -314,4 +323,3 @@ Just as the message show, the admin can run ssh installer@<node> with the passwo
 
 The admin can open 2 sessions and then select “Start installer” to continue installation in one session and select “Start shell” in the other session to inspect the installation process in the installer.
 
-The xCAT postscript syncfiles does not work while in xcatdebug mode.
