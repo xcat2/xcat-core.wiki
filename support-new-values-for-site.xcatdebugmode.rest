@@ -281,7 +281,6 @@ Running postscript: otherpkgs
 Y2 means the installation logs and debug trace("set -x" or "-o xtrace") of bash scripts can be saved to ``/var/log/xcat/xcat.log`` file on CN.
 
 ```
-UBT
 running /opt/xcat/xcatdsklspost
 running //xcatpost/mypostscript
 Running postscript: syslog
@@ -293,7 +292,6 @@ Running postscript: otherpkgs
 Y3(xcatdebugmode=1 or xcatdebugmode=2) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
 
 ```
-UBT
 running xcatroot....
 Extracting root filesystem:
 Done....
@@ -311,7 +309,6 @@ Running postscript: otherpkgs
 Y4 means the installation logs and debug trace("set -x" or "-o xtrace") of bash scripts can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
 
 ```
-UBT
 running /opt/xcat/xcatdsklspost
 running //xcatpost/mypostscript
 Running postscript: syslog
