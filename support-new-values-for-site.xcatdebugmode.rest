@@ -243,6 +243,83 @@ Y6 means the installer log can be forwarded to the MN in ``/var/log/xcat/compute
 
 N means the logs can not be forwarded or saved.
 
+**3. collect logs during the diskless installation process**
+
+The ability to collect logs during the diskless installation process can be helpful when debugging installation problems.
+
+* Provision logs: the logs during the diskless provision.
+
+* PostBootScript logs: the logs during the post boot scripts execution, which are specified in “postbootscripts” attribute of node and osimage definition and run during the 1st reboot after installation.
+
+The following behavior is observed during OS install:
+
+```
++---------------------+--------------+--------------+--------------+
+|  **xcatdebugmode**  |      0       |       1      |       2      |
++---------------------+----+----+----+----+----+----+----+----+----+
+| OS Distribution     |RHEL|SLES|UBT |RHEL|SLES|UBT |RHEL|SLES|UBT |
++================+====+====+====+====+====+====+====+====+====+====+
+| Provision      | MN | N            | Y3           | Y3           |
++  logs          +----+----+----+----+----+----+----+----+----+----+
+|                | CN | N            | N            | N            |
++----------------+----+----+----+----+----+----+----+----+----+----+
+| PostBootScript | MN | Y3           | Y4           | Y4           |
++  logs          +----+----+----+----+----+----+----+----+----+----+
+|                | CN | Y1           | Y2           | Y2           |
++----------------+----+----+----+----+----+----+----+----+----+----+
+```
+
+Y1 means the installation logs can be saved to ``/var/log/xcat/xcat.log`` file on CN.
+
+```
+downloaded postscripts successfully
+Running postscript: syslog
+Running postscript: remoteshell
+Running postscript: syncfiles
+Running postscript: otherpkgs
+```
+Y2 means the installation logs and debug trace("set -x" or "-o xtrace") of bash scripts can be saved to ``/var/log/xcat/xcat.log`` file on CN.
+
+```
+UBT
+running /opt/xcat/xcatdsklspost
+running //xcatpost/mypostscript
+Running postscript: syslog
+Running postscript: remoteshell
+Running postscript: syncfiles
+Running postscript: otherpkgs
+```
+
+Y3(xcatdebugmode=1 or xcatdebugmode=2) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
+
+```
+UBT
+running xcatroot....
+Extracting root filesystem:
+Done....
+```
+
+Y3(xcatdebugmode=0 or null) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
+
+```
+Running postscript: syslog
+Running postscript: remoteshell
+Running postscript: syncfiles
+Running postscript: otherpkgs
+```
+
+Y4 means the installation logs and debug trace("set -x" or "-o xtrace") of bash scripts can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
+
+```
+UBT
+running /opt/xcat/xcatdsklspost
+running //xcatpost/mypostscript
+Running postscript: syslog
+Running postscript: remoteshell
+Running postscript: syncfiles
+Running postscript: otherpkgs
+```
+
 **4. Use ssh when site.xcatdebugmode=2**
 
 The ssh access to the installer is enabled, the admin can login into the installer through:
