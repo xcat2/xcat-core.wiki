@@ -4,7 +4,10 @@ The mini-design of support new values for site.xcatdebugmode
 Background
 ----------
 
-Currently, the site.xcatdebugmode support values are 0 1 or null. When site.xcatdebugmode=0 or site.xcatdebugmode value is null, then xcatdebugmode is off. When site.xcatdebugmode=1, the xcatdebugmode is on, the installer will halt for suse and ubuntu. After install xCAT on MN, the default action for xcatdebugmode is off. There is a need to add a new value to support logging the operation system installation without halt.
+Currently, the site.xcatdebugmode support values are 0 1 or null. 
+When site.xcatdebugmode=0 or site.xcatdebugmode value is null, then xcatdebugmode is off. 
+When site.xcatdebugmode=1, the xcatdebugmode is on, the installer will halt for sles and ubuntu.
+After install xCAT on MN, the default action for xcatdebugmode is off. There is a need to add a new value to support logging the operation system installation without halt.
 
 Planning Outputs
 ----------------
@@ -15,7 +18,7 @@ Planning Outputs
     xcatdebugmode=1: Diagnose Log will be show in corresponding files and debug port will be opened.
     xcatdebugmode=2: SSH is supported while installing also with diagnose log show and debug port enable.
 
-List of Supported OS. ::
+List of Supported O
 
     RHEL: 6.7 and above
     SLES: 11.4 and above
