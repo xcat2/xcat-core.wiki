@@ -28,7 +28,7 @@ List of Supported OS:
 
 ```
 RHEL: 6.7 and above
-SLES: 11.4 and above
+SLES: 12 and above
 UBT: 14.04.3 and above
 ```
 
