@@ -273,18 +273,18 @@ Y1 means the installation logs can be saved to ``/var/log/xcat/xcat.log`` file o
 
 ```
 downloaded postscripts successfully
-Running postscript
+node booted successfully,reporting status...
 ```
 Y2 means the installation logs and debug trace("set -x" or "-o xtrace") of bash scripts can be saved to ``/var/log/xcat/xcat.log`` file on CN.
 
 ```
 running /opt/xcat/xcatdsklspost
-Running postscript
 +
 ++
+node booted successfully,reporting status...
 ```
 
-Y3(xcatdebugmode=1 or xcatdebugmode=2) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
+Y3(xcatdebugmode=1 or xcatdebugmode=2) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN for redhat and sles.
 
 ```
 running xcatroot....
@@ -292,19 +292,29 @@ Extracting root filesystem:
 Done....
 ```
 
+Y3(xcatdebugmode=1 or xcatdebugmode=2) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN for ubuntu.
+
+```
+running init script...
+Extracting root filesystem:
+Done...
+```
+
 Y3(xcatdebugmode=0 or null) means the installation logs can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
 
 ```
-Running postscript
+node booted successfully,reporting status...
+ready
+done
 ```
 
 Y4 means the installation logs and debug trace("set -x" or "-o xtrace") of bash scripts can be forwarded to ``/var/log/xcat/computes.log`` file on MN.
 
 ```
 running /opt/xcat/xcatdsklspost
-Running postscript
 +
 ++
+node booted successfully,reporting status...
 ```
 
 **4. Use ssh when site.xcatdebugmode=2**
