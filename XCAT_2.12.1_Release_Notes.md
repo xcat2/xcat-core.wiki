@@ -2,7 +2,21 @@
 
 ### New Features
 
-* go-xcat
+* **go-xcat**
+
+  **A tool to perform xCAT install.**
+
+  Refer to the xCAT download page http://xcat.org/download.html
+
+  Steps to use **go-xcat** to install/update xCAT. 
+
+~~~~
+  #wget http://xcat.org/files/go-xcat -O - >/tmp/go-xcat
+  #chmod +x /tmp/go-xcat
+
+  #/tmp/go-xcat install (install the latest stable version of xCAT)
+  #/tmp/go-xcat -x 2.12.1 install (install the specific version of xCAT)
+~~~~
 
 * --template for ``lsdef`` and ``mkdef``
 
@@ -68,5 +82,6 @@ Some highlights to documentation improvements:
 
 ## Restrictions and Known Problems
 
-* [Issue 827](https://github.com/xcat2/xcat-core/issues/827) 
+* [Issue 1329](https://github.com/xcat2/xcat-core/issues/1329) 
+  xCAT has problem to support **slatelite** against sles12.1
   
