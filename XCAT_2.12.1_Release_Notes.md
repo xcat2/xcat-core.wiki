@@ -65,6 +65,40 @@
 
   ``xcatprobe`` is a new added command which is designed to probe any potential xCAT problems.
 
+~~~~
+# xcatprobe -l
+Supported sub commands are:
+switch-macmap    To retrieve MAC address mapping for the specified switch, or all the switches defined in switches table
+                 in xCAT db.
+detect_dhcpd     detect_dhcpd can be used to detect the dhcp server in a network for a specific mac address. Before
+                 using this command, please install tcpdump command ahead. The operating system supported are redhat,
+                 sles, ubuntu and debian.
+osdeploy         Do probe for os provision process, realtime monitor of os provision process.
+xcatmn           After xcat installation, use this command to check if xcat has been installed correctly and is ready
+                 for use. Before using this command, please install tftp, nslookup and wget commands ahead. The platform
+                 supported are redhat, sles and ubuntu.
+discovery        Do probe for discovery process, including pre-check for required configuration and realtime monitor of
+                 discovery process.Before using this command, please install nslookup command ahead.
+image            Use this command to check if all compute nodes have the same images installed or if compute nodes are
+                 installed with the same image as defined on MN.
+~~~~
+
+  * ``xcatprobe xcatmn -n eth0``
+  
+    Probe the configuration for xCAT Management Node.
+
+  * ``xcatprobe discovery``
+
+    Probe the node discovery process.
+
+  * ``xcatprobe osdeploy -n <noderange>``
+
+    Probe the OS deployment process for nodes. To collect all the messages for OS deployment, you should start this command before the OS deployment.
+
+  * ``xcatprobe switch-macmap``
+
+    Probe the mac mapping of switches for switch-based NODE discovery. This is a very useful subcommand to debug the switch-based discovery problem.
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/stable/
