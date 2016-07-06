@@ -67,11 +67,7 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/
-
-Some highlights to documentation improvements: 
-  * Refined the Mellanox OFED management documentation [[link](http://xcat-docs.readthedocs.org/en/2.12/advanced/networks/infiniband/index.html)]
-  * Refined the MTMS-based Hardware Discovery documentation [[link](http://xcat-docs.readthedocs.org/en/2.12/guides/admin-guides/manage_clusters/ppc64le/discovery/mtms/index.html)]
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/stable/
 
 ## Download xCAT
 
@@ -116,10 +112,24 @@ Some highlights to documentation improvements:
 
 ## Key Bug Fixes
 
-* [Issue 471](https://github.com/xcat2/xcat-core/issues/471)
+* [Issue 1258](https://github.com/xcat2/xcat-core/issues/1258)
+* [Issue 1252](https://github.com/xcat2/xcat-core/issues/1252)
+* [Issue 1114](https://github.com/xcat2/xcat-core/issues/1114)
+  Bug fix for ``switchdiscover -s snmp``.
+
+* [1115](https://github.com/xcat2/xcat-core/issues/1115)
+  Improved the performance for hardware discovery.
+
+* [1122](https://github.com/xcat2/xcat-core/issues/1122)
+  Fixed a genimage issue that it will caused the /dev on the MN to be readonly.
+
+* [1008](https://github.com/xcat2/xcat-core/issues/1008)
+  Fixed the issue that ``restart xcatd`` might report certain DB access problem.
 
 ## Restrictions and Known Problems
 
 * [Issue 1329](https://github.com/xcat2/xcat-core/issues/1329) 
   xCAT has problem to support **slatelite** against sles12.1
   
+* [Issue 1415](https://github.com/xcat2/xcat-core/issues/1415)
+  ``xcatprobe image`` subcommand has problem to handle the compute nodes have different osimage.
