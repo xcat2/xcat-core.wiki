@@ -2,7 +2,7 @@
 
 ### New Features
 
-* **go-xcat**
+* New command **go-xcat**
 
   **A tool to perform xCAT install.**
 
@@ -57,7 +57,14 @@
   xcat[91111]: xcat.discovery.zzzdiscovery: (8335-GTB*100464A) Successfully processed by switch method 
 ~~~~
 
-* xcatprobe (experimental)
+* Enhance ``rscan`` command to scan the KVM host
+
+  The ``rscan`` command was enhanced to scan the user created kvm guess against KVM host. The restriction is the scanned ``kvm guest`` does not support ``mkvm/chvm`` commands.
+
+* New command **xcatprobe** (**EXPERIMENTAL**)
+
+  ``xcatprobe`` is a new added command which is designed to probe any potential xCAT problems.
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/
