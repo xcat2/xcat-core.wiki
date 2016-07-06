@@ -18,13 +18,44 @@
   #/tmp/go-xcat -x 2.12.1 install (install the specific version of xCAT)
 ~~~~
 
-* --template for ``lsdef`` and ``mkdef``
+* New option **--template** for ``lsdef`` and ``mkdef`` commands
 
-* rinstall enhancement
+  * ``lsdef --template``
 
-* xcatdebugmode for diskless
+    List all xCAT shipped template files.
+  * ``mkdef -t node cn1 --template ppc64lekvmguest-template ip=1.1.1.1 ...``
 
-* discovery framework enhancement
+    Create a new node base on the template **ppc64lekvmguest-template**.
+
+* Enhance ``rinstall`` command
+
+  Now the new ``rinstall`` command supports to perform the OS deployment for all the OS and ARCHs. You can leverage this command to replace the sequence of ``nodeset->rsetboot/rbootseq/rnetboot->rpower`` commands.
+
+~~~~
+  rinstall <noderange> osimage=<image name>
+~~~~
+
+* Add ``xcatdebugmode`` support for diskless
+
+  When enable the ``site.xcatdebugmode=1``, additional debug logs will be generated for the netbooting process of diskless node.
+
+* Refine the discovery framework
+
+  xCAT discovery framework has been refined to generate more reasonable logs for hardware discovery process.
+
+  Following is an example of logs for a switch-based hardware discovery. 
+~~~~
+  xcat[91111]: xcat.discovery.aaadiscovery: (8335-GTB*100464A) Get a discover request
+  xcat[91111]: xcat.discovery.blade: (8335-GTB*100464A) Processing discovery request
+  xcat[91111]: xcat.discovery.blade: (8335-GTB*100464A) Error: Could not find any node
+  xcat[91111]: xcat.discovery.switch: (8335-GTB*100464A) Processing discovery request
+  xcat[91111]: xcat.discovery.switch: (8335-GTB*100464A) Find node:c910f05c29 for the discovery request
+  xcat: The attribute bmcinband is specified, just remove the temp BMC node if there is
+  xcat: Find BMC node-8335-gtb-100464a, so remove it
+  xcat: c910f05c29 has been discovered
+  xcat[91111]: xcat.discovery.zzzdiscovery: (8335-GTB*100464A) Finish to process the discovery request
+  xcat[91111]: xcat.discovery.zzzdiscovery: (8335-GTB*100464A) Successfully processed by switch method 
+~~~~
 
 * xcatprobe (experimental)
 ## xCAT Documentation
