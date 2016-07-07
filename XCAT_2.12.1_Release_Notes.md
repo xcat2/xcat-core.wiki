@@ -154,8 +154,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 
 ## Key Bug Fixes
 
-* [Issue 1258](https://github.com/xcat2/xcat-core/issues/1258)
-* [Issue 1252](https://github.com/xcat2/xcat-core/issues/1252)
+* [Issue 1258](https://github.com/xcat2/xcat-core/issues/1258) `switchdiscover -s snmp` could not get Mellanox switch's mac
+
+* [Issue 1252](https://github.com/xcat2/xcat-core/issues/1252) `switchdiscover -s snmp` could not use port 161 by nmap way on rh env
+
 * [Issue 1114](https://github.com/xcat2/xcat-core/issues/1114)
   Bug fix for ``switchdiscover -s snmp``.
 
