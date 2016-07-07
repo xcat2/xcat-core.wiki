@@ -1,50 +1,103 @@
 ## New Functions and Changes in Behavior
 
-### New Features
+### Features
 
-* New command **go-xcat**
+#### New Commands
 
-  **A tool to perform xCAT install.**
+* **`go-xcat`  - A tool to perform xCAT installation**
 
-  Refer to the xCAT download page http://xcat.org/download.html
+  To use `go-xcat` to install or update xCAT: 
 
-  Steps to use **go-xcat** to install/update xCAT. 
+  ```
+   # wget http://xcat.org/files/go-xcat -O - >/tmp/go-xcat
+   # chmod +x /tmp/go-xcat
 
-~~~~
-  #wget http://xcat.org/files/go-xcat -O - >/tmp/go-xcat
-  #chmod +x /tmp/go-xcat
+   # /tmp/go-xcat install           (install the latest stable version of xCAT)
+   # /tmp/go-xcat -x devel install  (install the latest development version of xCAT)
+  ```
 
-  #/tmp/go-xcat install (install the latest stable version of xCAT)
-  #/tmp/go-xcat -x devel install (install the development version of xCAT)
-~~~~
+* **`xcatprobe` - A command to probe/diagnose potential problems with xCAT (BETA)**
 
-* New option **--template** for ``lsdef`` and ``mkdef`` commands
+  * Use the `-l` option to list the supported sub-commands:
 
-  * ``lsdef --template``
+     ```
+     # xcatprobe -l
+     Supported sub commands are:
+     switch-macmap    To retrieve MAC address mapping for the specified switch, or all the switches defined
+                       in switches table in xCAT db.
+     detect_dhcpd     detect_dhcpd can be used to detect the dhcp server in a network for a specific mac address.
+                       Before using this command, please install tcpdump command ahead. The operating system 
+                       supported are redhat, sles, ubuntu and debian.
+     osdeploy         Do probe for os provision process, realtime monitor of os provision process.
+     xcatmn           After xcat installation, use this command to check if xcat has been installed correctly and 
+                       is ready for use. Before using this command, please install tftp, nslookup and wget commands
+                       ahead. The platform supported are redhat, sles and ubuntu.
+     discovery        Do probe for discovery process, including pre-check for required configuration and realtime
+                       monitor of discovery process.Before using this command, please install nslookup command ahead.
+     image            Use this command to check if all compute nodes have the same images installed or if compute
+                       nodes are installed with the same image as defined on MN.
+     ```
 
-    List all xCAT shipped template files.
-  * ``mkdef -t node cn1 --template ppc64lekvmguest-template ip=1.1.1.1 ...``
+  * Probe the configuration for xCAT Management Node: 
+    ```
+    xcatprobe xcatmn -n eth0
+    ```
 
-    Create a new node base on the template **ppc64lekvmguest-template**.
+  * Probe the node discovery process: 
 
-* Enhanced ``rinstall`` command
+    ```
+    xcatprobe discovery
+    ```
 
-  The ``rinstall`` command now supports the OS deployment for all the OS and ARCHs. You can leverage this command to replace the sequence of ``nodeset->rsetboot/rbootseq/rnetboot->rpower`` commands.
+  * Probe the OS deployment process for nodes. 
+    To collect all the messages for OS deployment start the probe command before the OS deployment: 
 
-~~~~
-  rinstall <noderange> osimage=<image name>
-~~~~
+    ```
+    xcatprobe osdeploy -n <noderange>
+    ```
 
-* Added ``xcatdebugmode`` support for diskless
+  * Probe the mac address mapping of switches to help debug switch-based discovery problems: 
 
-  Setting ``site.xcatdebugmode=1``, will generate additional debug logs for the netbooting process of diskless node.
+    ```
+    xcatprobe switch-macmap
+    ```
 
-* Refined discovery framework
+#### New arguments 
 
-  xCAT discovery framework has been refined to generate more useful logs for hardware discovery process.
+* `lsdef` and `mkdef` commands now support a ``--template`` option. 
 
-  Following is an example of logs for a switch-based hardware discovery. 
-~~~~
+  * To list all the template files shipped by xCAT:
+
+    ```
+    lsdef --template
+    ```
+    
+  * To create a new compute node object based on the `ppc64lekvmguest-template` template: 
+
+    ```
+    mkdef -t node cn1 --template ppc64lekvmguest-template ...
+    ```
+
+#### New Functions
+
+* Enhance ``rinstall`` 
+
+  ``rinstall`` now supports Operating System deployment for all Operating Systems and Architectures.  Leverage this single command to replace the various arcitecture specific sequences: `nodeset` -> `rsetboot/rbootseq/rnetboot` -> `rpower`. 
+
+    ```
+    rinstall <noderange> osimage=<image name>
+    ```
+
+* ``xcatdebugmode`` - supports diskless provisioning
+
+  Set ``site.xcatdebugmode=1`` to generate debug log information during the netbooting process of diskless nodes. 
+
+* Refine hardware discovery framework
+
+  xCAT hardware discovery framework has been improved to generate more useful logs during hardware discovery
+
+  Example of the logs generated during switch-based hardware discovery:
+  ~~~~
   xcat[91111]: xcat.discovery.aaadiscovery: (8335-GTB*100464A) Get a discover request
   xcat[91111]: xcat.discovery.blade: (8335-GTB*100464A) Processing discovery request
   xcat[91111]: xcat.discovery.blade: (8335-GTB*100464A) Error: Could not find any node
@@ -55,66 +108,32 @@
   xcat: c910f05c29 has been discovered
   xcat[91111]: xcat.discovery.zzzdiscovery: (8335-GTB*100464A) Finish to process the discovery request
   xcat[91111]: xcat.discovery.zzzdiscovery: (8335-GTB*100464A) Successfully processed by switch method 
-~~~~
+  ~~~~
 
-* Enhanced ``rscan`` command to scan the KVM host
+* Enhance ``rscan`` - scans KVM hosts 
 
-  The ``rscan`` command has been enhanced to scan the user created kvm guest on KVM host. The restriction is the scanned ``kvm guest`` does not support ``mkvm/chvm`` commands.
+  ``rscan`` has been enhanced to scan the user created KVM guests on KVM host machines. 
 
-* New command **xcatprobe** (**EXPERIMENTAL**)
+  One restriction is the scanned kvm guests do not support ``mkvm/chvm`` commands.
 
-  ``xcatprobe`` is a new command to probe potential xCAT problems.
 
-~~~~
-  # xcatprobe -l
-  Supported sub commands are:
-  switch-macmap    To retrieve MAC address mapping for the specified switch, or all the switches defined in switches table
-                 in xCAT db.
-  detect_dhcpd     detect_dhcpd can be used to detect the dhcp server in a network for a specific mac address. Before
-                 using this command, please install tcpdump command ahead. The operating system supported are redhat,
-                 sles, ubuntu and debian.
-  osdeploy         Do probe for os provision process, realtime monitor of os provision process.
-  xcatmn           After xcat installation, use this command to check if xcat has been installed correctly and is ready
-                 for use. Before using this command, please install tftp, nslookup and wget commands ahead. The platform
-                 supported are redhat, sles and ubuntu.
-  discovery        Do probe for discovery process, including pre-check for required configuration and realtime monitor of
-                 discovery process.Before using this command, please install nslookup command ahead.
-  image            Use this command to check if all compute nodes have the same images installed or if compute nodes are
-                 installed with the same image as defined on MN.
-~~~~
-
-  * ``xcatprobe xcatmn -n eth0``
-  
-    Probe the configuration for xCAT Management Node.
-
-  * ``xcatprobe discovery``
-
-    Probe the node discovery process.
-
-  * ``xcatprobe osdeploy -n <noderange>``
-
-    Probe the OS deployment process for nodes. To collect all the messages for OS deployment, you should start this command before the OS deployment.
-
-  * ``xcatprobe switch-macmap``
-
-    Probe the mac mapping of switches for switch-based NODE discovery. This is a very useful subcommand to debug the switch-based discovery problem.
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/stable/
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/index.html
 
 ## Download xCAT
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.12-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Linux/xcat-core/xcat-core-2.12-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.12-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Ubuntu/xcat-core/xcat-core-2.12-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.12.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Linux/xcat-core/xcat-core-2.12.1-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.12.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Ubuntu/xcat-core/xcat-core-2.12.1-ubuntu.tar.bz2)
 
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.12-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.12-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.12-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.12-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.12.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.12.1-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.12.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.12.1-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
