@@ -59,7 +59,7 @@
 
 * Enhance ``rscan`` command to scan the KVM host
 
-  The ``rscan`` command was enhanced to scan the user created kvm guess against KVM host. The restriction is the scanned ``kvm guest`` does not support ``mkvm/chvm`` commands.
+  The ``rscan`` command is enhanced to scan the user created kvm guess from KVM host. The restriction is the scanned ``kvm guest`` does not support ``mkvm/chvm`` commands.
 
 * New command **xcatprobe** (**EXPERIMENTAL**)
 
