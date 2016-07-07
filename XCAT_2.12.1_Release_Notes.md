@@ -116,14 +116,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
   - RHEL/SLES - [xcat-dep-2.12-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.12-linux.tar.bz2)   
   - Ubuntu - [xcat-dep-2.12-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.12-ubuntu.tar.bz2) 
 
-  * xCAT currently provides `ipmitool-xcat-1.8.15` for the following Operating systems: 
-      * RHEL 7  (ppc64le, ppc64, x86_64)
-      * RHEL 6  (ppc64, x86_64)
-      * SLES 12 (ppc64le, x86_64)
-      * SLES 11 (ppc64, x86_64)
-
-    1.8.15 or higher must be installed on an xCAT MN that manages OpenPower machines.
-
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform  | Operation System       | 
@@ -148,13 +140,13 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 * [Issue 1114](https://github.com/xcat2/xcat-core/issues/1114)
   Bug fix for ``switchdiscover -s snmp``.
 
-* [1115](https://github.com/xcat2/xcat-core/issues/1115)
+* [Issue 1115](https://github.com/xcat2/xcat-core/issues/1115)
   Improved the performance for hardware discovery.
 
-* [1122](https://github.com/xcat2/xcat-core/issues/1122)
+* [Issue 1122](https://github.com/xcat2/xcat-core/issues/1122)
   Fixed a genimage issue that it will caused the /dev on the MN to be readonly.
 
-* [1008](https://github.com/xcat2/xcat-core/issues/1008)
+* [Issue 1008](https://github.com/xcat2/xcat-core/issues/1008)
   Fixed the issue that ``restart xcatd`` might report certain DB access problem.
 
 ## Restrictions and Known Problems
