@@ -27,21 +27,21 @@
 
     Create a new node base on the template **ppc64lekvmguest-template**.
 
-* Enhance ``rinstall`` command
+* Enhanced ``rinstall`` command
 
-  Now the new ``rinstall`` command supports to perform the OS deployment for all the OS and ARCHs. You can leverage this command to replace the sequence of ``nodeset->rsetboot/rbootseq/rnetboot->rpower`` commands.
+  The ``rinstall`` command now supports the OS deployment for all the OS and ARCHs. You can leverage this command to replace the sequence of ``nodeset->rsetboot/rbootseq/rnetboot->rpower`` commands.
 
 ~~~~
   rinstall <noderange> osimage=<image name>
 ~~~~
 
-* Add ``xcatdebugmode`` support for diskless
+* Added ``xcatdebugmode`` support for diskless
 
-  When enable the ``site.xcatdebugmode=1``, additional debug logs will be generated for the netbooting process of diskless node.
+  Setting ``site.xcatdebugmode=1``, will generate additional debug logs for the netbooting process of diskless node.
 
-* Refine the discovery framework
+* Refined discovery framework
 
-  xCAT discovery framework has been refined to generate more reasonable logs for hardware discovery process.
+  xCAT discovery framework has been refined to generate more useful logs for hardware discovery process.
 
   Following is an example of logs for a switch-based hardware discovery. 
 ~~~~
@@ -57,13 +57,13 @@
   xcat[91111]: xcat.discovery.zzzdiscovery: (8335-GTB*100464A) Successfully processed by switch method 
 ~~~~
 
-* Enhance ``rscan`` command to scan the KVM host
+* Enhanced ``rscan`` command to scan the KVM host
 
-  The ``rscan`` command is enhanced to scan the user created kvm guess from KVM host. The restriction is the scanned ``kvm guest`` does not support ``mkvm/chvm`` commands.
+  The ``rscan`` command has been enhanced to scan the user created kvm guest on KVM host. The restriction is the scanned ``kvm guest`` does not support ``mkvm/chvm`` commands.
 
 * New command **xcatprobe** (**EXPERIMENTAL**)
 
-  ``xcatprobe`` is a new added command which is designed to probe any potential xCAT problems.
+  ``xcatprobe`` is a new command to probe potential xCAT problems.
 
 ~~~~
   # xcatprobe -l
