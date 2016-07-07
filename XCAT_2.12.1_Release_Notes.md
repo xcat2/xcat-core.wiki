@@ -164,3 +164,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
   
 * [Issue 1415](https://github.com/xcat2/xcat-core/issues/1415)
   ``xcatprobe image`` subcommand has problem to handle the compute nodes have different osimage.
+
+* [Issue 1487](https://github.com/xcat2/xcat-core/issues/1487)
+  ``xcatprobe discovery|osdeploy`` does not support sles11.x
