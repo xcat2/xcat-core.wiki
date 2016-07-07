@@ -15,7 +15,7 @@
   #chmod +x /tmp/go-xcat
 
   #/tmp/go-xcat install (install the latest stable version of xCAT)
-  #/tmp/go-xcat -x 2.12.1 install (install the specific version of xCAT)
+  #/tmp/go-xcat -x devel install (install the development version of xCAT)
 ~~~~
 
 * New option **--template** for ``lsdef`` and ``mkdef`` commands
