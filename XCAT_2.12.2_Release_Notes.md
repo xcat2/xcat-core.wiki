@@ -1,0 +1,53 @@
+## New Functions and Changes in Behavior
+
+### Features
+
+#### New Commands
+
+#### New arguments 
+
+#### New Functions
+
+* **nodeset <noderange> offline**
+
+  Enhance the ``nodeset <noderange> offline`` command to make it to be used to deconfigure the nodes in the <noderange>. 
+
+## xCAT Documentation
+
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/index.html
+
+## Download xCAT
+
+* xcat-core  
+
+  - RHEL/SLES - [xcat-core-2.12.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Linux/xcat-core/xcat-core-2.12.1-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.12.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Ubuntu/xcat-core/xcat-core-2.12.1-ubuntu.tar.bz2)
+
+
+* xcat-dep 
+
+  - RHEL/SLES - [xcat-dep-2.12.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.12.1-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.12.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.12.1-ubuntu.tar.bz2) 
+
+## Test Environment
+#### Hardware Platform and Operating Systems which have been verified:
+| Hardware  Platform  | Operation System       | 
+|---------------------|------------------------|
+| IBM Power S822LC    |   RHELS7.2             |  
+| IBM Power S822LC    |   Ubuntu14.04.4        | 
+| IBM Power S822LC    |   Ubuntu16.04          | 
+| IBM Power S822LC    |   SLES12 SP1           |
+| IBM Power 750       |   RHELS7.2             |
+| IBM Power 750       |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   RHELS7.2             |
+| iDataPlex M4 DX360  |   SLES11 SP4           |
+| iDataPlex M4 DX360  |   Ubuntu14.04.4        | 
+| iDataPlex M4 DX360  |   Ubuntu16.04          |
+| iDataPlex M4 DX360  |   SLES12 SP1           |
+
+
+## Key Bug Fixes
+
+* [Issue 1258](https://github.com/xcat2/xcat-core/issues/1258) `switchdiscover -s snmp` could not get Mellanox switch's mac
+
+## Restrictions and Known Problems
