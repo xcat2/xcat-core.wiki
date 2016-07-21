@@ -140,4 +140,25 @@ Usage:
     configMellonax [-?│-h│--help]
 configMellonax [--range switchnames] [-u|--user sshusername] [-i|--ip xcatMN_ip_address]
 ````
-	 
+
+Error Cases
+-----------
+ 
+If discovery failed, the **otherinterfaces** attribute of discover switch or predefined switch will be updated.	
+
+1) If no predefined switch has matched mac address with discover switch,
+````
+otherinterfaces=no predefined switch
+````
+will be updated to discover switch and discover switch definition will not be removed from xcat DB. 
+
+2) if switch type is not **BNT** or **Mellanox**,  the discover switch's dhcp ip address will be updated to predefine switch.
+`````
+otherinterfaces=switch type is not supported yet, dhcp ip=192.168.5.195
+`````
+
+3) if switch failed to set up static ip address or hostname, the dhcp ip address will be update to predefine switch.
+````
+otherinterfaces=config failed, dhcp ip=192.168.5.195
+`````
+in this case, try to ping static ip address or dhcp ip address, if static ip address can pingable, there something wrong when we try to use xdsh command to change hostname.  user can manually log into the switch to change the hostname or static ip address if static ip address is not pingable.
