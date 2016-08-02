@@ -12,6 +12,10 @@
 
   Enhance the ``nodeset <noderange> offline`` command to make it to be used to deconfigure the nodes in the <noderange>. 
 
+* Enhanced the node status update when running **rpower <noderange> on/off/reset**
+
+  The ``status`` attribute of nodes will be updated immediately after successfully running of command **rpower <noderange> on/off/reset** 
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/index.html
@@ -48,6 +52,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 
 ## Key Bug Fixes
 
-* [Issue 1258](https://github.com/xcat2/xcat-core/issues/1258) `switchdiscover -s snmp` could not get Mellanox switch's mac
+* [Issue 1557](https://github.com/xcat2/xcat-core/issues/1557) **chvm -a** has problem to handle the storage type.
 
 ## Restrictions and Known Problems
