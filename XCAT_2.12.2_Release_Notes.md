@@ -6,6 +6,10 @@
 
 #### New arguments 
 
+* **packimage -m tar**
+
+Add a new packaging method ``tar`` that using tar and gzip to package the rootimage for diskless. Fixed the defect [922](https://github.com/xcat2/xcat-core/issues/922)
+
 #### New Functions
 
 * **nodeset <noderange> offline**
