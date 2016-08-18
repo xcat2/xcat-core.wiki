@@ -57,5 +57,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 ## Key Bug Fixes
 
 * [Issue 1557](https://github.com/xcat2/xcat-core/issues/1557) **chvm -a** has problem to handle the storage type.
+* [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090) conserver looses console output with ppc64le firestone (OpenPower S822LC) systems
+* [Issue 1008](https://github.com/xcat2/xcat-core/issues/1008) restart xcatd get "Error happened when receiving data from DB access process Magic number checking on storable file failed at ..."
+* [Issue 1638](https://github.com/xcat2/xcat-core/issues/1638) Genesis not wait long enough time to have NICs get IP address when STP is not closed
+* [Issue 1630](https://github.com/xcat2/xcat-core/issues/1630)  Failed to execute the genimage command in rh6.8 ppc64 and x86
+* [Issue 1611](https://github.com/xcat2/xcat-core/issues/1611) "genimage ubuntu16.04.1-ppc64el-netboot-compute" failed
 
 ## Restrictions and Known Problems
