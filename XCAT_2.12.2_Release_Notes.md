@@ -6,19 +6,23 @@
 
 #### New arguments 
 
-* **packimage -m tar**
+* **packimage [-m|--method cpio|tar] [-c|--compress gzip|pigz|xz] imagename**
 
-Add a new packaging method ``tar`` that using tar and gzip to package the rootimage for diskless. Fixed the defect [922](https://github.com/xcat2/xcat-core/issues/922)
+Add two new options to specify the ``archive`` method and ``compress`` method for packaging the diskless OS image. Fixed the defect [922](https://github.com/xcat2/xcat-core/issues/922)
 
 #### New Functions
 
 * **nodeset <noderange> offline**
 
-  Enhance the ``nodeset <noderange> offline`` command to make it to be used to deconfigure the nodes in the <noderange>. 
+  Enhanced the ``nodeset <noderange> offline`` command to make it to be used to deconfigure the nodes in the <noderange>. 
 
 * Enhanced the node status update when running **rpower <noderange> on/off/reset**
 
   The ``status`` attribute of nodes will be updated immediately after successfully running of command **rpower <noderange> on/off/reset** 
+
+* Added a new feature to replay the OS deployment process for ``xcatprobe osdeploy`` command
+
+  Run the command ``xcatprobe osdeploy -n <noderange> -r 30m`` to replay the OS deployment process which happened 30 minutes ago for the nodes <noderange>.
 
 ## xCAT Documentation
 
