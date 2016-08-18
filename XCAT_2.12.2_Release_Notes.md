@@ -24,6 +24,10 @@ Add two new options to specify the ``archive`` method and ``compress`` method fo
 
   Run the command ``xcatprobe osdeploy -n <noderange> -r 30m`` to replay the OS deployment process which happened 30 minutes ago for the nodes <noderange>.
 
+* Support ``Bond`` for install nics (has two nics in the install network)
+
+  xCAT **Discovery** supports to set ``mac addresses`` for two nics in the ``mac`` attribute for the discovered node. This helps the OS deployment success when node is booting from either install nic.
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/index.html
