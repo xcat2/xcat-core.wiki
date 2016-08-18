@@ -32,11 +32,9 @@
   * Sep 30, 2011: [xCAT 2.6.8](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.8_Release_Notes/) released. 
   * Aug 26, 2011: [xCAT 2.6.6](https://sourceforge.net/p/xcat/wiki/XCAT_2.6.6_Release_Notes/) released. 
   * May 20, 2011: [xCAT 2.6](https://sourceforge.net/p/xcat/wiki/XCAT_2.6_Release_Notes/) released. 
-  * Feb 14, 2011: Watson plays on
-Jeopardy and is managed by xCAT! 
-  * [xCAT Release Notes Summary](XCAT_Release_Notes)
+  * Feb 14, 2011: Watson plays on Jeopardy and is managed by xCAT! 
   * [xCAT OS And Hw Support Matrix](http://xcat-docs.readthedocs.org/en/latest/overview/support_matrix.html)
-  * [xCAT Test Environment Summary](XCAT_Test_environment_Summary) 
+
 
 ## History
 
