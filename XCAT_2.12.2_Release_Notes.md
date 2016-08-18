@@ -2,7 +2,12 @@
 
 ### Features
 
-#### New Commands
+#### New OS Support
+
+* **Ubuntu 16.04.1**
+
+  * Install xCAT on Ubuntu 16.04.1
+  * Install Ubuntu 16.04.1 in diskful/diskless for Compute node
 
 #### New arguments 
 
