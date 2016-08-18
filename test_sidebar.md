@@ -1,4 +1,5 @@
 ## News
+  * Aug 19, 2016: [xCAT 2.12.2](XCAT_2.12.2_Release_Notes) released.
   * Jul 08, 2016: [xCAT 2.12.1](XCAT_2.12.1_Release_Notes) released.
   * May 20, 2016: [xCAT 2.12](XCAT_2.12_Release_Notes) released.
   * Apr 22, 2016: [xCAT 2.11.1](XCAT_2.11.1_Release_Notes) released.
