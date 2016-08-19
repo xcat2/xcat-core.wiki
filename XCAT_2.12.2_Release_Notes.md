@@ -25,7 +25,7 @@ Add two new options to specify the ``archive`` method and ``compress`` method fo
 
   The ``status`` attribute of nodes will be updated immediately after successfully running of command **rpower <noderange> on/off/reset** 
 
-* Added a new feature to replay the OS deployment process for ``xcatprobe osdeploy`` command
+* Added a new feature to replay the OS deployment process for ``xcatprobe osdeploy`` command **(BETA)**
 
   Run the command ``xcatprobe osdeploy -n <noderange> -r 30m`` to replay the OS deployment process which happened 30 minutes ago for the nodes <noderange>.
 
@@ -35,7 +35,7 @@ Add two new options to specify the ``archive`` method and ``compress`` method fo
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/index.html
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12.2/
 
 ## Download xCAT
 
