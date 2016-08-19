@@ -75,5 +75,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 * [Issue 1638](https://github.com/xcat2/xcat-core/issues/1638) Genesis not wait long enough time to have NICs get IP address when STP is not closed
 * [Issue 1630](https://github.com/xcat2/xcat-core/issues/1630)  Failed to execute the genimage command in rh6.8 ppc64 and x86
 * [Issue 1611](https://github.com/xcat2/xcat-core/issues/1611) "genimage ubuntu16.04.1-ppc64el-netboot-compute" failed
-
+* [Issue 1575](https://github.com/xcat2/xcat-core/issues/1575) "makehosts" generates the /etc/hosts entries with wrong domain name for node with "otherinterfaces" attribute
 ## Restrictions and Known Problems
