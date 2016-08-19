@@ -76,4 +76,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 * [Issue 1630](https://github.com/xcat2/xcat-core/issues/1630)  Failed to execute the genimage command in rh6.8 ppc64 and x86
 * [Issue 1611](https://github.com/xcat2/xcat-core/issues/1611) "genimage ubuntu16.04.1-ppc64el-netboot-compute" failed
 * [Issue 1562](https://github.com/xcat2/xcat-core/issues/1562) the rhels7.2 diskful installation with kernel and kernel modules updated by"geninitrd" failed with "Pane is dead" inside anaconda
+
 ## Restrictions and Known Problems
+
+* [Issue 1742](https://github.com/xcat2/xcat-core/issues/1742) 
+  packimage -m tar -c gzip failed on sles11.4
+
+* [Issue 1591](https://github.com/xcat2/xcat-core/issues/1591)
+  Genesis loading hang in firestone node if ntp time offset is too large
