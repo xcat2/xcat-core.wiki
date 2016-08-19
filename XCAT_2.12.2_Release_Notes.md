@@ -82,5 +82,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 * [Issue 1742](https://github.com/xcat2/xcat-core/issues/1742) 
   packimage -m tar -c gzip failed on sles11.4
 
+* [Issue 1719](https://github.com/xcat2/xcat-core/issues/1719)
+  xcatprobe osdeploy -n node's result -r 4h could not same with -r 40h
+
 * [Issue 1591](https://github.com/xcat2/xcat-core/issues/1591)
   Genesis loading hang in firestone node if ntp time offset is too large
