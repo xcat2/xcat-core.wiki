@@ -7,31 +7,34 @@
 * **Ubuntu 16.04.1**
 
   * Install xCAT on Ubuntu 16.04.1
-  * Install Ubuntu 16.04.1 in diskful/diskless for Compute node
+  * Install Ubuntu 16.04.1 in diskful/diskless Compute nodes
 
-#### New arguments 
+#### New Arguments 
 
 * **packimage [-m|--method cpio|tar] [-c|--compress gzip|pigz|xz] imagename**
 
-Add two new options to specify the ``archive`` method and ``compress`` method for packaging the diskless OS image. Fixed the defect [922](https://github.com/xcat2/xcat-core/issues/922)
+  Add two new options to specify the ``archive`` method and ``compress`` method for packaging the diskless OS image.
+  Resolves [Issue #922](https://github.com/xcat2/xcat-core/issues/922)
 
 #### New Functions
 
-* **nodeset <noderange> offline**
+* `nodeset <noderange> offline`
 
-  Enhanced the ``nodeset <noderange> offline`` command to make it to be used to deconfigure the nodes in the <noderange>. 
+  Enhanced the ``offline`` option for ``nodeset`` that allows for de-configuration of the nodes specified by the `<noderange>`.
 
-* Enhanced the node status update when running **rpower <noderange> on/off/reset**
+* Correctly update the status field when running `rpower` commands
 
-  The ``status`` attribute of nodes will be updated immediately after successfully running of command **rpower <noderange> on/off/reset** 
+  The ``status`` attribute of nodes will be updated immediately after successfully running of command **`rpower <noderange> on/off/reset`** 
 
-* Added a new feature to replay the OS deployment process for ``xcatprobe osdeploy`` command **(BETA)**
+* **`xcatprobe` - A command to probe/diagnose potential problems with xCAT (BETA)**
 
-  Run the command ``xcatprobe osdeploy -n <noderange> -r 30m`` to replay the OS deployment process which happened 30 minutes ago for the nodes <noderange>.
+  * `osdeploy` - sub command for `xcatprobe` allows for a replay of the operating system deployment process
 
-* Support ``Bond`` for install nics (has two nics in the install network)
+     ``xcatprobe osdeploy -n <noderange> -r 30m`` replays the OS deployment activity in the past 30 minutes for the compute nodes specified by the `<noderange> attribute. 
 
-  xCAT **Discovery** supports to set ``mac addresses`` for two nics in the ``mac`` attribute for the discovered node. This helps the OS deployment success when node is booting from either install nic.
+* Add support for bonded NICS during the xCAT hardware discovery process
+
+  xCAT discovery process now supports configuration of the MAC addresses for two NICS in the ``mac`` attribute for the discovered nodes.  This helps the operating system deploy successfully using either of the two active NICS on the install network when bonding is being used. 
 
 ## xCAT Documentation
 
@@ -68,23 +71,29 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 | iDataPlex M4 DX360  |   SLES12 SP1           |
 
 
-## Key Bug Fixes
+## Key Issues Resolved
 
-* [Issue 1557](https://github.com/xcat2/xcat-core/issues/1557) **chvm -a** has problem to handle the storage type.
-* [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090) conserver looses console output with ppc64le firestone (OpenPower S822LC) systems
-* [Issue 1008](https://github.com/xcat2/xcat-core/issues/1008) restart xcatd get "Error happened when receiving data from DB access process Magic number checking on storable file failed at ..."
-* [Issue 1638](https://github.com/xcat2/xcat-core/issues/1638) Genesis not wait long enough time to have NICs get IP address when STP is not closed
-* [Issue 1630](https://github.com/xcat2/xcat-core/issues/1630)  Failed to execute the genimage command in rh6.8 ppc64 and x86
-* [Issue 1611](https://github.com/xcat2/xcat-core/issues/1611) "genimage ubuntu16.04.1-ppc64el-netboot-compute" failed
-* [Issue 1562](https://github.com/xcat2/xcat-core/issues/1562) the rhels7.2 diskful installation with kernel and kernel modules updated by"geninitrd" failed with "Pane is dead" inside anaconda
+* [Issue #1557](https://github.com/xcat2/xcat-core/issues/1557) `chvm -a` has problem to handle the storage type.
 
-## Restrictions and Known Problems
+* [Issue #1008](https://github.com/xcat2/xcat-core/issues/1008) restart xcatd get "Error happened when receiving data from DB access process Magic number checking on storable file failed at ..."
 
-* [Issue 1742](https://github.com/xcat2/xcat-core/issues/1742) 
+* [Issue #1638](https://github.com/xcat2/xcat-core/issues/1638) Genesis not wait long enough time to have NICs get IP address when STP is not closed
+
+* [Issue #1630](https://github.com/xcat2/xcat-core/issues/1630) Failed to execute the genimage command in rh6.8 ppc64 and x86
+
+* [Issue #1611](https://github.com/xcat2/xcat-core/issues/1611) "genimage ubuntu16.04.1-ppc64el-netboot-compute" failed
+
+* [Issue #1562](https://github.com/xcat2/xcat-core/issues/1562) the rhels7.2 diskful installation with kernel and kernel modules updated by"geninitrd" failed with "Pane is dead" inside anaconda
+
+## Restrictions and Known Issues
+
+* [Issue #1742](https://github.com/xcat2/xcat-core/issues/1742) 
   packimage -m tar -c gzip failed on sles11.4
 
-* [Issue 1719](https://github.com/xcat2/xcat-core/issues/1719)
+* [Issue #1719](https://github.com/xcat2/xcat-core/issues/1719)
   xcatprobe osdeploy -n node's result -r 4h could not same with -r 40h
 
-* [Issue 1591](https://github.com/xcat2/xcat-core/issues/1591)
+* [Issue #1591](https://github.com/xcat2/xcat-core/issues/1591)
   Genesis loading hang in firestone node if ntp time offset is too large
+
+* [Issue #1090](https://github.com/xcat2/xcat-core/issues/1090) conserver looses console output with ppc64le firestone (OpenPower S822LC) systems
