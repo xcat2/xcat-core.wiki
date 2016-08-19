@@ -56,14 +56,15 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 |---------------------|------------------------|
 | IBM Power S822LC    |   RHELS7.2             |  
 | IBM Power S822LC    |   Ubuntu14.04.4        | 
-| IBM Power S822LC    |   Ubuntu16.04          | 
+| IBM Power S822LC    |   Ubuntu16.04.1        | 
 | IBM Power S822LC    |   SLES12 SP1           |
 | IBM Power 750       |   RHELS7.2             |
+| IBM Power 750       |   RHELS6.8             |
 | IBM Power 750       |   SLES11 SP4           |
 | iDataPlex M4 DX360  |   RHELS7.2             |
 | iDataPlex M4 DX360  |   SLES11 SP4           |
 | iDataPlex M4 DX360  |   Ubuntu14.04.4        | 
-| iDataPlex M4 DX360  |   Ubuntu16.04          |
+| iDataPlex M4 DX360  |   Ubuntu16.04.1        |
 | iDataPlex M4 DX360  |   SLES12 SP1           |
 
 
