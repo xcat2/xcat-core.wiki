@@ -38,7 +38,7 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12.2/
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io
 
 ## Download xCAT
 
