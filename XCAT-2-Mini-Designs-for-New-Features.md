@@ -17,6 +17,9 @@ Table of Contents
 - [xCAT 2.4 Mini-Designs](#xcat-24-mini-designs)
 - [xCAT 2.3 Mini-Designs](#xcat-23-mini-designs)
 
+## xCAT Probe Requests 
+  * [xcatprobe function requests](xcatprobe_request)
+
 ## xCAT 2.12 Mini-Designs
   * [Switch-based switch discovery](minidesign Switch-based switch discovery) (Casandra Qiu)
   * [The framework of xcatprobe](xcatprobe_framework) (WeiHua)
