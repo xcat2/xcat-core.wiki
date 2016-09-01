@@ -120,7 +120,7 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12/index.html
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io
 
 ## Download xCAT
 
