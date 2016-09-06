@@ -51,7 +51,7 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12.0/index.html
 
 Some highlights to documentation improvements: 
   * Refined the Mellanox OFED management documentation [[link](http://xcat-docs.readthedocs.org/en/2.12/advanced/networks/infiniband/index.html)]
