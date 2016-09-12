@@ -60,73 +60,41 @@ switchdiscover [noderange|--range ip_ranges][-s scan_methods] --setup
 
 if ``–setup`` flag is specified, it will process following steps:
 
-1)  Use scan method snmp or nmap find all the switches in the dynamic ip ranges, then write to xCAT DB with hostname, switchtype, vendor info and mac address.  All the switches will be added to ``/etc/hosts`` via **makehosts** command.  
+1)  Use snmp or nmap scan method to find all the switches in the dynamic ip ranges which specified by ``--range``, the available switches will be store to switch hash table with hostname, switchtype, vendor info and mac address.  
 
-Example of output from **switchdiscover** command:
-````
-# switchdiscover --range 192.168.5.150-159 -s snmp
-Discovering switches using snmpwalk for 192.168.5.157 .....
-ip              name                vendor            mac                                      
-------------    ------------        ------------      -------------  
-192.168.5.157   discover-hostname   RackSwitch G8052  a8:97:dc:02:92:00
-````
-````
-# lsdef discover-hostname
-Object name: discover-hostname
-    groups=switch
-    ip=192.168.5.157
-    mac=a8:97:dc:02:92:00
-    mgt=switch
-nodetype=switch
-password=admin
-username=root
-    postbootscripts=otherpkgs
-    postscripts=syslog,remoteshell,syncfiles
-    switchtype=BNT
-    usercomment=IBM Networking Operating System RackSwitch G8052
-````
-2)  Use discovered switch’s mac address, call **find_mac** subroutine.   The **find_mac** will go thought each switch port for the switch which defined in the xCAT DB and return hostname if  mac matches.   
+2)  Use discovered switch’s mac address, call **find_mac** subroutine.   The **find_mac** subroutine will go thought each switch port for the switch which pre-defined in the xCAT DB and return hostname if  mac matches.   
+* If discovered switch didn't match to pre-define, it will log the message to indicate ``NO predefined switch matched``.
+* If discovered switch matched with one of pre-defined switch, it will update the pre-defined switch with
 
-Example output from switch-10-5-23-1, port 45:
-````
-Switch               Port        MAC address         Node
-------------------------------------------------------------------
-switch-10-5-23-1    Ethernet45  a8:97:dc:02:92:2f   switch-192-168-5-22
-switch-10-5-23-1    Ethernet45  a8:97:dc:02:92:00   switch-192-168-5-22
-switch-10-5-23-1    Ethernet46  7c:fe:90:2c:b8:f8   c910f05ibsw1mgt
-````
-now we know, discover-hostname’s mac address is matched switch-192-168-5-22.
+`````
+otherinterface=x.x.x.x (discovered ip)
+state=matched
+switchtype=type of switch
+usercomment=vendor information
+`````
 
-3)  Change discovered switch’s dynamic ip address to static ip address from predefine switch.
+4) after switches matched, will call config files to set up static ip address, hostname and enable the snmpv3.  currently, BNT and Mellanox switches are supported.  The two config files are located in the ** /opt/xcat/share/xcat/scripts/config.BNT** and **/opt/xcat/share/xcat/scripts/config.Mellanox**.
 
-4)  Set hostname via predefine switch
-
-5)  Remove discovered switch definition from xCAT DB
-
-6)  Add mac address to predefine switch.
-
-Supported Switches
-------------------
-
-
-* BNT
-* Mellanox
 
 
 Configure switches
 -------------------
 
-The **switchdiscover** command with ``–setup`` options will set up switches with static ip address and change the hostname from predefine switches.  For other switches configuration, please refer http://xcat-docs.readthedocs.io/en/latest/advanced/networks/ethernet_switches/ethernet_switches.html and http://xcat-docs.readthedocs.io/en/latest/advanced/networks/infiniband/switch_configuration.html
+The **switchdiscover** command with ``–setup`` options will set up switches with static ip address, change the hostname from predefine switches and enable snmpv3 configuration.  For other switches configuration, please refer http://xcat-docs.readthedocs.io/en/latest/advanced/networks/ethernet_switches/ethernet_switches.html and http://xcat-docs.readthedocs.io/en/latest/advanced/networks/infiniband/switch_configuration.html
 
-We also provided two sample configure script for user easier to use. 
+These two config files are located in the **/opt/xcat/share/xcat/scripts**.  
 
-1)  **configBNT** is for configure BNT switches,  can use it to configure switches’s vlan and setup snmp v3 user name and password.
+1)  **configBNT** is for configure BNT switches. 
 ````
-# ./configBNT
+ ./configBNT --help
 Usage:
     configBNT [-?│-h│--help]
-    configBNT [--range switchnames] [-p|--port port] [-v|--vlan vlan]
-    configBNT [--range switchnames] [-u|--user snmp_user] [-w|--password snmp_password] [-g|--group snmp_group]
+    configBNT [--switches switchnames] [--all]
+    configBNT [--switches switchnames] [--ip]
+    configBNT [--switches switchnames] [--name ]
+    configBNT [--switches switchnames] [--snmp] [--user snmp_user] [--password snmp_password] [--group snmp_group]
+    configBNT [--switches switchnames] [--port port] [--vlan vlan]
+
 ````
 2)  **configMellanox** is for configure Mellanox switch.   The script will configure ntp service on the switch with xCAT MN  and use rspconfig command to
 * enable ssh
@@ -135,30 +103,19 @@ Usage:
 * set logging destination to xCAT MN
 
 ````
-# ./configMellanox
+./configMellanox --help
 Usage:
     configMellonax [-?│-h│--help]
-configMellonax [--range switchnames] [-u|--user sshusername] [-i|--ip xcatMN_ip_address]
+    configMellonax [--switches switchnames] [--all]
+    configMellonax [--switches switchnames] [--ip]
+    configMellonax [--switches switchnames] [--name]
+    configMellonax [--switches switchnames] [--config]
+
 ````
 
 Error Cases
 -----------
  
-If discovery failed, the **otherinterfaces** attribute of discover switch or predefined switch will be updated.	
+1) if switch type is not **BNT** or **Mellanox**,  the message will be logged ``the switch type is not support yet`` from ``switchdiscover --setup`` command.  and also from config command: ``the switch type is not BNT/Mellanox switch, will not config``.
 
-1) If no predefined switch has matched mac address with discover switch,
-````
-otherinterfaces=no predefined switch
-````
-will be updated to discover switch and discover switch definition will not be removed from xcat DB. 
-
-2) if switch type is not **BNT** or **Mellanox**,  the discover switch's dhcp ip address will be updated to predefine switch.
-`````
-otherinterfaces=switch type is not supported yet, dhcp ip=192.168.5.195
-`````
-
-3) if switch failed to set up static ip address or hostname, the dhcp ip address will be update to predefine switch.
-````
-otherinterfaces=config failed, dhcp ip=192.168.5.195
-`````
-in this case, try to ping static ip address or dhcp ip address, if static ip address can pingable, there something wrong when we try to use xdsh command to change hostname.  user can manually log into the switch to change the hostname or static ip address if static ip address is not pingable.
+2) the Error message will logged if one of config command failed.
