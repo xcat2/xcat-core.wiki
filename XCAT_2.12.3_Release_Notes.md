@@ -14,8 +14,9 @@
 
 #### New Arguments 
 
-* ** more diskless osimage attributes are exported to postinstall script as environment variables **
-   
+* more diskless osimage attributes are exported to "postinstall" script as environment variables 
+  
+  These attributes can be used in the "postinstall" scripts on rooting customization. 
   Resolves [Issue #1857](https://github.com/xcat2/xcat-core/issues/1857)
 
 #### New Functions
