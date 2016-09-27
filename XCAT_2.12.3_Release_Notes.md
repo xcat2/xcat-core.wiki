@@ -9,14 +9,14 @@
 
 * more diskless osimage attributes are exported to "postinstall" script as environment variables 
   
-  These attributes can be used in the "postinstall" scripts on rooting customization. 
+  These attributes can be used in the "postinstall" scripts on diskless rootimg customization. 
   Resolves [Issue #1857](https://github.com/xcat2/xcat-core/issues/1857)
 
 #### New Functions
 
 * `mkdef -z < <object definition stanza file>`
 
-  support object creation with IO redirect of stanza file.
+  support object creation with IO redirect of a stanza file.
   Resolves [Issue #1671](https://github.com/xcat2/xcat-core/issues/1671)
 
 
@@ -70,10 +70,3 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 * [Issue #1742](https://github.com/xcat2/xcat-core/issues/1742) 
   packimage -m tar -c gzip failed on sles11.4
 
-* [Issue #1719](https://github.com/xcat2/xcat-core/issues/1719)
-  xcatprobe osdeploy -n node's result -r 4h could not same with -r 40h
-
-* [Issue #1591](https://github.com/xcat2/xcat-core/issues/1591)
-  Genesis loading hang in firestone node if ntp time offset is too large
-
-* [Issue #1090](https://github.com/xcat2/xcat-core/issues/1090) conserver looses console output with ppc64le firestone (OpenPower S822LC) systems
