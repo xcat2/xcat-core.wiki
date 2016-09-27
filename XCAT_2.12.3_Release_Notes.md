@@ -5,13 +5,6 @@
 
 ### Features
 
-#### New OS Support
-
-* **Ubuntu 16.04.1**
-
-  * Install xCAT on Ubuntu 16.04.1
-  * Install Ubuntu 16.04.1 in diskful/diskless Compute nodes
-
 #### New Arguments 
 
 * more diskless osimage attributes are exported to "postinstall" script as environment variables 
@@ -21,27 +14,16 @@
 
 #### New Functions
 
-* `nodeset <noderange> offline`
+* `mkdef -z < <object definition stanza file>`
 
-  Enhanced the ``offline`` option for ``nodeset`` that allows for de-configuration of the nodes specified by the `<noderange>`.
+  support object creation with IO redirect of stanza file.
+  Resolves [Issue #1671](https://github.com/xcat2/xcat-core/issues/1671)
 
-* Correctly update the status field when running `rpower` commands
 
-  The ``status`` attribute of nodes will be updated immediately after successfully running of command **`rpower <noderange> on/off/reset`** 
-
-* **`xcatprobe` - A command to probe/diagnose potential problems with xCAT (BETA)**
-
-  * `osdeploy` - sub command for `xcatprobe` allows for a replay of the operating system deployment process
-
-     ``xcatprobe osdeploy -n <noderange> -r 30m`` replays the OS deployment activity in the past 30 minutes for the compute nodes specified by the `<noderange> attribute. 
-
-* Add support for bonded NICS during the xCAT hardware discovery process
-
-  xCAT discovery process now supports configuration of the MAC addresses for two NICS in the ``mac`` attribute for the discovered nodes.  This helps the operating system deploy successfully using either of the two active NICS on the install network when bonding is being used. 
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12.2/index.html
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12.3/index.html
 
 ## Download xCAT
 
@@ -76,17 +58,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 
 ## Key Issues Resolved
 
-* [Issue #1557](https://github.com/xcat2/xcat-core/issues/1557) `chvm -a` has problem to handle the storage type.
+* [Issue #1805](https://github.com/xcat2/xcat-core/issues/1805) Enable Kdump can not work on diskless image for rh7.3 snapshot1.
 
-* [Issue #1008](https://github.com/xcat2/xcat-core/issues/1008) restart xcatd get "Error happened when receiving data from DB access process Magic number checking on storable file failed at ..."
+* [Issue #1837](https://github.com/xcat2/xcat-core/issues/1837) [Customer]a network configuration of interface named "bootnic" will be created on CN when the "site.managedaddressmode='static'" 
 
-* [Issue #1638](https://github.com/xcat2/xcat-core/issues/1638) Genesis not wait long enough time to have NICs get IP address when STP is not closed
-
-* [Issue #1630](https://github.com/xcat2/xcat-core/issues/1630) Failed to execute the genimage command in rh6.8 ppc64 and x86
-
-* [Issue #1611](https://github.com/xcat2/xcat-core/issues/1611) "genimage ubuntu16.04.1-ppc64el-netboot-compute" failed
-
-* [Issue #1562](https://github.com/xcat2/xcat-core/issues/1562) the rhels7.2 diskful installation with kernel and kernel modules updated by"geninitrd" failed with "Pane is dead" inside anaconda
 
 ## Restrictions and Known Issues
 
