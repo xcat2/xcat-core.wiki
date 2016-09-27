@@ -14,10 +14,9 @@
 
 #### New Arguments 
 
-* **packimage [-m|--method cpio|tar] [-c|--compress gzip|pigz|xz] imagename**
-
-  Add two new options to specify the ``archive`` method and ``compress`` method for packaging the diskless OS image.
-  Resolves [Issue #922](https://github.com/xcat2/xcat-core/issues/922)
+* ** more diskless osimage attributes are exported to postinstall script as environment variables **
+   
+  Resolves [Issue #1857](https://github.com/xcat2/xcat-core/issues/1857)
 
 #### New Functions
 
