@@ -62,6 +62,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 
 * [Issue #1837](https://github.com/xcat2/xcat-core/issues/1837) [Customer]a network configuration of interface named "bootnic" will be created on CN when the "site.managedaddressmode='static'" 
 
+* [Issue #1329](https://github.com/xcat2/xcat-core/issues/1329) [FVT]sles12.1 statellite genimage failed on x86_64
+
 
 ## Restrictions and Known Issues
 
