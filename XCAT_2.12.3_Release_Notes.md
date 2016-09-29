@@ -23,14 +23,14 @@
 
 ## xCAT Documentation
 
-xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en/2.12.3/index.html
+xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Download xCAT
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.12.2-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Linux/xcat-core/xcat-core-2.12.3-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.12.2-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Ubuntu/xcat-core/xcat-core-2.12.3-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.12.3-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Linux/xcat-core/xcat-core-2.12.3-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.12.3-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.12.x_Ubuntu/xcat-core/xcat-core-2.12.3-ubuntu.tar.bz2)
 
 
 * xcat-dep 
@@ -70,3 +70,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/en
 * [Issue #1742](https://github.com/xcat2/xcat-core/issues/1742) 
   packimage -m tar -c gzip failed on sles11.4
 
+* ipmitool-xcat-1.8.17 is not provided for the Ubuntu Operating Systems with the xcat-dep package.  It's recommended to NOT manage IBM OpenPower 8335-GTB systems using a Ubuntu management server until it's available.
