@@ -12,6 +12,10 @@
   These attributes can be used in the "postinstall" scripts on diskless rootimg customization. 
   Resolves [Issue #1857](https://github.com/xcat2/xcat-core/issues/1857)
 
+* Add option 'vlan' for rspconfig
+
+  With this option, user can set or get vlan ID for the specified BMC. 
+
 #### New Functions
 
 * `switchdiscover [<noderange>|--range ipranges] [-s scan_methods] [--setup]`
