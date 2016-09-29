@@ -85,4 +85,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 * [Issue #1742](https://github.com/xcat2/xcat-core/issues/1742) 
   packimage -m tar -c gzip failed on sles11.4
 
-* For `switchdiscover [<noderange>|--range ipranges] [-s scan_methods] [--setup]`, only BNT switch with model G8052 is verified.
+* For the new switch-based switch discovery (`switchdiscover .. --setup`), only Blade Network Technologies (BNT) G8052 switches are supported in this release. 
