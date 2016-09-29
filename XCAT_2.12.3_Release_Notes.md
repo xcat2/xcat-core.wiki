@@ -18,6 +18,10 @@
 
 #### New Functions
 
+* `rinv noderange {model|serial|deviceid|uuid|guid|vpd|mprom|firm|all}`
+
+  To support retrieving specified inventory items for OpenPOWER servers. 
+
 * `switchdiscover [<noderange>|--range ipranges] [-s scan_methods] [--setup]`
 
   Discover all the switches on the specified ip ranges, mapping it to the predefined switch definition based on the Core switch and switchport the discovered switch is connected to, and then configuring static IP address, hostname and SNMP for it.
