@@ -54,18 +54,18 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform  | Operation System       | 
 |---------------------|------------------------|
-| IBM Power S822LC    |   RHELS7.2             |  
-| IBM Power S822LC    |   Ubuntu14.04.4        | 
-| IBM Power S822LC    |   Ubuntu16.04.1        | 
-| IBM Power S822LC    |   SLES12 SP1           |
-| IBM Power 750       |   RHELS7.2             |
-| IBM Power 750       |   RHELS6.8             |
-| IBM Power 750       |   SLES11 SP4           |
-| iDataPlex M4 DX360  |   RHELS7.2             |
-| iDataPlex M4 DX360  |   SLES11 SP4           |
-| iDataPlex M4 DX360  |   Ubuntu14.04.4        | 
-| iDataPlex M4 DX360  |   Ubuntu16.04.1        |
-| iDataPlex M4 DX360  |   SLES12 SP1           |
+| IBM Power S822LC    |   RHEL 7.2             |  
+| IBM Power S822LC    |   Ubuntu 14.04.4       | 
+| IBM Power S822LC    |   Ubuntu 16.04.1       | 
+| IBM Power S822LC    |   SLES 12 SP1          |
+| IBM Power 750       |   RHEL 7.2             |
+| IBM Power 750       |   RHEL 6.8             |
+| IBM Power 750       |   SLES 11 SP4          |
+| iDataPlex M4 DX360  |   RHEL 7.2             |
+| iDataPlex M4 DX360  |   SLES 11 SP4          |
+| iDataPlex M4 DX360  |   Ubuntu 14.04.4       | 
+| iDataPlex M4 DX360  |   Ubuntu 16.04.1       |
+| iDataPlex M4 DX360  |   SLES 12 SP1          |
 
 
 ## Key Issues Resolved
