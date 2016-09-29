@@ -31,6 +31,12 @@
   support object creation with IO redirect of a stanza file.
   Resolves [Issue #1671](https://github.com/xcat2/xcat-core/issues/1671)
 
+* **xcatprobe** new subcommands
+
+  `nodecheck` - Verify no two node objects have the same MTM + serial number
+
+  `osimagecheck` - Verify no two osimage objects have the same value for **rootimgdir** attribute
+
 
 
 ## xCAT Documentation
