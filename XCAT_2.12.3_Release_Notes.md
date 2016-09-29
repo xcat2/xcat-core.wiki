@@ -62,6 +62,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue #1837](https://github.com/xcat2/xcat-core/issues/1837) [Customer]a network configuration of interface named "bootnic" will be created on CN when the "site.managedaddressmode='static'" 
 
+* [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090) conserver looses console output with ppc64le firestone (OpenPower S822LC) systems
+
+* [Issue ]
 
 ## Restrictions and Known Issues
 
