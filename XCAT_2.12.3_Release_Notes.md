@@ -20,11 +20,11 @@
 
 * `rinv noderange {model|serial|deviceid|uuid|guid|vpd|mprom|firm|all}`
 
-  To support retrieving specified inventory items for OpenPOWER servers. 
+  `rinv` now supports retrieving specific inventory information for Open POWER servers.  See man pages for specific details. 
 
 * `switchdiscover [<noderange>|--range ipranges] [-s scan_methods] [--setup]`
 
-  Discover all the switches on the specified ip ranges, mapping it to the predefined switch definition based on the Core switch and switchport the discovered switch is connected to, and then configuring static IP address, hostname and SNMP for it.
+  Switch based switch discovery.  By specifing the `--setup` option, the `switchdiscover` command will discover switches present across the range of IP specified and do some basic configuration (static IP, hostname, SNMP).  The mapping happens using the predefined switch object in xCAT based on the switchname and switchport attributes.    
 
 * `mkdef -z < <object definition stanza file>`
 
