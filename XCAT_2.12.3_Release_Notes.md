@@ -64,7 +64,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 1090](https://github.com/xcat2/xcat-core/issues/1090) conserver looses console output with ppc64le firestone (OpenPower S822LC) systems
 
-* [Issue ]
+* [Issue 1804](https://github.com/xcat2/xcat-core/issues/1804) [customer] Rest API not showing taggedvlan from ipmi table
+
+* [Issue 1591](https://github.com/xcat2/xcat-core/issues/1591) Genesis loading hang in firestone node if ntp time offset is too large
 
 ## Restrictions and Known Issues
 
