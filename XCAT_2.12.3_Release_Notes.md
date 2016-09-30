@@ -88,7 +88,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
-* [Issue #1742](https://github.com/xcat2/xcat-core/issues/1742) 
-  packimage -m tar -c gzip failed on sles11.4
-
 * For the new switch-based switch discovery (`switchdiscover .. --setup`), only Blade Network Technologies (BNT) G8052 switches are supported in this release. 
+
+* [Issue #1873](https://github.com/xcat2/xcat-core/issues/1873) Failed to find the directory: /.statelite/persistent after Redhat7.x statellite installation 
