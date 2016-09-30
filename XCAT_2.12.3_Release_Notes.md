@@ -92,5 +92,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue #1873](https://github.com/xcat2/xcat-core/issues/1873) Failed to find the directory: /.statelite/persistent after Redhat7.x statellite installation 
 
-* [Issue #1887](https://github.com/xcat2/xcat-core/issues/1887)  "lsdocker -l" might fail on ubuntu14.04.4 x86
+* [Issue #1887](https://github.com/xcat2/xcat-core/issues/1887)  "lsdocker -l" might fail on ubuntu14.04.4-x86 Docker host 
 
