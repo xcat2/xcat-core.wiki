@@ -91,3 +91,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 * For the new switch-based switch discovery (`switchdiscover .. --setup`), only Blade Network Technologies (BNT) G8052 switches are supported in this release. 
 
 * [Issue #1873](https://github.com/xcat2/xcat-core/issues/1873) Failed to find the directory: /.statelite/persistent after Redhat7.x statellite installation 
+
+* [Issue #1887](https://github.com/xcat2/xcat-core/issues/1887)  "lsdocker -l" might fail on ubuntu14.04.4 x86
+
