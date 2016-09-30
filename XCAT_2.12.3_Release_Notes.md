@@ -4,7 +4,7 @@
 
 #### New Hardware Support
 
-* Manage IBM OpenPower S822LC for HPC "Minsky" Servers (8335-GTB) 
+* Manage IBM OpenPower S822LC for HPC, "Minsky" Servers (8335-GTB) 
 
 #### New Arguments 
 
