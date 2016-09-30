@@ -1,9 +1,10 @@
-**NOT READY YET, simple copy and past for xCAT 2.12.2**
-
-
 ## New Functions and Changes in Behavior
 
 ### Features
+
+#### New Hardware Support
+
+* Manage IBM OpenPower S822LC for HPC "Minsky" Servers (8335-GTB) 
 
 #### New Arguments 
 
@@ -37,9 +38,7 @@
 
   `osimagecheck` - Verify no two osimage objects have the same value for **rootimgdir** attribute
 
-* `rflash`
-
-  `rflash` now supports Minsky firmware flashing
+* `rflash` supports firmware flashing on IBM OpenPower "Minsky" servers
 
 
 ## xCAT Documentation
@@ -88,6 +87,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 * [Issue #1804](https://github.com/xcat2/xcat-core/issues/1804) [customer] Rest API not showing taggedvlan from ipmi table
 
 * [Issue #1591](https://github.com/xcat2/xcat-core/issues/1591) Genesis loading hang in firestone node if ntp time offset is too large
+
+Click [here](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+is%3Aclosed+milestone%3A2.12.3) For the full list of issues resolved in this release
 
 ## Restrictions and Known Issues
 
