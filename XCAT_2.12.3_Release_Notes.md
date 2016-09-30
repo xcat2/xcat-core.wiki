@@ -37,6 +37,9 @@
 
   `osimagecheck` - Verify no two osimage objects have the same value for **rootimgdir** attribute
 
+* `rflash`
+
+  `rflash` now supports Minsky firmware flashing
 
 
 ## xCAT Documentation
