@@ -92,6 +92,10 @@ Click [here](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+is%3Aclosed+
 
 ## Restrictions and Known Issues
 
+* [Issue #1881](https://github.com/xcat2/xcat-core/issues/1881) For the Minsky Servers, the recommendation is to use the left port (BMC/eth0) dedicated for the BMC and the right port (eth1) for the compute node.  If both ports are configured with a dynamic range, there will be some issues encountered during the discovery process.  The genesis kernel will be sent to both interfaces. 
+
+  **Work around:** Delete the file associated with the BMC network under the `/tftpboot/pxelinux.cfg/p/` directory.  _Note:_ This file must be deleted each time `mknb` is executed which happens automatically on install/upgrade of xCAT. 
+
 * For the new switch-based switch discovery (`switchdiscover .. --setup`), only Blade Network Technologies (BNT) G8052 switches are supported in this release. 
 
 * [Issue #1873](https://github.com/xcat2/xcat-core/issues/1873) Failed to find the directory: /.statelite/persistent after Redhat7.x statellite installation 
