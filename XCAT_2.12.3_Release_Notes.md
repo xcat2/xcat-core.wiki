@@ -40,6 +40,9 @@
 
 * `rflash` supports firmware flashing on IBM OpenPower "Minsky" servers
 
+#### Dropped Arguments
+
+* The "dev" and "celogin1" options of `rspconfig` are dropped.
 
 ## xCAT Documentation
 
