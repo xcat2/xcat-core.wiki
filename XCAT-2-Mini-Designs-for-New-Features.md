@@ -18,7 +18,7 @@ Table of Contents
 - [xCAT 2.3 Mini-Designs](#xcat-23-mini-designs)
 
 ## xCAT ESP Support
-  * [CUDA/NVIDIA DD support for ESP](CUDA and NVIDIA DD support for ESP) (Casandra Qiu)
+  * [CUDA and NVIDIA DD support for ESP](CUDA and NVIDIA DD support for ESP) (Casandra Qiu)
 
 ## xCAT Probe Requests 
   * [xcatprobe function requests](xcatprobe_requests)
