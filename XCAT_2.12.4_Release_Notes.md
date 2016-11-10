@@ -60,7 +60,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
-* [Issue #1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to accurately reflect what happens.  If xCAT cannot remove the VM or files associated with the VM due to the definition removed from xCAT, the command will fail accordingly.  
+* [Issue #1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to more accurately reflect what happens.  The `rmvm` command will fail if xCAT can not find VM definition in kvm_nodedata table.
 
 ## Restrictions and Known Issues
 
