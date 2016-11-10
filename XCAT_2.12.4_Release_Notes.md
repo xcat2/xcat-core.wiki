@@ -4,7 +4,8 @@
 
 #### New Operating System Support 
 
-* RHEV 4.0 OpenPower Servers - initial support documented for installing RHEV packages on a RHEL server  [RHEV 4.0](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/hypervisorKVM.html#rhev)  As of this time, there is no .ISO provided for RHEV 4.0 on Power. 
+* RHEV 4.0 OpenPower Servers - Initial support for installing RHEV has been [documented here](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/hypervisorKVM.html#rhev).  
+  As of this time, there is no .ISO file provided for RHEV-H on PowerLE.   **Note:** qemu-2.6 is required for RHEL 7.3
 
 #### New Arguments
 
