@@ -65,6 +65,14 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+* TODO - Add issue about console hang
+
+* TODO - Add issue to protect genimage ctl-c? 
+
+* [Issue #1957](https://github.com/xcat2/xcat-core/issues/1957) With the frequent changes to ``ipmitool``, added a RPM requirement to xCAT.spec to ensure that the ``ipmitool-xcat`` is at the intended version when updating xCAT.
+
+* [Issue #1972](https://github.com/xcat2/xcat-core/issues/1972) stateless boot node looses network connection at dhcp lease expiration time - In switching to systemd in dracut in 2.12.3, an issue is introduced where the IP address loses IP when the dhcp lease expires. 
+
 * [Issue #1881](https://github.com/xcat2/xcat-core/issues/1881)  Minsky boots genesis kernel when mutliple interfaces have dhcp dynamic ranges
 
 * [Issue #1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to more accurately reflect what happens.  The `rmvm` command will fail if xCAT can not find VM definition in kvm_nodedata table.
