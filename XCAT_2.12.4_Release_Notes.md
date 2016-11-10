@@ -63,3 +63,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
+* [Issue #2143](https://github.com/xcat2/xcat-core/issues/2143) When powering on KVM Virtual Machines on OpenPower LE machines, there is an issue with "AC97" sound driver error.  See issue mentioned for work around/fix.
