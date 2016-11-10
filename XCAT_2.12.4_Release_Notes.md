@@ -4,12 +4,16 @@
 
 #### New Operating System Support 
 
-* RHEV 4.0 OpenPower Servers - Initial support for installing RHEV has been [documented here](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/hypervisorKVM.html#rhev).  
+* RHEV 4.0 OpenPower Servers - Initial support for installing RHEV has been [documented here](http://xcat-docs.readthedocs.io/en/2.12.4/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/hypervisorKVM.html#rhev).  
   As of this time, there is no .ISO file provided for RHEV-H on PowerLE.   **Note:** qemu-2.6 is required for RHEL 7.3
 
 #### New Arguments
 
 #### New Functions
+
+* ``noboot`` option added to ``dhcpinterfaces`` keyword in the site table
+
+  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending of the Genesis Kernel to a specific interface in the ``dhcpinterfaces`` keyword in the site table  See [noboot](http://xcat-docs.readthedocs.io/en/2.12.4/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information
 
 * **xcatprobe** new subcommands
 
@@ -60,6 +64,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 
 ## Key Issues Resolved
+
+* [Issue #1881](https://github.com/xcat2/xcat-core/issues/1881)  Minsky boots genesis kernel when mutliple interfaces have dhcp dynamic ranges
 
 * [Issue #1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to more accurately reflect what happens.  The `rmvm` command will fail if xCAT can not find VM definition in kvm_nodedata table.
 
