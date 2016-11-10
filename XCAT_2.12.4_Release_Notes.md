@@ -6,11 +6,18 @@
 
 * RHEV 4.0 OpenPower Servers - initial support documented for installing RHEV packages on a RHEL server  [RHEV 4.0](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/hypervisorKVM.html#rhev)  As of this time, there is no .ISO provided for RHEV 4.0 on Power. 
 
-#### New Hardware Support
-
 #### New Arguments
 
 #### New Functions
+
+* **xcatprobe** new subcommands
+
+  `xcatmn` - Checking whether it is installed correctly and ready for use after installed xCAT.
+
+  `osdeploy` - Probe operating system provision process.
+
+  `discovery` - Probe for discovery process, can do pre-check for required configuration and realtime monitor of
+                 discovery process
 
 #### Deprecated Function 
 
