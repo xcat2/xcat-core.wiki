@@ -88,10 +88,15 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 1803](https://github.com/xcat2/xcat-core/issues/1803) node discovery won't keep nodeset parameters if genesis is still running
 
-* [Issue 1938](https://github.com/xcat2/xcat-core/issues/1938) nodeset nodename boot forgets what the node is provisioned with
-
 * [Issue 1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to more accurately reflect what happens.  The `rmvm` command will fail if xCAT can not find VM definition in kvm_nodedata table.
+
+* [Issue 2143](https://github.com/xcat2/xcat-core/issues/2143) When powering on KVM Virtual Machines on OpenPower LE machines, there is an issue with "AC97" sound driver error.  See issue mentioned for work around/fix.
 
 ## Restrictions and Known Issues
 
-* [Issue #2143](https://github.com/xcat2/xcat-core/issues/2143) When powering on KVM Virtual Machines on OpenPower LE machines, there is an issue with "AC97" sound driver error.  See issue mentioned for work around/fix.
+* [Issue 1937](https://github.com/xcat2/xcat-core/issues/1938) nodeset nodename boot forgets what the node is provisioned with
+
+* [Issue 2128](https://github.com/xcat2/xcat-core/issues/2128) Briggs & Stratton - xCAT Genesis is unable to recognize any networks other than loopback
+
+* [Issue 2130](https://github.com/xcat2/xcat-core/issues/2130) [CUSTOMER] the old diskless image built by xCAT can not be used after xcat 2.12.2
+
