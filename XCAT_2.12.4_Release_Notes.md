@@ -62,6 +62,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | IBM Power 750               |   RHEL 6.8             |
 | IBM Power 750               |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   RHEL 7.3             |
+| iDataPlex M4 DX360          |   RHEL 6.8             |
 | iDataPlex M4 DX360          |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
