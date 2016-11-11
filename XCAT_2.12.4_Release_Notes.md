@@ -74,7 +74,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2037](https://github.com/xcat2/xcat-core/issues/2037) changing xcat from to postgres threw away node switch information
 
-* [Issue #1957](https://github.com/xcat2/xcat-core/issues/1957) With the frequent changes to ``ipmitool``, added a RPM requirement to xCAT.spec to ensure that the ``ipmitool-xcat`` is at the intended version when updating xCAT.
+* [Issue 1957](https://github.com/xcat2/xcat-core/issues/1957) With the frequent changes to ``ipmitool``, added a RPM requirement to xCAT.spec to ensure that the ``ipmitool-xcat`` is at the intended version when updating xCAT.
 
 * [Issue 1963](https://github.com/xcat2/xcat-core/issues/1963) conserver looses console output with ppc64le garison (mtm=8335-GTB)
 
@@ -82,15 +82,15 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 1939](https://github.com/xcat2/xcat-core/issues/1939) linux orderly shutdown not noticed by xcat
 
-* [Issue #1972](https://github.com/xcat2/xcat-core/issues/1972) stateless boot node looses network connection at dhcp lease expiration time - In switching to systemd in dracut in 2.12.3, an issue is introduced where the IP address loses IP when the dhcp lease expires. 
+* [Issue 1972](https://github.com/xcat2/xcat-core/issues/1972) stateless boot node looses network connection at dhcp lease expiration time - In switching to systemd in dracut in 2.12.3, an issue is introduced where the IP address loses IP when the dhcp lease expires. 
 
-* [Issue #1881](https://github.com/xcat2/xcat-core/issues/1881)  Minsky boots genesis kernel when mutliple interfaces have dhcp dynamic ranges
+* [Issue 1881](https://github.com/xcat2/xcat-core/issues/1881)  Minsky boots genesis kernel when mutliple interfaces have dhcp dynamic ranges
 
 * [Issue 1803](https://github.com/xcat2/xcat-core/issues/1803) node discovery won't keep nodeset parameters if genesis is still running
 
 * [Issue 1938](https://github.com/xcat2/xcat-core/issues/1938) nodeset nodename boot forgets what the node is provisioned with
 
-* [Issue #1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to more accurately reflect what happens.  The `rmvm` command will fail if xCAT can not find VM definition in kvm_nodedata table.
+* [Issue 1747](https://github.com/xcat2/xcat-core/issues/1747) As a result of this issue, the behavior of `rmvm` is changed to more accurately reflect what happens.  The `rmvm` command will fail if xCAT can not find VM definition in kvm_nodedata table.
 
 ## Restrictions and Known Issues
 
