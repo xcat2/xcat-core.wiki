@@ -16,7 +16,7 @@
 
 * ``noboot`` option added to ``dhcpinterfaces`` keyword in the site table
 
-  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending of the Genesis Kernel to a specific interface in the ``dhcpinterfaces`` keyword in the site table  See [noboot](http://xcat-docs.readthedocs.io/en/2.12.4/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information
+  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending of the Genesis Kernel to a specific interface in the ``dhcpinterfaces`` keyword in the site table  See [noboot](http://xcat-docs.readthedocs.io/en/2.12/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information
 
 * **xcatprobe** new subcommands
 
