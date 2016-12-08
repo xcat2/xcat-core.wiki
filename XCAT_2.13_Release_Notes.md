@@ -1,4 +1,4 @@
-The xCAT 2.13.0 release lines up with the IBM High Performance Computing and technical compute software release on IBM Power Systems S822LC for High Performance Computing servers. [Announcement](http://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/8/897/ENUS216-408/index.html&lang=en&request_locale=en)
+The xCAT 2.13.0 release lines up with the IBM High Performance Computing and technical compute software release on IBM Power Systems S822LC for High Performance Computing servers. [Announcement](http://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/8/897/ENUS216-408/index.html&lang=en&request_locale=en)  **Generally Available:** 12/09/2016
 
 ## Highlighted Functions and Changes in Behavior
 
