@@ -14,7 +14,7 @@ The xCAT 2.13.0 release lines up with the IBM High Performance Computing and Tec
 
 * ``noboot`` option added to ``dhcpinterfaces`` keyword in the site table
 
-  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending of the Genesis Kernel to a specific interface in the ``dhcpinterfaces`` keyword in the site table  See [noboot](http://xcat-docs.readthedocs.io/en/2.13.0/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information
+  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending the Genesis Kernel to a specific interface set for the ``dhcpinterfaces`` attribute in the site table. See [noboot](http://xcat-docs.readthedocs.io/en/2.13.0/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information
 
 * The xCAT-genesis kernel for ppc64(le) contains the following updated drivers
 
@@ -26,7 +26,7 @@ The xCAT 2.13.0 release lines up with the IBM High Performance Computing and Tec
 
 * `rflash` saves output of the firmware flashing progress in `/var/log/xcat/rflash/<node>.log`.  Users can tail the file to see progress. 
 
-* Documentation updated to help users configure a simple RAID1 across 2 disks on RHEL 7.x Operating Systems. [documentation](http://xcat-docs.readthedocs.io/en/2.13.0/guides/admin-guides/manage_clusters/ppc64le/diskful/customize_image/raid_cfg.html) Sample partition script is provided in https://github.com/xcat2/xcat-extensions
+* The Document [Configure RAID before deploying the OS](http://xcat-docs.readthedocs.io/en/2.13.0/guides/admin-guides/manage_clusters/ppc64le/diskful/customize_image/raid_cfg.html) is updated to help users configure a simple RAID1 across 2 disks on RHEL 7.x Operating Systems. Sample partition script is provided in https://github.com/xcat2/xcat-extensions
 
 * **statelite** images are created by default when `copycds` is executed on Red Hat 7.x operating systems.
 
