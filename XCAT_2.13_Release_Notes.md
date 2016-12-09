@@ -73,5 +73,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
-* [Issue 2130](https://github.com/xcat2/xcat-core/issues/2130) Old diskless image built by xCAT can not be used after xcat 2.12.2.  Compatiability was broken, you may need to remove and re-generate the diskless images if you experience this issue.
-
+* [Issue 2248](https://github.com/xcat2/xcat-core/issues/2248) setupntp failed on sles12.1 diskless node. This issue is likely be caused by a ntp upstream issue 4.2.8pX, please refer to the GitHub ticket to trace the update.
