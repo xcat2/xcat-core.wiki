@@ -1,4 +1,4 @@
-The xCAT 2.13.0 release lines up with the IBM High Performance Computing and Technical Compute software release on IBM Power Systems S822LC for High Performance Computing Servers. [Announcement](http://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/8/897/ENUS216-408/index.html&lang=en&request_locale=en) 
+http://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.13.0-linux.tar.bz2The xCAT 2.13.0 release lines up with the IBM High Performance Computing and Technical Compute software release on IBM Power Systems S822LC for High Performance Computing Servers. [Announcement](http://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/8/897/ENUS216-408/index.html&lang=en&request_locale=en) 
 
  **Generally Available:** 12/09/2016
 
@@ -40,7 +40,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.13.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.13.0-ubuntu.tar.bz2)   
+  - RHEL/SLES - [xcat-dep-2.13.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.13.0-linux.tar.bz2)   
   - Ubuntu - [xcat-dep-2.13.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.13.0-ubuntu.tar.bz2) 
 
 ## Test Environment
