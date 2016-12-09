@@ -73,4 +73,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
-* [Issue 2248](https://github.com/xcat2/xcat-core/issues/2248) setupntp failed on sles12.1 diskless node. This issue is likely be caused by a ntp upstream issue 4.2.8pX, please refer to the GitHub ticket to trace the update.
+* [Issue 2248](https://github.com/xcat2/xcat-core/issues/2248) setupntp failed on sles12.1 diskless node. This issue is likely be caused by a upstream issue in ntp.4.2.8pX, please refer to the GitHub ticket to trace the update.
