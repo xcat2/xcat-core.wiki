@@ -74,6 +74,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2007](https://github.com/xcat2/xcat-core/issues/2007) Setting "switch" attribute by chdef command is ineffective
 
+* [Issue 2130](https://github.com/xcat2/xcat-core/issues/2130) the old diskless image built by xCAT can not be used after xcat 2.12.2
+
+
 * [Issue 2148](https://github.com/xcat2/xcat-core/issues/2148) noboot option does not appear to be working in all cases
 
 * [Issue 2174](https://github.com/xcat2/xcat-core/issues/2174) several issues on generating grub.cfg-xxx when netboot="grub2"
@@ -89,4 +92,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
-* [Issue 2248](https://github.com/xcat2/xcat-core/issues/2248) setupntp failed on sles12.1 diskless node. This issue is likely be caused by a upstream issue in ntp.4.2.8pX, please refer to the GitHub ticket to trace the update.
+* [Issue 2248](https://github.com/xcat2/xcat-core/issues/2248) setupntp failed on sles12.1 diskless node. This issue is likely caused by a upstream issue in ntp.4.2.8pX, please refer to the GitHub ticket to trace the update.
+
+* [Issue 2297](https://github.com/xcat2/xcat-core/issues/2297) sles12.2 mysqlsetup -i could not work. It is OK to use sles12.2 as Management Node. The issue occurs when deploy a sles12.2 Service Node.
