@@ -87,8 +87,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2204](https://github.com/xcat2/xcat-core/issues/2204) diskfull provison node status always booting
 
-* [Issue 2225](https://github.com/xcat2/xcat-core/issues/2225) Stale rootimg.gz file left in the rootimg dir caused node boot failed
 * [Issue 2209](https://github.com/xcat2/xcat-core/issues/2209) Clearly define the method for configuration of RAID
+
+* [Issue 2225](https://github.com/xcat2/xcat-core/issues/2225) Stale rootimg.gz file left in the rootimg dir caused node boot failed
 
 ## Restrictions and Known Issues
 
