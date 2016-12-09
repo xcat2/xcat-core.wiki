@@ -68,6 +68,22 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+* [Issue 1939](https://github.com/xcat2/xcat-core/issues/1939) linux orderly shutdown not noticed by xcat
+
+* [Issue 1972](https://github.com/xcat2/xcat-core/issues/1972) stateless boot node looses network connection at dhcp lease expiration time
+
+* [Issue 2007](https://github.com/xcat2/xcat-core/issues/2007) Setting "switch" attribute by chdef command is ineffective
+
+* [Issue 2148](https://github.com/xcat2/xcat-core/issues/2148) noboot option does not appear to be working in all cases
+
+* [Issue 2174](https://github.com/xcat2/xcat-core/issues/2174) several issues on generating grub.cfg-xxx when netboot="grub2"
+
+* [Issue 2167](https://github.com/xcat2/xcat-core/issues/2167) xcat is failing to run postbootscripts on stateful node
+
+* [Issue 2183](https://github.com/xcat2/xcat-core/issues/2183) 2.13 mypostscript syntax error in subroutine run_ps on sles11.4
+
+* [Issue 2204](https://github.com/xcat2/xcat-core/issues/2204) diskfull provison node status always booting
+
 * [Issue 2225](https://github.com/xcat2/xcat-core/issues/2225) Stale rootimg.gz file left in the rootimg dir caused node boot failed
 * [Issue 2209](https://github.com/xcat2/xcat-core/issues/2209) Clearly define the method for configuration of RAID
 
