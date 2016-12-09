@@ -8,13 +8,9 @@ The xCAT 2.13.0 release lines up with the IBM High Performance Computing and Tec
 
 #### Operating System Support 
 
-* **Red Hat Enterprise Linux 7.3 ppc64le**
+* **SLES 12.2 ppc64le/x86_64 (non-hierarchy)**
 
 #### Highlighted Functions
-
-* ``noboot`` option added to ``dhcpinterfaces`` keyword in the site table
-
-  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending the Genesis Kernel to a specific interface set for the ``dhcpinterfaces`` attribute in the site table. See [noboot](http://xcat-docs.readthedocs.io/en/2.13.0/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information
 
 * The xCAT-genesis kernel for ppc64(le) contains the following updated drivers
 
@@ -67,6 +63,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 
 ## Key Issues Resolved
+* [Issue 2148](https://github.com/xcat2/xcat-core/issues/2148) ``noboot`` option added to ``dhcpinterfaces`` keyword in the site table
+
+  For the **IBM S822LC for HPC** _"Minsky"_ nodes, the recommended configuration for the integrated Ethernet adapter is to NOT run a shared wire for the BMC and compute-eth0.  Rather, use the compute-eth0 dedicated for the BMC and compute-eth1 dedicated for the Operating System.  In this configuration xCAT provides an ability to disable sending the Genesis Kernel to a specific interface set for the ``dhcpinterfaces`` attribute in the site table. See [noboot](http://xcat-docs.readthedocs.io/en/2.13.0/guides/admin-guides/manage_clusters/ppc64le/configure/networks.html#noboot) for more information.
+
+  This fix is to enable the ``noboot`` option for the nics with **vlan tag** enabled. 
 
 * [Issue 1939](https://github.com/xcat2/xcat-core/issues/1939) linux orderly shutdown not noticed by xcat
 
@@ -75,9 +76,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 * [Issue 2007](https://github.com/xcat2/xcat-core/issues/2007) Setting "switch" attribute by chdef command is ineffective
 
 * [Issue 2130](https://github.com/xcat2/xcat-core/issues/2130) the old diskless image built by xCAT can not be used after xcat 2.12.2
-
-
-* [Issue 2148](https://github.com/xcat2/xcat-core/issues/2148) noboot option does not appear to be working in all cases
 
 * [Issue 2174](https://github.com/xcat2/xcat-core/issues/2174) several issues on generating grub.cfg-xxx when netboot="grub2"
 
