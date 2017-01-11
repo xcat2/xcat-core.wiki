@@ -6,7 +6,11 @@
 
 #### Highlighted Functions
 
-* The xCAT-genesis kernel for ppc64(le) contains the following updated drivers
+* The xCAT-genesis kernel for both ppc64(le) and x86_64 contains the **ntp-wait** command
+
+* Cumulus support
+
+* xCATprobe enhancement
 
 ## xCAT Documentation
 
