@@ -8,7 +8,7 @@
 
 * The xCAT-genesis kernel for both ppc64(le) and x86_64 contains the **ntp-wait** command
 
-* Cumulus support
+* ONIE switch support, including Cumulus OS provision, licence installation, SNMP enable, switch discovery(snmp and nmap) 
 
 * xCATprobe enhancement
 
