@@ -66,3 +66,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2392](https://github.com/xcat2/xcat-core/issues/2392) Unsupported character in bootparams.addkcmdline 
 ## Restrictions and Known Issues
+
+* [Issue ](https://github.com/xcat2/xcat-core/issues/2392) [FVT]:makentp -a returns NTP may not be synchronized on servicenode
