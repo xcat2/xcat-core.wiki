@@ -11,6 +11,9 @@
 * ONIE switch support, including Cumulus OS provision, licence installation, SNMP enable, switch discovery(snmp and nmap) 
 
 * xCATprobe enhancement
+ -  ``xcatmn`` adds NTP checking, enhances http checking.
+ -  ``osdeploy`` shows timestamp in deployment logs.
+ -  ``osdeploy`` captures postscript and postbootscript return code
 
 ## xCAT Documentation
 
