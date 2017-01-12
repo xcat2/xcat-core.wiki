@@ -50,8 +50,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
-* [Issue 2003](https://github.com/xcat2/xcat-core/issues/2003) Statelless image: lsf_startup starts with wrong memlock settings
-
 * [Issue 2176](https://github.com/xcat2/xcat-core/issues/2176) redhat 7.3 diskful install xcatprobe osdeploy reports failure
 
 * [Issue 2177](https://github.com/xcat2/xcat-core/issues/2177) xcatprobe osdeploy fails to report postscript file errors...
@@ -64,6 +62,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2362](https://github.com/xcat2/xcat-core/issues/2362)  If packimage is not run, osimage in the chain table will fail on netboot images
 
-* [Issue 2392](https://github.com/xcat2/xcat-core/issues/2392) Unsupported character in bootparams.addkcmdline
+* [Issue 2297](https://github.com/xcat2/xcat-core/issues/2297) "mysqlsetup -i" complains "Could not start the mysql daemon, in time allocated ( 2minutes)" on sles12.2
 
+* [Issue 2392](https://github.com/xcat2/xcat-core/issues/2392) Unsupported character in bootparams.addkcmdline 
 ## Restrictions and Known Issues
