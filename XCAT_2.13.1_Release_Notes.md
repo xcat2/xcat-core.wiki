@@ -50,6 +50,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
-* 2176 [https://github.com/xcat2/xcat-core/issues/2176] redhat 7.3 diskful install xcatprobe osdeploy reports failure
+* 2176[https://github.com/xcat2/xcat-core/issues/2176] redhat 7.3 diskful install xcatprobe osdeploy reports failure
 
 ## Restrictions and Known Issues
