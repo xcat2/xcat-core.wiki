@@ -57,6 +57,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2177](https://github.com/xcat2/xcat-core/issues/2177) xcatprobe osdeploy fails to report postscript file errors...
 
+* [Issue 2297](https://github.com/xcat2/xcat-core/issues/2297) "mysqlsetup -i" complains "Could not start the mysql daemon, in time allocated ( 2minutes)" on sles12.2
+
 * [Issue 2302](https://github.com/xcat2/xcat-core/issues/2302) makeconserver -d should display an error if no noderange specified
 
 * [Issue 2303](https://github.com/xcat2/xcat-core/issues/2303) copycds with centos 1611 iso image with wrong template call
@@ -65,9 +67,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2362](https://github.com/xcat2/xcat-core/issues/2362)  If packimage is not run, osimage in the chain table will fail on netboot images
 
-* [Issue 2297](https://github.com/xcat2/xcat-core/issues/2297) "mysqlsetup -i" complains "Could not start the mysql daemon, in time allocated ( 2minutes)" on sles12.2
-
 * [Issue 2392](https://github.com/xcat2/xcat-core/issues/2392) Unsupported character in bootparams.addkcmdline 
+
 ## Restrictions and Known Issues
 
-* [Issue ](https://github.com/xcat2/xcat-core/issues/2392) [FVT]:makentp -a returns NTP may not be synchronized on servicenode
+* [Issue 2322](https://github.com/xcat2/xcat-core/issues/2322) Failed to install SN in sles12.2 p8le and X86
+
+* [Issue 2398](https://github.com/xcat2/xcat-core/issues/2398) [FVT]:makentp -a returns NTP may not be synchronized on servicenode
+
