@@ -40,6 +40,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
 | IBM Power S822LC for HPC    |   SLES 12 SP1          |
+| IBM Power S822LC for HPC    |   SLES 12 SP2(bug#2322)|
 | IBM Power 750               |   RHEL 7.3             |
 | IBM Power 750               |   RHEL 6.8             |
 | IBM Power 750               |   SLES 11 SP4          |
@@ -49,7 +50,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
 | iDataPlex M4 DX360          |   SLES 12 SP1          |
-
+| iDataPlex M4 DX360          |   SLES 12 SP2(bug#2322)|
 
 ## Key Issues Resolved
 
