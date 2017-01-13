@@ -76,3 +76,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2398](https://github.com/xcat2/xcat-core/issues/2398) [FVT]:makentp -a returns NTP may not be synchronized on servicenode
 
+* [Issue 2409](https://github.com/xcat2/xcat-core/issues/2409) Migration on sles12.* failes. xCAT-genesis-scripts-ppc64 gives vendor change issue  
+
+   User is recommended to accept the vendor change if encountering this issue.  The vendor name spelling has been changed to be in sync across the various xCAT packages. 
+
