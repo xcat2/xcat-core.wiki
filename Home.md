@@ -1,5 +1,11 @@
-This wiki page is intended for xCAT mini-designs, wish lists, and security notices.  
-If you are looking for xCAT documentation, it is located on [ReadTheDocs](http://xcat-docs.readthedocs.io)
+Note: this wiki is only for release information, designs, wish lists, and security notices.  xCAT user documentation is at [ReadTheDocs](http://xcat-docs.readthedocs.io/)
+
+## General Release Information and Planning
+
+* [xCAT 2.13](xCAT_2.13_ReleaseInformation) (current)
+* [xCAT 2.12](xCAT_2.12_ReleaseInformation)  
+
+Looking for older releases? [Older Release Information](xCAT_Older_ReleaseInformation) 
 
 ## Mini-Designs
 * [xCAT Designs](XCAT 2 Mini Designs for New Features)
@@ -9,7 +15,7 @@ If you are looking for xCAT documentation, it is located on [ReadTheDocs](http:/
 
 ## Security Notices
 
-Security Notices for xCAT can be found here:  [Security Notices](http://xcat-docs.readthedocs.io/en/latest/security/index.html)  
+Security Notices for xCAT has been moved to here:  [Security Notices](http://xcat-docs.readthedocs.io/en/latest/security/index.html)  
 
   * Notices from 2014
      * [SSLv3 POODLE Attack CVE-2014-3566](2014_11_04_Poodle_Attack)
