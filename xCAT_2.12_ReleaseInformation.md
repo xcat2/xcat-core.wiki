@@ -1,6 +1,6 @@
 ## New Function 
 
-High Level summary of completed and upcoming functions for xCAT 2.13.x.  See individual release notes for more details. 
+High Level summary of completed functions for xCAT 2.12.x.  See individual release notes for more details. 
 
 ### Completed 
 
