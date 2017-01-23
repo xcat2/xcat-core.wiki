@@ -20,7 +20,6 @@ High Level summary of completed and upcoming functions for xCAT 2.13.x.  See ind
 | 2.13.2        | Feb 24, 2017  | TBD | TBD | 
 | 2.13.3        | Apr 4, 2017  | TBD | TBD  | 
 | 2.13.4        | May 19, 2017  | TBD | TBD  | 
-| 2.13.4        | May 19, 2017  | TBD | TBD  | 
 | 2.13.5        | Jun 30, 2017  | TBD | TBD  | 
 | 2.13.6        | Aug 11, 2017  | TBD | TBD | 
 | 2.13.7        | Sept 22, 2017  | TBD | TBD | 
