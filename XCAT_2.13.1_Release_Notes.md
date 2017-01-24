@@ -72,6 +72,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
+* [Issue 2422](https://github.com/xcat2/xcat-core/issues/2422) Genesis missing commands
+
+  Fixed with pull request [#2424](https://github.com/xcat2/xcat-core/pull/2424) and will be included in the next release.  Please take the development snapshot build as possible work around **or** patch the code manually and run `mknb <arch>`
+
 * [Issue 2322](https://github.com/xcat2/xcat-core/issues/2322) Failed to install SN in sles12.2 p8le and X86
 
 * [Issue 2398](https://github.com/xcat2/xcat-core/issues/2398) [FVT]:makentp -a returns NTP may not be synchronized on servicenode
