@@ -5,6 +5,7 @@ High Level summary of completed and upcoming functions for xCAT 2.13.x.  See ind
 ### In plan...
 
 * Performance improvements 
+* Basic support for iPDU power control [#62](https://github.com/xcat2/xcat-core/issues/62) (target 2.13.2)
 
 ### Completed 
 
