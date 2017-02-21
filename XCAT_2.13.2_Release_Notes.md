@@ -8,6 +8,11 @@
 
 * Refine ONIE switch support [documentation](xcat-docs.readthedocs.io/en/2.13.2/advanced/networks/edgecore_switches/index.html)  
 
+* Add PDU support and provide following commands
+  - rpower compute_node pduoff/pduon/pdustat
+  - rpower pdu_node off/on/stat
+  - rinv pdu_node
+
 * ``xcatprobe`` enhancements
    - <item> 
    - <item> 
@@ -52,6 +57,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## Key Issues Resolved
 
 * [Issue 2422](https://github.com/xcat2/xcat-core/issues/2422) Missing Commands in Genesis Image
+* [Issue 62](https://github.com/xcat2/xcat-core/issues/62) add support for switched (managed) pdu
 
 
 ## Restrictions and Known Issues
