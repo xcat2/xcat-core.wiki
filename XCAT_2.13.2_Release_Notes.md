@@ -51,7 +51,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
-* [Issue 2422](https://github.com/xcat2/xcat-core/issues/2422) Genesis missing commands
+* [Issue 2422](https://github.com/xcat2/xcat-core/issues/2422) Missing Commands in Genesis Image
 
 
 ## Restrictions and Known Issues
