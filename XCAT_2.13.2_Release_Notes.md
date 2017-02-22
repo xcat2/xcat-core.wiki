@@ -14,8 +14,12 @@
   - rinv pdu_node
 
 * ``xcatprobe`` enhancements
-   - <item> 
-   - <item> 
+   - Add option ``-p`` to support some performance calculation
+
+     ``xcatprobe osdeploy -n node_range [-r roll_back_duration] [-p compact/phase/origin]``
+      - compact: elapsed time of provision for each node
+      - phase: elapsed time for dhcp, install, postscripts and postbootscripts stages, and time for whole provision
+      - origin: show origin start time of each stage.
 
 ## xCAT Documentation
 
