@@ -58,6 +58,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2422](https://github.com/xcat2/xcat-core/issues/2422) Missing Commands in Genesis Image
 * [Issue 62](https://github.com/xcat2/xcat-core/issues/62) add support for switched (managed) pdu
-
+* [Issue 2459](https://github.com/xcat2/xcat-core/issues/2459)"xcatd: install monitor" process(listening on ipv6 socket) will die on status update from node failed on reverse dns lookup
 
 ## Restrictions and Known Issues
