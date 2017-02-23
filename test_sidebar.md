@@ -1,4 +1,5 @@
 ## News
+  * Feb 24, 2017: [xCAT 2.13.2](XCAT_2.13.2_Release_Notes) released.
   * Jan 13, 2017: [xCAT 2.13.1](XCAT_2.13.1_Release_Notes) released.
   * Dec 09, 2016: [xCAT 2.13](XCAT_2.13_Release_Notes) released.
   * Dec 06, 2016: [xCAT 2.9.4 (AIX only)](XCAT_2.9.4_Release_Notes) released.
