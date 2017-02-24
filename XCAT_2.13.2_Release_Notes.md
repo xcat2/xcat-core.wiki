@@ -61,6 +61,12 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 * [Issue #2422](https://github.com/xcat2/xcat-core/issues/2422) Missing Commands in Genesis Image
 * [Issue   #62](https://github.com/xcat2/xcat-core/issues/62) Add support for switched (managed) PDU
 * [Issue #2459](https://github.com/xcat2/xcat-core/issues/2459) "xcatd: install monitor" process(listening on ipv6 socket) will die on status update from node failed on reverse dns lookup
+* [Issue #2473](https://github.com/xcat2/xcat-core/issues/2473) "updatenode <node> -P" will complain "msgutil_r: command not found" if no "/xcatpost" on <node>
+* [Issue #2487](https://github.com/xcat2/xcat-core/issues/2487) 2.13.2 xcat install monitor process hang and could not report the node status
+* [Issue #2521](https://github.com/xcat2/xcat-core/issues/2521) `makedhcp` fails for nodes on remote networks
+* [Issue #2436](https://github.com/xcat2/xcat-core/issues/2436) tftp continued after xcatd shutdown
+
+ 
 
 ## Restrictions and Known Issues
 
