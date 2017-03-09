@@ -1,4 +1,5 @@
 Table of Contents
+- [xCAT 2.13 Mini-Designs](#xcat-213-mini-designs)
 - [xCAT 2.12 Mini-Designs](#xcat-212-mini-designs)
 - [xCAT 2.11 Mini-Designs](#xcat-211-mini-designs)
 - [xCAT 2.10 Mini-Designs](#xcat-210-mini-designs)
@@ -19,6 +20,9 @@ Table of Contents
 
 ## xCAT Probe Requests 
   * [xcatprobe function requests](xcatprobe_requests)
+
+## xCAT 2.13 Mini-Designs
+  * [OpenBMC support](openbmc_support) (Xu Wei)
 
 ## xCAT 2.12 Mini-Designs
   * [Switch-based switch discovery](minidesign Switch-based switch discovery) (Casandra Qiu)
@@ -224,7 +228,6 @@ Table of Contents
   * [CRHS-like_function](CRHS-like_function) 
   * [getmacs/rnetboot enhancement](Getmacs_and_rnetboot_enhancement) 
   * [OS_Deployment_Monitoring_And_Automatic_Retry](OS_Deployment_Monitoring_And_Automatic_Retry) 
-
 
 
 
