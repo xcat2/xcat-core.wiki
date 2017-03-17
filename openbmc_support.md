@@ -1,25 +1,25 @@
-#Mini-design for OpenBMC support
+# Mini-design for OpenBMC support
 
-##Background
+## Background
 
 To support OpenBMC management. Interface is redfish.
 
-#Node definition
+# Node definition
 
 mgt=openbmc
 
-#OpenBMC table
+# OpenBMC table
 
 When send request bmc ip, username, password are needed. Create a new table ‘openbmc’, “#node,bmc,username,password,comments,disable”. 
 
-#Plugin file
+# Plugin file
 
 /opt/xcat/lib/perl/xCAT_plugin/openbmc.pm
 /opt/xcat/lib/perl/xCAT/OPENBMC.pm
 
-##The implementation details(take rpower on as example)
+## The implementation details(take rpower on as example)
 
-##Hash variable
+## Hash variable
 
     %node_info = (
         $node => {
@@ -56,15 +56,15 @@ When send request bmc ip, username, password are needed. Create a new table ‘o
         RPOWER_ON_REQUEST => “RPOWER_ON_RESPONSE”,
     };
 
-##The main code logic
+## The main code logic
 
-###Parse argument
+### Parse argument
 
 * Check errors.
 * Get parameters and fill into %node_info hash,  set cur_status as LOGIN_REQUEST
 * Get subcommands fill into %next_status  array.
 
-###Login
+### Login
 
 * OPENBMC （xCAT::OPENBMC->new）
     - Generate request use HTTP::Request
@@ -91,13 +91,13 @@ When send request bmc ip, username, password are needed. Create a new table ‘o
             end while (wait_for_next_response)
         end while (1)
 
-###Wait for response
+### Wait for response
 
 * Get response in while loop
 * Compare ID to get node name
 * Deal with response. If status is ‘OK’, go to next step, cur_status = RPOWER_ON_REQUEST. Or, return with error message.
 
-###Send subcommand request
+### Send subcommand request
 
 * Check cur_status
 * Get cur_url and pop first sub_url, generate url to send. If there is no cur_url, use url in %status_info.
@@ -105,7 +105,7 @@ When send request bmc ip, username, password are needed. Create a new table ‘o
 * Change cur_status to xxxx_RESPONSE
 * Wait for response
 
-###Deal with response
+### Deal with response
 
 * Check if there is info want to get
 * If get, go next step. If not, check @sub_url whether empty.
