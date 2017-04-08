@@ -30,7 +30,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | IBM Power S822LC for HPC    |   RHEL 7.3             |  
 | IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
-| IBM Power S822LC for HPC    |   SLES 12 SP2(bug#2322)|
+| IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue](https://github.com/xcat2/xcat-core/issues/2322)|
 | IBM Power 750               |   RHEL 7.3             |
 | IBM Power 750               |   RHEL 6.9             |
 | IBM Power 750               |   SLES 11 SP4          |
@@ -39,7 +39,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
-| iDataPlex M4 DX360          |   SLES 12 SP2(bug#2322)|
+| iDataPlex M4 DX360          |   SLES 12 SP2 [Issue](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
 
@@ -48,3 +48,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
  
 
 ## Restrictions and Known Issues
+
+* [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322) Failed to install SN in SLES 12.2 (ppc64le and x86_64)
