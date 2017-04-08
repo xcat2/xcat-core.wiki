@@ -43,6 +43,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+* [Issue #2706](https://github.com/xcat2/xcat-core/issues/2706) rflash causes node to become unstable after flashing firmware
+
  
 
 ## Restrictions and Known Issues
