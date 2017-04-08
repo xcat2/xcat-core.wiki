@@ -1,5 +1,5 @@
 ## News
-  * Apr 7,  2017: [xCAT 2.13.3](XCAT_2.13.3_Release_Notes) released.
+  * Apr 07, 2017: [xCAT 2.13.3](XCAT_2.13.3_Release_Notes) release is postponed.
   * Feb 24, 2017: [xCAT 2.13.2](XCAT_2.13.2_Release_Notes) released.
   * Jan 13, 2017: [xCAT 2.13.1](XCAT_2.13.1_Release_Notes) released.
   * Dec 09, 2016: [xCAT 2.13](XCAT_2.13_Release_Notes) released.
