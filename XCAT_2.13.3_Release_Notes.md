@@ -9,11 +9,11 @@
 
 #### Highlighted Functions
 
-* OpenBMC support(experimental)
+* OpenBMC support (Alpha level code)
   * rpower on/off/boot/reset/state
   * rcons
 
-* Add option '-C|--cleanup' for rmdef to perform additional cleanup by running **nodeset offline**
+* Add option `-C|--cleanup` for rmdef to perform additional cleanup by running **nodeset offline**
 
 ## xCAT Documentation
 
