@@ -20,7 +20,7 @@ High Level summary of completed and upcoming functions for xCAT 2.13.x.  See ind
 | 2.13.0        | Dec 9, 2016  | [xCAT 2.13.0 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/12?closed=1) |
 | 2.13.1        | Jan 13, 2017  | [xCAT 2.13.1 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.1_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/22?closed=1) |
 | 2.13.2        | Feb 24, 2017  | [xCAT 2.13.2 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/25?closed=1)
-| 2.13.3        | Apr 7, 2017  | [xCAT 2.13.3 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/26?closed=1)  | 
+| 2.13.3        | ~~Apr 7, 2017~~ Apr 14, 2017  | [xCAT 2.13.3 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/26?closed=1)  | 
 | 2.13.4        | May 19, 2017  | TBD | TBD  | 
 | 2.13.5        | Jun 30, 2017  | TBD | TBD  | 
 | 2.13.6        | Aug 11, 2017  | TBD | TBD | 
