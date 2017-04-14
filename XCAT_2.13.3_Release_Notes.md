@@ -9,6 +9,8 @@
 
 #### Highlighted Functions
 
+* rflash stability improved for updating firmware on S822LC for HPC OpenPower Servers
+
 * OpenBMC support (Alpha level code)
   * rpower on/off/boot/reset/state
   * rcons
@@ -52,11 +54,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+* [Issue #2706](https://github.com/xcat2/xcat-core/issues/2706) rflash causes node to become unstable after flashing firmware
+
 * [Issue #2856](https://github.com/xcat2/xcat-core/issues/2856) nodes provisioned with redhat osimages created by xCAT 2.12.3 or earlier missed yum repo to MN in xCAT 2.12.4 or later
 
 * [Issue #2757](https://github.com/xcat2/xcat-core/issues/2757) "remoteshell" postscript complains "chown: invalid group: 'root:ssh_keys'" and "Permissions 0640 for '/etc/ssh/ssh_host_dsa_key' are too open" on sles11.4
-
-* [Issue #2706](https://github.com/xcat2/xcat-core/issues/2706) rflash causes node to become unstable after flashing firmware
 
 * [Issue #2657](https://github.com/xcat2/xcat-core/issues/2657) makehosts erroneously deletes entries from /etc/hosts
 
