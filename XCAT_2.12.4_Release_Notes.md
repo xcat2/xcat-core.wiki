@@ -95,7 +95,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * [Issue 2856](https://github.com/xcat2/xcat-core/issues/2856) nodes provisioned with redhat osimages created by xCAT 2.12.3 or earlier missed yum repo to MN in xCAT 2.12.4 or later.
 
-    The work around is to rerun copycds against the redhat isos.
+    The work around is to rerun copycds against the redhat isos. Had been included in [2.13.3 release](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.3_Release_Notes).
 
 * [Issue 1937](https://github.com/xcat2/xcat-core/issues/1938) nodeset nodename boot forgets what the node is provisioned with
 
