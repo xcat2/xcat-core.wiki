@@ -72,6 +72,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
+* [Issue 2856](https://github.com/xcat2/xcat-core/issues/2856) nodes provisioned with redhat osimages created by xCAT 2.12.3 or earlier missed yum repo to MN in xCAT 2.12.4 or later.
+
+    The work around is to rerun copycds against the redhat isos. Had been included in 2.13.3 release.
+
 * [Issue 2422](https://github.com/xcat2/xcat-core/issues/2422) Genesis missing commands
 
   Fixed with pull request [#2424](https://github.com/xcat2/xcat-core/pull/2424) and will be included in the next release.  Please take the development snapshot build as possible work around **or** patch the code manually and run `mknb <arch>`
