@@ -93,9 +93,14 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
+* [Issue 2856](https://github.com/xcat2/xcat-core/issues/2856) nodes provisioned with redhat osimages created by xCAT 2.12.3 or earlier missed yum repo to MN in xCAT 2.12.4 or later.
+
+    The work around is to rerun copycds against the redhat isos.
+
 * [Issue 1937](https://github.com/xcat2/xcat-core/issues/1938) nodeset nodename boot forgets what the node is provisioned with
 
 * [Issue 2128](https://github.com/xcat2/xcat-core/issues/2128) Briggs & Stratton - xCAT Genesis is unable to recognize any networks other than loopback
 
 * [Issue 2130](https://github.com/xcat2/xcat-core/issues/2130) [CUSTOMER] the old diskless image built by xCAT can not be used after xcat 2.12.2
+
 
