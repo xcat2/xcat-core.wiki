@@ -4,7 +4,7 @@
 
 #### Operating System Support 
 
-* RHELS 6.8 (ppc64, x86_64)
+* RHELS 6.9 (ppc64, x86_64)
   * Diskful / Diskless OS deployment
 
 #### Highlighted Functions
