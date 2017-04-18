@@ -12,6 +12,7 @@ Looking for older releases? [Older Release Information](xCAT_Older_ReleaseInform
 
 ## Wish List 
 * [Wish List for xCAT](Wish_List_for_xCAT_2)
+* [Wish List for xCAT FVT](Wish_List_for_xCAT_FVT)
 
 ## Security Notices
 
