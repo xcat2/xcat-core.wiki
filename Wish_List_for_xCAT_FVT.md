@@ -50,6 +50,7 @@
     * Using “#INCLUDE” label.
     * Support bundle priority.
     * Manage the case not existed in bundle.
+    * Generate bundle for specific purpose. Such like for specific hardware device or for specific business project. 
   * Enhance automation infrastructure to support more test requirement, including hardware and network. (p2)
     * To support discovery test.
     * To support specific hardware test.
