@@ -9,12 +9,12 @@
 
 #### Highlighted Functions
 
-* OpenBMC support (Alpha level code)
+* OpenBMC support (Alpha level code)  
   * rspconfig ip/netmask/gateway
   * rsetboot net/hd/cd/def/status 
   * rinv model/serial/dimm/cpu/vpd/firm/uuid/guid/all
 
-* WSP support
+* WSP EUH support  
   * PGS Alpha1 diskless and diskful OS deployment
   * bmcsetup to not run user configuration related function through ipmi in-band 
 
