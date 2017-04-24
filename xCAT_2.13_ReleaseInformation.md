@@ -2,10 +2,8 @@
 
 High Level summary of completed and upcoming functions for xCAT 2.13.x.  See individual release notes for more details. 
 
-### In plan...
-
-* RHV 4.1(2.13.4)
-* makedhcp performance improvement
+### The scheduled functions will be supported in next release(2.13.4 in May 19, 2017)  
+Please reference the [2.13.4 Pre-Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.4_Pre-Release_Notes) for more information.
 
 ### Completed 
 
