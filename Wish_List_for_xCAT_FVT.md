@@ -61,6 +61,7 @@
   * Learning hot automation tools (p3)
 
 ## Leverage CI to do quick verification for pull request  (p3)
+  * To verify if a pull request follow expected process. 
   * To check syntax
   * To do build
   * To check xcat basic function, such like checking xcatd daemon, xcat DB and so on.
