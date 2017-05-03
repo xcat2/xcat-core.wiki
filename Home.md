@@ -11,7 +11,7 @@ Looking for older releases? [Older Release Information](xCAT_Older_ReleaseInform
 * [xCAT Designs](XCAT 2 Mini Designs for New Features)
 
 ## Wish List 
-* [Wish List for xCAT](Wish_List_for_xCAT_2)
+* [Wish List for xCAT](https://github.com/xcat2/xcat-process/blob/master/xcat_wish_list_for_2017_and_further.md)
 * [Wish List for xCAT FVT](Wish_List_for_xCAT_FVT)
 
 ## Security Notices
