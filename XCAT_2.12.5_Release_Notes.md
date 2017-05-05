@@ -1,4 +1,6 @@
-This is a limited release for the IBM Power 775 team.  Community members should NOT use this and use the latest version of xCAT.  Currently 2.13.X at the time of this post. [2.13 Release Information](https://github.com/xcat2/xcat-core/wiki/xCAT_2.13_ReleaseInformation)
+This is a limited release for the IBM Power 775 team.  
+
+Community users should NOT use this build and use the latest version of xCAT.   At this time, the latest release is 2.13.X [2.13 Release Information](https://github.com/xcat2/xcat-core/wiki/xCAT_2.13_ReleaseInformation)
 
 ## xCAT Documentation
 
