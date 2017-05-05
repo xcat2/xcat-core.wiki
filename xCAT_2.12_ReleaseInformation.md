@@ -4,6 +4,9 @@ High Level summary of completed functions for xCAT 2.12.x.  See individual relea
 
 ### Completed 
 
+**2.12.5** 
+* Special release only to be used by Power775 Team.  Limited testing done. 
+
 **2.12.4** 
 * RHELS 7.3 OS support
 * ``noboot`` option to control discovery deployment on correct network interfaces 
@@ -43,4 +46,4 @@ High Level summary of completed functions for xCAT 2.12.x.  See individual relea
 | 2.12.2        | Aug 19, 2016  | [xCAT 2.12.2 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.12.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/17?closed=1) | 
 | 2.12.3        | Sep 30, 2016  | [xCAT 2.12.3 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.12.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/18?closed=1) |
 | 2.12.4        | Nov 11, 2016  | [xCAT 2.12.4 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.12.4_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/19?closed=1) |
-
+| 2.12.5        | May 5, 2017  | [xCAT 2.12.5 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.12.5_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/23?closed=1) |
