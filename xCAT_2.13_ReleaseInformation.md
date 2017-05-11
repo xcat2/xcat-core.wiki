@@ -26,5 +26,6 @@ Please reference the [2.13.4 Pre-Release Notes](https://github.com/xcat2/xcat-co
 | 2.13.6        | Aug 11, 2017  | TBD | TBD | 
 | 2.13.7        | Sept 22, 2017  | TBD | TBD | 
 | 2.13.8        | Nov, 3, 2017  | TBD | TBD | 
-
-
+| 2.13.9        | Dec, 15, 2017  | TBD | TBD | 
+| 2.13.10       | Jan 27, 2017  | TBD | TBD | 
+| 2.13.11       | Mar, 9, 2018  | TBD | TBD | 
