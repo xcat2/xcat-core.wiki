@@ -7,7 +7,7 @@
     * Check the status (CPU/memory/disk space) of hypervisor by script. **(p1)**
           
 ## Increase test cases
-  * Work out a rule about how to write a test case, such like must clean up environment and how to handle multiple platforms. **(p1)** **[DONE]**
+  * Work out a rule about how to write a test case, such like must clean up environment and how to handle multiple platforms. **(p1)** ``DONE``
   * Add test case depending on customer’s feedback. **(p1)**  ``in progress``
     * Go through github or mail list, add cases for the issues have been resolved.
   * Add test case for new feature. **(p1)**   ``in progress``
