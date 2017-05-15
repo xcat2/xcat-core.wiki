@@ -63,3 +63,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 
 ## Restrictions and Known Issues
+
+* [Issue #2578](https://github.com/xcat2/xcat-core/issues/2578) `makehosts` and `confignics` need to Regular Expression handling for nicips in nics table 
