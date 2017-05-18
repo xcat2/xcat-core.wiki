@@ -1,5 +1,3 @@
-# 2.13.4 Pre Release Notes (GA Date: 5/19/17 )
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
@@ -8,21 +6,15 @@
 
 * RHV 4.1 (ppc64le) Diskful OS deployment
 
-
 #### Highlighted Functions
 
 * OpenBMC support (Alpha level code)  
-  * rspconfig ip/netmask/gateway
-  * rsetboot net/hd/cd/def/status 
-  * rinv model/serial/dimm/cpu/vpd/firm/uuid/guid/all
+  * rinv
+  * bmcdiscover
+  * rinstall
 
 * WSP EUH support  
   * PGS Alpha1 diskless and diskful OS deployment
-  * bmcsetup to not run user configuration related function through ipmi in-band 
-
-* makedhcp performance enhancemement(Phase 1)
-
-* nodeset performance enhancement(Phase 1)
 
 ## xCAT Documentation
 
