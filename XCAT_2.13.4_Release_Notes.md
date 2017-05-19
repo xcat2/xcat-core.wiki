@@ -52,7 +52,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
-* [Issue #2908](https://github.com/xcat2/xcat-core/issues/2908) Special processing for Firestone firmware update from v810 to v820 
+* [Issue #2908](https://github.com/xcat2/xcat-core/issues/2908) Special processing for S822LC (8335-GTA, "Firestone") firmware update from v810 to v820 
 * [Issue #3047](https://github.com/xcat2/xcat-core/issues/3047) Regular Expression broken it lastest development build 5/12/17
 * [Issue #3042](https://github.com/xcat2/xcat-core/issues/3042) confignetwork does not support capital letter in nictypes
 * [Issue #2905](https://github.com/xcat2/xcat-core/issues/2905) xcatd 3002 port disappear
