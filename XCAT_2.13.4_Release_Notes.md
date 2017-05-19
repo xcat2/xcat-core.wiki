@@ -4,17 +4,16 @@
 
 #### Operating System Support 
 
-* RHV 4.1 (ppc64le) Diskful OS deployment
+* RHEV 4.1 (ppc64le) Diskful OS deployment
 
 #### Highlighted Functions
 
-* OpenBMC support (Alpha level code)  
+* OpenBMC support (Alpha, use at your own risk)
   * rinv
   * bmcdiscover
   * rinstall
 
-* WSP EUH support  
-  * PGS Alpha1 diskless and diskful OS deployment
+* Power9 Early Hardware Support
 
 ## xCAT Documentation
 
@@ -53,16 +52,12 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+* [Issue #2908](https://github.com/xcat2/xcat-core/issues/2908) Special processing for Firestone firmware update from v810 to v820 
 * [Issue #3047](https://github.com/xcat2/xcat-core/issues/3047) Regular Expression broken it lastest development build 5/12/17
-
 * [Issue #3042](https://github.com/xcat2/xcat-core/issues/3042) confignetwork does not support capital letter in nictypes
-
 * [Issue #2905](https://github.com/xcat2/xcat-core/issues/2905) xcatd 3002 port disappear
-
 * [Issue #2795](https://github.com/xcat2/xcat-core/issues/2795) performing yum update xCAT* overwrote our log rotate settings
-
 * [Issue #2794](https://github.com/xcat2/xcat-core/issues/2794) Nodeset fails to generate /tftpboot config files if ip attribute is not set 
-
 * [Issue #2636](https://github.com/xcat2/xcat-core/issues/2636) xcat command returns 0 when cmd fails due authorization 
 
 
