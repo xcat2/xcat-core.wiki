@@ -53,6 +53,18 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+* [Issue #3047](https://github.com/xcat2/xcat-core/issues/3047) Regular Expression broken it lastest development build 5/12/17
+
+* [Issue #3042](https://github.com/xcat2/xcat-core/issues/3042) confignetwork does not support capital letter in nictypes
+
+* [Issue #2905](https://github.com/xcat2/xcat-core/issues/2905) xcatd 3002 port disappear
+
+* [Issue #2795](https://github.com/xcat2/xcat-core/issues/2795) performing yum update xCAT* overwrote our log rotate settings
+
+* [Issue #2794](https://github.com/xcat2/xcat-core/issues/2794) Nodeset fails to generate /tftpboot config files if ip attribute is not set 
+
+* [Issue #2636](https://github.com/xcat2/xcat-core/issues/2636) xcat command returns 0 when cmd fails due authorization 
+
 
 ## Restrictions and Known Issues
 
