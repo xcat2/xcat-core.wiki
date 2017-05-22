@@ -17,6 +17,8 @@
 
 * makedhcp performance enhancemement(Code merge in)
 
+* new xcat-test verification and fixing
+
 * Mellanox ZTP based discover 
 
 * nodeset performance enhancement(Phase 2)
