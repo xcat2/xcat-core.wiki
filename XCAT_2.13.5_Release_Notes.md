@@ -19,7 +19,7 @@
 
 * new xcat-test verification and fixing
 
-* Mellanox ZTP based discover 
+* Mellanox cumulus switch ZTP based discovery and auto-configuration 
 
 * nodeset performance enhancement(Phase 2)
   * Use process for multiple nodes to improve the performance
