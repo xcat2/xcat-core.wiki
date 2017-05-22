@@ -24,6 +24,12 @@
 * nodeset performance enhancement(Phase 2)
   * Use process for multiple nodes to improve the performance
 
+* zz FSP investigation
+
+* CORAL hardware/switch discovery process
+  * the DHCP dynamic range
+  * DHCP relay
+
 * network configuration interface:
   * use confignetwork as the only interface for user
   * the usage, document...
