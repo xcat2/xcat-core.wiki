@@ -8,7 +8,7 @@ Note: this wiki is only for release information, designs, wish lists, and securi
 Looking for older releases? [Older Release Information](xCAT_Older_ReleaseInformation) 
 
 ## Mini-Designs
-* [xCAT Designs](XCAT 2 Mini Designs for New Features)
+* [xCAT Designs](XCAT-2-Mini-Designs-for-New-Features)
 
 ## Wish List 
 * [Wish List for xCAT](https://github.com/xcat2/xcat-process/blob/master/xcat_wish_list_for_2017_and_further.md)
