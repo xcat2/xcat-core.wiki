@@ -23,6 +23,7 @@ Table of Contents
 
 ## xCAT 2.13 Mini-Designs
   * [OpenBMC support](openbmc_support) (Xu Wei)
+  * [ONIE switch](mini-design-of-ZTP-based-onie-switch-discovery-and-configuration) (Yang Song)
 
 ## xCAT 2.12 Mini-Designs
   * [Switch-based switch discovery](minidesign Switch-based switch discovery) (Casandra Qiu)
@@ -228,7 +229,6 @@ Table of Contents
   * [CRHS-like_function](CRHS-like_function) 
   * [getmacs/rnetboot enhancement](Getmacs_and_rnetboot_enhancement) 
   * [OS_Deployment_Monitoring_And_Automatic_Retry](OS_Deployment_Monitoring_And_Automatic_Retry) 
-
 
 
 
