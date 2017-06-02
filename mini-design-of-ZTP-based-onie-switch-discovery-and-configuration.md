@@ -13,6 +13,7 @@ Object name: mid05tor10
 and run "makehosts" on mn
  
 2. After run "makedhcp -n" on MN, the /etc/dhcp/dhcpd.conf on MN looks like: 
+````
 [root@fs3 ~]# cat /etc/dhcp/dhcpd.conf
 #xCAT generated dhcp configuration
 option conf-file code 209 = text;
@@ -136,7 +137,9 @@ shared-network enP3p3s0 {
     range dynamic-bootp 172.20.253.100 172.20.253.200;
   } # 172.20.0.0/255.255.0.0 subnet_end
 } # enP3p3s0 nic_end
- 
+
+```` 
+
 3. plug in the mgt interface of onie switch to core or mid switch and power on it
  
 Prequisites:
@@ -157,6 +160,7 @@ the script to obtain the switch information, such as mac of mgt interface, arch 
  
 on success the switch definition will be updated with the information in the "findme" request, then notify the switch that it has been discovered.
  
+````
 [root@fs3 ~]# lsdef mid05tor10
 Object name: mid05tor10
     arch=armv7l
@@ -169,7 +173,8 @@ Object name: mid05tor10
     switch=mgmtsw01
     switchport=10
     usercomment=Edgecore Networks Switch
- 
+ ````
+
 (2) establish a TCP connection to xcatd(3001) on MN to (send request and) listen to any response from MN(like minixcatd.awk)(TODO).
     if receive discovery success notification from MN, "ifdown+ifup" the mgt interface to apply the specified ip address to mgt interface, goto step (3)
     otherwise, retry "documulusdiscovery" until success or exceed maximum retry times.
