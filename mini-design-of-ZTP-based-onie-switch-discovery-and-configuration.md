@@ -1,5 +1,6 @@
 1.  predefine switch on MN according to the network plan:
- 
+
+```` 
 [root@fs3 ~]# lsdef mid05tor10
 Object name: mid05tor10
     groups=switch
@@ -8,7 +9,7 @@ Object name: mid05tor10
     switch=mgmtsw01
     switchport=10
     usercomment=Edgecore Networks Switch
- 
+ ````
 and run "makehosts" on mn
  
 2. After run "makedhcp -n" on MN, the /etc/dhcp/dhcpd.conf on MN looks like: 
