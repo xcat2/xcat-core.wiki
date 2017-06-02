@@ -153,10 +153,10 @@ Just like xCAT-genesis-scripts/bin/doxcat, the workflow is:
 (1)  documulusdiscovery
 draft version: https://github.com/xcat2/xcat-core/pull/3129
 the script to obtain the switch information, such as mac of mgt interface, arch , mts. serial number, then build a "findme" request including the switch information, and send the request to MN:3001 via UDP:301. Upon xcatd on MN receive this "findme" request, the mac address in the "findme" request will be looked up in the mac table of the parent switch "mgmtsw01" to find the switch port on the parent switch, then look up the predefined switch definition in xCAT DB according to the "switch" and "switchport". 
-=================
+````
     switch=mgmtsw01
     switchport=10
-=================
+````
  
 on success the switch definition will be updated with the information in the "findme" request, then notify the switch that it has been discovered.
  
@@ -175,26 +175,26 @@ Object name: mid05tor10
     usercomment=Edgecore Networks Switch
  ````
 
-(2) establish a TCP connection to xcatd(3001) on MN to (send request and) listen to any response from MN(like minixcatd.awk)(TODO).
-    if receive discovery success notification from MN, "ifdown+ifup" the mgt interface to apply the specified ip address to mgt interface, goto step (3)
-    otherwise, retry "documulusdiscovery" until success or exceed maximum retry times.
-                     If still cannot be discovered until maximum retry times, run "ztp -R" and exit, there should be messages in the clusters.log on MN to make the admin aware of this.
+(2) establish a TCP connection to xcatd(3001) on MN to (send request and) listen to any response from MN(like minixcatd.awk)(TODO).  
+    * if receive discovery success notification from MN, "ifdown+ifup" the mgt interface to apply the specified ip address to mgt interface, goto step (3)   
+    * otherwise, retry "documulusdiscovery" until success or exceed maximum retry times.   
+    * If still cannot be discovered until maximum retry times, run "ztp -R" and exit, there should be messages in the clusters.log on MN to make the admin aware of this.
     
  
-(3). onieztp(should better be renamed to configonie)
-     draft version: https://github.com/xcat2/xcat-core/pull/3085
-     perform the basic configuration of the switch, including:
-      a. Add Debian Repositories(this requires public internet access, which is not the case in most cluster)
-      b. pull root ssh keys, config passwordless, should better make sure compute nodes cannot ssh the switch without password.(TODO)
-      c. enable and config snmpd
-      d. config base interface, including
-          I.create default bridge
-          II.create interfaces for data ports and attach them to the bridge
-      e. config the static network configuration for mgt interface, should better leverage "confignics -s"(TODO)
-     The configonie should better be idempotent to avoid to affect the switch which has been configured sometime before.(TODO)
-     Notify the MN the status of configuration.(TODO)
+(3). onieztp(should better be renamed to configonie)   
+     draft version: https://github.com/xcat2/xcat-core/pull/3085   
+     perform the basic configuration of the switch, including:  
+      a. Add Debian Repositories(this requires public internet access, which is not the case in most cluster)   
+      b. pull root ssh keys, config passwordless, should better make sure compute nodes cannot ssh the switch without password.(TODO)   
+      c. enable and config snmpd   
+      d. config base interface, including   
+          * I.create default bridge   
+          * II.create interfaces for data ports and attach them to the bridge   
+      e. config the static network configuration for mgt interface, should better leverage "confignics -s"(TODO)   
+     The configonie should better be idempotent to avoid to affect the switch which has been configured sometime before.(TODO)    
+     Notify the MN the status of configuration.(TODO)   
  
- (4). enable chain in ztp based switch discovery process (TODO, NICE TO HAVE)
+ (4). enable chain in ztp based switch discovery process (TODO, NICE TO HAVE)   
  (5). what if we convert this discovery and configuration workflow to a systemd/sysvinit service unit in cumulus?(TODO, NEED TO EVALUATE)
  
  
