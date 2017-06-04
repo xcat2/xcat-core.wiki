@@ -60,11 +60,11 @@
   * Report auto test result to slack quickly. (p3)   
   * Learning hot automation tools (p3)
 
-## Leverage CI to do quick verification for pull request  (p3)  ``in progress``
-  * To verify if a pull request follow expected process. 
-  * To check syntax
-  * To do build
-  * To check xcat basic function, such like checking xcatd daemon, xcat DB and so on.
+## Leverage CI to do quick verification for pull request  (p3)  
+  * To verify if a pull request follow expected process. ``in progress``
+  * To check syntax    ``in progress``
+  * To do build   ``in progress``
+  * To check xcat basic function, such like checking xcatd daemon, xcat DB and so on.  ``in progress``
   * Set up a build service to build xCAT package depending on specific requirement, such like for specific repo.  
  
 
