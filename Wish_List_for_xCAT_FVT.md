@@ -3,7 +3,7 @@
   * Resolve unstable problem of VMs in automation environment. (one possible solution is using RHEV). **(p1)** ``DONE``
   * Modify unstable test cases. (such like nodeset_cmdline and so on). **(p1)**  ``in progress``
   * Make sure the same build run 7 times with the same regression result. (redhat+ppc64le has the highest priority, then SLES, ubuntu) **(p1)** ``Almost done, now the timing issue focus on xCAT product itself``
-  * Make sure all automation hardware are in good condition and can be monitored.
+  * Make sure all automation hardware are in good condition and can be monitored.   ``in progress``
     * Check the status (CPU/memory/disk space) of hypervisor by script. **(p1)**
           
 ## Increase test cases
@@ -60,7 +60,7 @@
   * Report auto test result to slack quickly. (p3)   
   * Learning hot automation tools (p3)
 
-## Leverage CI to do quick verification for pull request  (p3)
+## Leverage CI to do quick verification for pull request  (p3)  ``in progress``
   * To verify if a pull request follow expected process. 
   * To check syntax
   * To do build
