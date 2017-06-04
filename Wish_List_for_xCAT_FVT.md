@@ -38,11 +38,11 @@
  
 ## Enhance automation framework
   * Work out a step by step to debug problem in automation environment. **(p1)**  ``DONE``
-  * How to verify a new test case in non-production environment. **(p1)**
+  * How to verify a new test case in non-production environment. **(p1)**    ``in progress``
   * Reduce the running time of regression project. **(p1)**
   * Make it easier to prepare a xcattest configuration file **(p1)**  ``in progress``
     * Make it easier to find out the error caused by xcattest configuration file or new build in automation environment.
-  * Make it easier for developer to do unit test **(p1)**
+  * Make it easier for developer to do unit test **(p1)**    ``in progress``
   * Using Jenkins API to add /delete/switch projects. **(p1)**
   * Refine test report to including more useful information to debug. (p2)
     * To highlight the people who checked in code during last day.
