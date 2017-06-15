@@ -38,6 +38,11 @@
   * the framework for copycds
   * the framework for deploying RH on x86 VMs
 
+* [**xcat-deps**] `ipmitool-xcat` package updated to version 1.8.18 for the following OS
+     * RHEL7.x
+     * SLES12.x
+     * Ubuntu14.04.x
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
