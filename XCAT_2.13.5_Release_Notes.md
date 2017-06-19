@@ -82,3 +82,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 
 ## Restrictions and Known Issues 
+[Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing' to `disabled', rpower failed to power previous created KVM guest on
