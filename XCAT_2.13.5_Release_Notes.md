@@ -43,7 +43,7 @@
      * SLES12.x
      * Ubuntu14.04.x
 
-* [**xcat-deps**] `conserver-cat` package updated to version 8.2.1  
+* [**xcat-deps**] `conserver-xcat` package updated to version 8.2.1  
 
 ## xCAT Documentation
 
