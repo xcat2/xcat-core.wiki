@@ -33,12 +33,12 @@
     * Daily regression   ``DONE``
     * Manual test : against specific hardware, os provision against physical machine, discovery. **(p1)**
     * Release process   ``DONE``
-  * Work out a check list for 3.1, including acceptance criteria.   **(p1)**  ``in progress``
+  * Work out a check list for 3.1, including acceptance criteria.   **(p1)**  ``DONE``
   * Automated the 3.1.3 release process (p2)
  
 ## Enhance automation framework
   * Work out a step by step to debug problem in automation environment. **(p1)**  ``DONE``
-  * How to verify a new test case in non-production environment. **(p1)**    ``in progress``
+  * How to verify a new test case in non-production environment. **(p1)**    ``DONE``
   * Reduce the running time of regression project. **(p1)**
   * Make it easier to prepare a xcattest configuration file **(p1)**  ``in progress``
     * Make it easier to find out the error caused by xcattest configuration file or new build in automation environment.
