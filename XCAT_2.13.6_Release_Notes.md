@@ -27,7 +27,11 @@
 * network configuration interface:
   * ~~~use confignetwork as the only interface for user~~~
   * ~~~the usage, document...~~~
-  * ~~~use confignetwork to config static ip for installnic and secondary nic~~~
+  * ~~~use confignetwork to config static ip for installnic and secondary nic~~~'
+  * niccustomscripts
+  * refine xCAT network scripts related document
+
+* xCAT MN migration steps verification
 
 * new xCAT prototype:
   * the framework for copycds
