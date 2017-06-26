@@ -11,28 +11,16 @@
   * rflash (TBD, depended on Firmware team)
   * simulation environment to provide supposed RESTful interface
 
-* WSP EUH support  
-  * Hardware discovery
-  * bmcsetup 
-
 * makedhcp performance enhancemement(Code merge in)
 
 * new xcat-test verification and fixing
+
+* service node pool for rhels7 ppc64le diskless
 
 * Mellanox cumulus switch ZTP based discovery and auto-configuration 
 
 * nodeset performance enhancement(Phase 2)
   * Use process for multiple nodes to improve the performance
-
-* zz FSP investigation
-
-* CORAL hardware/switch discovery process
-  * the DHCP dynamic range
-  * DHCP relay
-
-* network configuration interface:
-  * use confignetwork as the only interface for user
-  * the usage, document...
 
 * new xCAT prototype:
   * the framework for copycds
