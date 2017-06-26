@@ -8,13 +8,12 @@
 
 * OpenBMC support (Alpha level code)  
   * rflash (TBD, depended on Firmware team)
-  * simulation environment to provide supposed RESTful interface
+  * rsetboot
+  * rspconfig ip/netmask/gateway
 
 * WSP EUH support
   * Hardware discovery
-  * bmcsetup
-
-* Mellanox cumulus switch ZTP based discovery and auto-configuration 
+  * bmcsetup 
 
 * nodeset performance enhancement(Phase 3)
   * Dispatch request to the specified service nodes
@@ -26,8 +25,9 @@
   * DHCP relay
 
 * network configuration interface:
-  * use confignetwork as the only interface for user
-  * the usage, document...
+  * ~~~use confignetwork as the only interface for user~~~
+  * ~~~the usage, document...~~~
+  * ~~~use confignetwork to config static ip for installnic and secondary nic~~~
 
 * new xCAT prototype:
   * the framework for copycds
