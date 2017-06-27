@@ -45,7 +45,7 @@
   * Make it easier for developer to do unit test **(p1)**    ``in progress``
   * Using Jenkins API to add /delete/switch projects. **(p1)**
   * Refine test report to including more useful information to debug. (p2)
-    * To highlight the people who checked in code during last day.
+    * To highlight the people who checked in code during last day. ``DONE``
   * How to maintain and categorize bundle files. Make it easier to add new test case and to invoke bundles.  (p2)
     * Using “#INCLUDE” label.    ``in progress``
     * Support bundle priority.
