@@ -6,21 +6,19 @@
 
 * OpenBMC support (Alpha level code)  
   * rvitals
-  * rflash (On-going, depended on Firmware team)
-  * OpenBMC simulation tool
 
-* Enhancement on self testing tool `xcat-test`
+* Enhancements to self testing tool `xcat-test`
 
-* Service node pool supporting for rhels7 ppc64le diskless
+* Service node pool support for rhels7 ppc64le diskless
 
 * Mellanox cumulus switch **ZTP** based discovery and auto-configuration
 
-* Performance enhancement
+* Performance enhancements
      * `makedhcp, makedns`: 
-       * Reduce the time costs of handling DB operation and name resolution.
+       * Reduce the time of handling DB operation and name resolution.
 
      * `nodeset`: 
-       * Processing `nodeset` request on large amounts of nodes in parallel
+       * Processing `nodeset` request on a large number of nodes in parallel
 
 * [**xcat-deps**] `ipmitool-xcat` package updated to version 1.8.18 for the following OS
      * RHEL7.x
