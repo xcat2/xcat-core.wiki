@@ -2,8 +2,12 @@
 
 High Level summary of completed and upcoming functions for xCAT 2.13.x.  See individual release notes for more details. 
 
-### The scheduled functions will be supported in next release(2.13.5 in June 30, 2017)  
-Please reference the [2.13.5 Pre-Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.5_Release_Notes) for more information.
+### In Plan
+
+* IBM Power Systems 822LC for HPC (mgt=[openbmc](https://github.com/openbmc/openbmc))
+* IBM Power Systems 822LC for BigData (mgt=ipmi) 
+    * Redfish 1.0 support (future)
+* Cumulus Linux ZTP 
 
 ### Completed 
 
