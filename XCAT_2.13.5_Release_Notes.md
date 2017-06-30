@@ -71,3 +71,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
 
 [Issue #3297](https://github.com/xcat2/xcat-core/issues/3297) rinstall could not set runcmd and runimg's currchain if using `rinstall <noderange> "runcmd=cmdtest,shell"`
+
+### Won't Fix
+
+[Issue #3358](https://github.com/xcat2/xcat-core/issues/3358) chdef of mgmt type from ipmi to openbmc does not move some required information
