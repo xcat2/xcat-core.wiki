@@ -6,23 +6,21 @@
 
 * OpenBMC support (Alpha level code)  
   * rvitals
-  * rflash (TBD, depended on Firmware team)
-  * simulation environment to provide supposed RESTful interface
+  * rflash (On-going, depended on Firmware team)
+  * OpenBMC simulation tool
 
-* makedhcp performance enhancemement(Code merge in)
+* Enhancement on self testing tool `xcat-test`
 
-* new xcat-test verification and fixing
+* Service node pool supporting for rhels7 ppc64le diskless
 
-* service node pool for rhels7 ppc64le diskless
+* Mellanox cumulus switch **ZTP** based discovery and auto-configuration
 
-* Mellanox cumulus switch ZTP based discovery and auto-configuration 
+* Performance enhancement
+     * `makedhcp, makedns`: 
+       * Reduce the time costs of handling DB operation and name resolution.
 
-* nodeset performance enhancement(Phase 2)
-  * Use process for multiple nodes to improve the performance
-
-* new xCAT prototype:
-  * the framework for copycds
-  * the framework for deploying RH on x86 VMs
+     * `nodeset`: 
+       * Processing `nodeset` request on large amounts of nodes in parallel
 
 * [**xcat-deps**] `ipmitool-xcat` package updated to version 1.8.18 for the following OS
      * RHEL7.x
@@ -71,3 +69,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues 
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
+
+[Issue #3297](https://github.com/xcat2/xcat-core/issues/3297) rinstall could not set runcmd and runimg's currchain if using `rinstall <noderange> "runcmd=cmdtest,shell"`
