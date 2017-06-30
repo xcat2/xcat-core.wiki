@@ -1,5 +1,3 @@
-# 2.13.5 Pre Release Notes (GA Date: 6/30/17)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
