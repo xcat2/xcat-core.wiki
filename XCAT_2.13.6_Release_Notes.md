@@ -20,6 +20,8 @@
 
 * Boston server verification
 
+* RH7.4 support
+
 * CORAL hardware/switch discovery process
   * the DHCP dynamic range
   * DHCP relay
