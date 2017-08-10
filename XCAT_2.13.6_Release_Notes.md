@@ -1,5 +1,3 @@
-# 2.13.6 Pre Release Notes (GA Date: 8/11/17)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
