@@ -13,13 +13,13 @@
   * Dispatch request to the specified service nodes with 'disjointdhcps'
   * Enhance the output of nodeset in hierarchical cluster
 
-* network configuration interface: confignetwork is the only interface to configure network on SN/CN
+* Network configuration interface: postscript **confignetwork** is the new interface to configure network adapters on SN/CN
 
 * For hardware discovery
-  * enhance bmcdiscover to use BMC MAC address to identify BMC with its host
-  * enhance "xcatprobe discovery" tool to do configuration check before starting hardware discovery
+  * Enhance bmcdiscover to use BMC MAC address to map BMC with its host
+  * Enhance "xcatprobe discovery" tool to do configuration check before starting hardware discovery
 
-* [**xcat-deps**] `xcat-genesis-base-ppc64` package based on Fedora 26 ppc64
+* [**xcat-deps**] Made new `xcat-genesis-base-ppc64` package based on Fedora 26 ppc64
 
 #### New Operating System Support 
 
