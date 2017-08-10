@@ -5,39 +5,32 @@
 #### Highlighted Functions
 
 * OpenBMC support (Alpha level code)  
-  * rflash (TBD, depended on Firmware team)
-  * rsetboot
-  * rspconfig ip/netmask/gateway
-
-* WSP EUH support
-  * Hardware discovery
-  * bmcsetup 
+  * rflash list/upload/acitvate/delete/check
+  * rsetboot net/hd/def
+  * rspconfig retrieve OpenBMC ip/netmask/gateway information 
 
 * nodeset performance enhancement(Phase 3)
-  * Dispatch request to the specified service nodes
+  * Dispatch request to the specified service nodes with 'disjointdhcps'
+  * Enhance the output of nodeset in hierarchical cluster
 
-* Boston server verification
+* network configuration interface: confignetwork is the only interface to configure network on SN/CN
 
-* RH7.4 support
-
-* CORAL hardware/switch discovery process
-  * the DHCP dynamic range
-  * DHCP relay
-
-* network configuration interface:
-  * ~~~use confignetwork as the only interface for user~~~
-  * ~~~the usage, document...~~~
-  * ~~~use confignetwork to config static ip for installnic and secondary nic~~~'
-  * niccustomscripts
-  * refine xCAT network scripts related document
+* For hardware discovery
+  * enhance bmcdiscover to use BMC MAC address to identify BMC with its host
+  * enhance "xcatprobe discovery" tool to do configuration check before starting hardware discovery
 
 * xCAT MN migration steps verification
 
-* new xCAT prototype:
-  * the framework for copycds
-  * the framework for deploying RH on x86 VMs
+* [**xcat-deps**] `xcat-genesis-base-ppc64` package based on Fedora 26 ppc64
 
-* [**xcat-deps**] `xcat-genesis-base` package based on Fedora 26 ppc64(Will be GAed on 7/11)
+#### New Operating System Support 
+
+* RH7.4 support
+
+#### New hardware Support 
+
+* Boston server
+
 
 ## xCAT Documentation
 
