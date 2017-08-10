@@ -18,7 +18,6 @@
 
 * For hardware discovery
   * add document about the option '--sn' of bmcdiscover
-  * enhance bmcdiscover to use BMC MAC address to identify BMC with its host
   * enhance "xcatprobe discovery" tool to do configuration check on specified SN
 
 * The solution to switch Mellanox IB device to Ethernet mode
