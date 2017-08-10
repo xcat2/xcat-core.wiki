@@ -19,8 +19,6 @@
   * enhance bmcdiscover to use BMC MAC address to identify BMC with its host
   * enhance "xcatprobe discovery" tool to do configuration check before starting hardware discovery
 
-* xCAT MN migration steps verification
-
 * [**xcat-deps**] `xcat-genesis-base-ppc64` package based on Fedora 26 ppc64
 
 #### New Operating System Support 
