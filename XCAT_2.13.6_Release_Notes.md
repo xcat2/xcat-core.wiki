@@ -25,7 +25,7 @@
 
 #### New Operating System Support 
 
-* RH7.4 support
+* RH7.4
 
 #### New hardware Support 
 
