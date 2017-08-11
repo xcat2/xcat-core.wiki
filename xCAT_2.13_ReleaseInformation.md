@@ -11,11 +11,9 @@ High Level summary of completed and upcoming functions for xCAT 2.13.x.  See ind
 
 ### Completed 
 
-* nodeset command performance improvement (~30%) 
-* Basic support for iPDU power control (2.13.2) [#66](https://github.com/xcat2/xcat-core/issues/62)
-* ONIE switch support (2.13.1)
-* Garrison/Minsky Server Support (2.13.0)
-* RH6.9 (2.13.3)
+* nodeset command performance improvement (~60%) 
+* Boston Server Support (2.13.6)
+* RH7.4 (2.13.6)
 
 ## Release Schedule 
 
