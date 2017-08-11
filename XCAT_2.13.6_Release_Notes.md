@@ -66,6 +66,15 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
+[Issue #3409](https://github.com/xcat2/xcat-core/issues/3409)Makehosts doesn't seem to handle regex properly
+
+[Issue #3414](https://github.com/xcat2/xcat-core/issues/3414)incorrect petitboot configuration for nodeset shell in flat hierarchical
+
+[Issue #3094](https://github.com/xcat2/xcat-core/issues/3094)rinstall will hung when it failed to terminate sub process with SIGKILL
+
+[Issue #3297](https://github.com/xcat2/xcat-core/issues/3297)rinstall could not set runcmd and runimg's currchain if using “ rinstall noderange "runcmd=cmdtest,shell"”
+
+[Issue #3563](https://github.com/xcat2/xcat-core/issues/3563)makedhcp cannot dispatch the requesting to all available xcatd when the request is from service node
 
 [Issue #3602](https://github.com/xcat2/xcat-core/issues/3602)confignetwork cannot work when regular expression is used in nics table
 
