@@ -7,11 +7,12 @@ High Level summary of completed and upcoming functions for xCAT 2.13.x.  See ind
 * IBM Power Systems 822LC for HPC (mgt=[openbmc](https://github.com/openbmc/openbmc))
 * IBM Power Systems 822LC for BigData (mgt=ipmi) 
     * Redfish 1.0 support (future)
-* Cumulus Linux ZTP 
+* Enhance `xcatprobe discovery` to do pre-check for hardware discovery
 
 ### Completed 
 
 * nodeset command performance improvement (~60%) 
+* Cumulus Linux ZTP (2.13.5)
 * Boston Server Support (2.13.6)
 * RH7.4 (2.13.6)
 
