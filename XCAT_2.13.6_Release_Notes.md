@@ -67,6 +67,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+[Issue #3602](https://github.com/xcat2/xcat-core/issues/3602)confignetwork cannot work when regular expression is used in nics table
+[Issue #3408](https://github.com/xcat2/xcat-core/issues/3408)dodiscovery sending findme packet 4 times for each node
+[Issue #3460](https://github.com/xcat2/xcat-core/issues/3460) Changes required for 'rflash -c' to support more detailed firmware information for LC Big Data boxes
+[Issue #3535](https://github.com/xcat2/xcat-core/issues/3535)  rinstall/winstall -c doesn't open console
+
 
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
