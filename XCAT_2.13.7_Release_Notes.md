@@ -22,6 +22,8 @@
 
 * The solution to switch Mellanox IB device to Ethernet mode
 
+* SRIOV support for ESS VMs
+
 * xCAT MN migration steps verification
 
 * Cuda 9.0 and MOFED 4.2 Bate verification
