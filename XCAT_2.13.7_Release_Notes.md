@@ -11,10 +11,10 @@
   * **Notes: rpower 'reset/boot' is disabled for OpenBMC**
 
 * performance enhancement
-  * investigate and enhance hardware discovery process
-  * investigate and enhance xcat command such as nodeset/makedhcp in hierarchical cluster
-  * Add log for subroutine that access the Database
-  * investigate the performance of bmcdiscover in large cluster
+  * [investigate and enhance hardware discovery process](https://github.com/xcat2/xcat-core/pull/3885)
+  * [investigate and enhance nodeset in hierarchical cluster](https://github.com/xcat2/xcat-core/issues/3722)
+  * [Add log for subroutine that access the Database](https://github.com/xcat2/xcat-core/issues/3612)
+  * [investigate the performance of bmcdiscover in large cluster](https://github.com/xcat2/xcat-core/issues/3658)
 
 * For hardware discovery
   * [enhance "xcatprobe clusterstatus" tool to report cluster status during or after hardware discovery](https://github.com/xcat2/xcat-core/pull/3900)
