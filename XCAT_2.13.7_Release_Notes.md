@@ -5,8 +5,9 @@
 #### Highlighted Functions
 
 * OpenBMC support
-  * rspconfig to get OpenBMC ip/netmask/gateway/vlan
-  * rflash to update BMC/PNOR firmware
+  * rspconfig to get OpenBMC ip/netmask/gateway/vlan/hostname
+  * rspconfig to copy ssh keys and set hostname
+  * rflash to manage BMC/PNOR firmware
   * reventlog to read or clear event logs
   * **Notes: rpower 'reset/boot' is disabled for OpenBMC**
 
