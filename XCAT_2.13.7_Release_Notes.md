@@ -16,7 +16,7 @@
   * investigate the performance of bmcdiscover in large cluster
 
 * For hardware discovery
-  * [enhance "xcatprobe clusterstatus" tool to report cluster status](https://github.com/xcat2/xcat-core/pull/3900)
+  * [enhance "xcatprobe clusterstatus" tool to report cluster status during or after hardware discovery](https://github.com/xcat2/xcat-core/pull/3900)
   * [PDU discovery and ip/netmask/hostname configuration](https://github.com/xcat2/xcat-core/pull/3629)
 
 * For S822LC Big Data servers
