@@ -1,14 +1,13 @@
-# 2.13.7 Pre Release Notes (GA Date: 9/22/17)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
 
 #### Highlighted Functions
 
-* OpenBMC support (Alpha level code)  
-  * manpage/doc of rflash
-  * rspconfig to set OpenBMC ip/netmask/gateway/vlan
+* OpenBMC support
+  * rspconfig to get OpenBMC ip/netmask/gateway/vlan
+  * rflash to update BMC/PNOR firmware
+  * reventlog to read or clear event logs
 
 * performance enhancement
   * investigate and enhance hardware discovery process
@@ -17,21 +16,13 @@
   * investigate the performance of bmcdiscover in large cluster
 
 * For hardware discovery
-  * add document about the option '--sn' of bmcdiscover
-  * enhance "xcatprobe discovery" tool to do configuration check on specified SN
+  * [enhance "xcatprobe clusterstatus" tool to report cluster status](https://github.com/xcat2/xcat-core/pull/3900)
+  * [PDU discovery and ip/netmask/hostname configuration](https://github.com/xcat2/xcat-core/pull/3629)
 
-* The solution to switch Mellanox IB device to Ethernet mode
+* For S822LC Big Data servers
+  * [rflash support](https://github.com/xcat2/xcat-core/pull/3463)
 
-* SRIOV support for ESS VMs
-
-* xCAT MN migration steps verification
-
-* Cuda 9.0 and MOFED 4.2 Bate verification
-
-* FVT:
-  * test cases for hardware discovery
-  * test cases for IB+GPU
-  * CORAL E2E verification
+* SRIOV support for ESS VMs, please reference [Manage VM document](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/manage_vms.html) for more information.
 
 ## xCAT Documentation
 
@@ -72,6 +63,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 
 ## Restrictions and Known Issues 
+
+[Issue #274](https://github.com/xcat2/xcat-core/issues/274) rhels7.4/rhels7.2 diskless hang on Power S822LC
+
+[Issue #3870](https://github.com/xcat2/xcat-core/issues/3870) Running discover on the latest P9 Processor causes segmentation fault in dodiscovery
+
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
