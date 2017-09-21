@@ -14,6 +14,9 @@
   * refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.
 * For hardware discovery
   * enhance "xcatprobe clusterstatus" tool to report cluster status
+* For culumus switch
+  * culumus switch OS update
+  * configuration store and recovery
 * PEGAS 1.0
 
 ## xCAT Documentation
