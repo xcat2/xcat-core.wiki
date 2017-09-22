@@ -5,26 +5,28 @@
 #### Highlighted Functions
 
 * OpenBMC support
-  * rspconfig to get OpenBMC ip/netmask/gateway/vlan/hostname
-  * rspconfig to copy ssh keys and set hostname
-  * rflash to manage BMC/PNOR firmware
-  * reventlog to read or clear event logs
-  * **Notes: rpower 'reset/boot' is disabled for OpenBMC**
+  * `rspconfig`
+       * Get IP/Netmask/Gateway/VLAN/Hostname attributes
+       * `sshcfg` - ability to copy SSH keys to the BMC 
+  * `rflash` - flash/activate/manage OpenBMC firmware (BMC/PNOR) 
+  * `reventlog` - limited log reporting 
+  
+  * **Known Issue**: `rpower <> reset/boot` has been disabled for this release. [Issue #3966](https://github.com/xcat2/xcat-core/issues/3966)
 
-* performance enhancement
-  * [investigate and enhance hardware discovery process](https://github.com/xcat2/xcat-core/pull/3885)
-  * [investigate and enhance nodeset in hierarchical cluster](https://github.com/xcat2/xcat-core/issues/3722)
-  * [Add log for subroutine that access the Database](https://github.com/xcat2/xcat-core/issues/3612)
-  * [investigate the performance of bmcdiscover in large cluster](https://github.com/xcat2/xcat-core/issues/3658)
+* xCAT Performance Enhancements were made on the following functions:
+  * [Hardware Discovery](https://github.com/xcat2/xcat-core/pull/3885)
+  * [Running `nodeset` in Hierarchical Clusters](https://github.com/xcat2/xcat-core/issues/3722)
+  * [Logging to capture data for DB Access](https://github.com/xcat2/xcat-core/issues/3612)
+  * [Investigation of bmcdiscover performance in large clusters](https://github.com/xcat2/xcat-core/issues/3658)
 
 * For hardware discovery
-  * [enhance "xcatprobe clusterstatus" tool to report cluster status during or after hardware discovery](https://github.com/xcat2/xcat-core/pull/3900)
-  * [PDU discovery and ip/netmask/hostname configuration](https://github.com/xcat2/xcat-core/pull/3629)
+  * `xcatprobe clusterstatus` - Tool to help report discovery status during hardware discovery [#3900](https://github.com/xcat2/xcat-core/pull/3900)
+  * PDU discovery and configuration [#3629](https://github.com/xcat2/xcat-core/pull/3629)
 
-* For S822LC Big Data servers
-  * [rflash support](https://github.com/xcat2/xcat-core/pull/3463)
+* Support for IBM OpenPOWER S822LC for Big Data Servers
+  * [`rflash` support](https://github.com/xcat2/xcat-core/pull/3463)
 
-* SRIOV support for ESS VMs, please reference [Manage VM document](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/manage_vms.html) for more information.
+* SRIOV support for VMs, please reference [Manage VM documentation](http://xcat-docs.readthedocs.io/en/latest/guides/admin-guides/manage_clusters/ppc64le/virtual_machines/manage_vms.html) for more information.
 
 ## xCAT Documentation
 
