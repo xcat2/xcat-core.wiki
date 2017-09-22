@@ -65,6 +65,23 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+[Issue #3939](https://github.com/xcat2/xcat-core/issues/3939) makehosts does not understand tagged VLAN interfaces
+
+[Issue #3930](https://github.com/xcat2/xcat-core/issues/3930) SN will dispatch "nodeset <node> offline" command back to MN
+
+[Issue #3927](https://github.com/xcat2/xcat-core/issues/3927) If network entry exist, makenetworks hard stop
+
+[Issue #3876](https://github.com/xcat2/xcat-core/issues/3876) have /tmp and /var on hardisk in the xCAT diskless installation
+
+[Issue #3867](https://github.com/xcat2/xcat-core/issues/3867) switch_macmap fails with "No switch information obtained" on Cisco switch
+
+[Issue #3809](https://github.com/xcat2/xcat-core/issues/3809) Unrecognized directive (dest=osimage) after hardware discovery
+
+[Issue #3614](https://github.com/xcat2/xcat-core/issues/3614) cumulus switch enablesnmp does not program the community password to match the site or switch table
+
+[Issue #3571](https://github.com/xcat2/xcat-core/issues/3571) makenetworks does not detect existing network defined in the network tables
+
+[Issue #3428](https://github.com/xcat2/xcat-core/issues/3428) kickstart file is not correct in hierarchy mode
 
 ## Restrictions and Known Issues 
 
