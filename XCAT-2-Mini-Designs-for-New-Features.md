@@ -24,6 +24,7 @@ Table of Contents
 ## xCAT 2.13 Mini-Designs
   * [OpenBMC support](openbmc_support) (Xu Wei)
   * [ONIE switch](mini-design-of-ZTP-based-onie-switch-discovery-and-configuration) (Yang Song)
+  * [confignetwork integrate confignics configeth configib functions usage design](confignetwork-integrate-confignics_configeth_configib-functions-usage) (Bai Yuan)
 
 ## xCAT 2.12 Mini-Designs
   * [Switch-based switch discovery](minidesign Switch-based switch discovery) (Casandra Qiu)
