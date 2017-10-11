@@ -1,0 +1,1 @@
+[confignetwork usage design_v5.pdf](https://github.com/bybai/xCAT_features/files/1031227/confignetwork.usage.design_v5.pdf)
