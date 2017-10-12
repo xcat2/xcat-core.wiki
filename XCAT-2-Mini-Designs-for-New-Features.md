@@ -22,6 +22,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.13 Mini-Designs
+  * [OpenBMC rflash parallel](Support-uploading-openbmc-firmware-in-parallel) (Cheng Long)
   * [OpenBMC support](openbmc_support) (Xu Wei)
   * [ONIE switch](mini-design-of-ZTP-based-onie-switch-discovery-and-configuration) (Yang Song)
   * [confignetwork integrate confignics configeth configib functions usage design](confignetwork-integrate-confignics_configeth_configib-functions-usage) (Bai Yuan)
