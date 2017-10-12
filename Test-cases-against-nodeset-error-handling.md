@@ -18,6 +18,10 @@ nodeset <noderange> shell
 nodeset <noderange> runcmd=bmcsetup
 nodeset <noderange> runimage=/non/existant/image
 nodeset <noderange> standby
+
+nodeset <noderange> osimage
+nodeset <noderange> osimage=a-osimage
+nodeset <noderange> osimage=non-existant-osimage
 ```
 
 Scenario 3
@@ -29,7 +33,10 @@ nodeset <noderange> shell
 nodeset <noderange> runcmd=bmcsetup
 nodeset <noderange> runimage=/non/existant/image
 nodeset <noderange> standby
+
+nodeset <noderange> osimage
+nodeset <noderange> osimage=a-osimage
+nodeset <noderange> osimage=non-existant-osimage
 ```
 
-Scenario 4
-----
+Scenario 1, 2 and 3 should be run against nodes with `netboot=petitboot`, `netboot=xnba` and `netboot=grub2`
