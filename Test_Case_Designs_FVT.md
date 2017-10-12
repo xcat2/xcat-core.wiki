@@ -1,4 +1,4 @@
-# The Designs of Test Case
+# The Designs of Test Cases
 
 ## xCAT 2.13.8
 
