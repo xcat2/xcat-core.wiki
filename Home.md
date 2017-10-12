@@ -9,6 +9,7 @@ Looking for older releases? [Older Release Information](xCAT_Older_ReleaseInform
 
 ## Mini-Designs
 * [xCAT Designs](XCAT-2-Mini-Designs-for-New-Features)
+* [FVT Test Case Designs](Test_Case_Designs_FVT)
 
 ## Wish List 
 * [Wish List for xCAT](https://github.com/xcat2/xcat-process/blob/master/xcat_wish_list_for_2017_and_further.md)
