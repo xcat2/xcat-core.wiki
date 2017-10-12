@@ -20,7 +20,7 @@ nodeset <noderange> runimage=/non/existant/image
 nodeset <noderange> standby
 
 nodeset <noderange> osimage
-nodeset <noderange> osimage=a-osimage
+nodeset <noderange> osimage=an-osimage
 nodeset <noderange> osimage=non-existant-osimage
 ```
 
@@ -35,7 +35,7 @@ nodeset <noderange> runimage=/non/existant/image
 nodeset <noderange> standby
 
 nodeset <noderange> osimage
-nodeset <noderange> osimage=a-osimage
+nodeset <noderange> osimage=an-osimage
 nodeset <noderange> osimage=non-existant-osimage
 ```
 
