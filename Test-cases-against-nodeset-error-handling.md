@@ -7,14 +7,29 @@ A handful of bogus xCAT node definitions will be created, and xCAT command `node
 Scenario 1
 ----
 One node has no MAC address available in its node definition.
+Run `nodeset <noderange> osimage=<osimage>`
 
 Scenario 2
 ----
 One node has no `arch` attribute set in its node definition.
+Run the following commands
+```
+nodeset <noderange> shell
+nodeset <noderange> runcmd=bmcsetup
+nodeset <noderange> runimage=/non/existant/image
+nodeset <noderange> standby
+```
 
 Scenario 3
 ----
 One node has `serialport` set in its node definition but `serialspeed` is not set.
+Run the following commands
+```
+nodeset <noderange> shell
+nodeset <noderange> runcmd=bmcsetup
+nodeset <noderange> runimage=/non/existant/image
+nodeset <noderange> standby
+```
 
 Scenario 4
 ----
