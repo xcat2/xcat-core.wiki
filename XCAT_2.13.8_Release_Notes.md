@@ -8,7 +8,7 @@
 
 * OpenBMC support (Alpha level code)  
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
-  * rflash and rspconfig sshcfg run parallelly
+  * rflash and rspconfig `sshcfg` run parallelly
 * performance enhancement
   * Analyze nodeset db access problem
   * refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.
