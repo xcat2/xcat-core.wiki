@@ -8,7 +8,7 @@
 
 * OpenBMC support (Alpha level code)  
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
-
+  * rflash and rspconfig sshcfg run parallelly
 * performance enhancement
   * Analyze nodeset db access problem
   * refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.
@@ -17,6 +17,7 @@
 * For culumus switch
   * culumus switch OS update
   * configuration store and recovery
+* xCAT MN HA
 * PEGAS 1.0
 
 ## xCAT Documentation
