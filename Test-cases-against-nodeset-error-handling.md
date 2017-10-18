@@ -6,37 +6,28 @@ A handful of bogus xCAT node definitions will be created, and xCAT command `node
 
 Scenario 1
 ----
-One node has no MAC address available in its node definition.
-Run `nodeset <noderange> osimage=<osimage>`
+Test case against command `nodeset osimage=an-osimage`
+
+Check if command `nodeset` works well in the following conditions
+1. One node has no MAC address available in its node definition.
+1. One node has no `arch` attribute set in its node definition.
+1. One node has `serialport` set in its node definition but `serialspeed` is not set.
+1. Repeat step 1, 2, 3 against petitboot, grub2 and xnba OS loader
 
 Scenario 2
 ----
-One node has no `arch` attribute set in its node definition.
-Run the following commands
-```
-nodeset <noderange> shell
-nodeset <noderange> runcmd=bmcsetup
-nodeset <noderange> runimage=/non/existant/image
-nodeset <noderange> standby
+Test case against command `nodeset osimage`
 
-nodeset <noderange> osimage
-nodeset <noderange> osimage=an-osimage
-nodeset <noderange> osimage=non-existant-osimage
-```
+Check if command `nodeset` works well in the following conditions
+1. All other nodes have valid osimage in their `profile` attribute, but one node has an nonexistent osimage in its `profile` attribute.
+1. Repeat step 1 against petitboot, grub2 and xnba OS loader
 
 Scenario 3
 ----
-One node has `serialport` set in its node definition but `serialspeed` is not set.
-Run the following commands
-```
-nodeset <noderange> shell
-nodeset <noderange> runcmd=bmcsetup
-nodeset <noderange> runimage=/non/existant/image
-nodeset <noderange> standby
+Test case against command `nodeset shell`
 
-nodeset <noderange> osimage
-nodeset <noderange> osimage=an-osimage
-nodeset <noderange> osimage=non-existant-osimage
-```
-
-Scenario 1, 2 and 3 should be run against nodes with `netboot=petitboot`, `netboot=xnba` and `netboot=grub2`
+Check if command `nodeset` works well in the following conditions
+1. One node has no MAC address available in its node definition.
+1. One node has no `arch` attribute set in its node definition.
+1. One node has `serialport` set in its node definition but `serialspeed` is not set.
+1. Repeat step 1, 2, 3 against petitboot, grub2 and xnba OS loader
