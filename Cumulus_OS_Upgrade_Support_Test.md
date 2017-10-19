@@ -61,9 +61,6 @@ host mid05tor25 {
 [root@172.11.205.25 ~]cat /etc/*release*
 # To check VERSION="Cumulus Linux 3.4.1"
 
-[root@172.11.205.25 ~]cat /etc/*release*
-# To check VERSION="Cumulus Linux 3.4.1"
-
 [root@172.11.205.25 ~] cat /etc/network/interfaces
 #The ip should come from DHCP
 ```
