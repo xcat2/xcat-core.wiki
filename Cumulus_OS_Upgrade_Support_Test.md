@@ -141,12 +141,12 @@ rtt min/avg/max/mdev = 0.189/0.192/0.195/0.003 ms
 ```
 * Activate the License
 ```
-[root@briggs01 ~] xdsh frame01sw1 /usr/cumulus/bin/cl-license
+[root@briggs01 ~] xdsh mid05tor25 /usr/cumulus/bin/cl-license
 # record output as A
-[root@briggs01 ~] xdcp frame01sw1 /install/custom/sw_os/cumulus/licensefile.txt /root/
-[root@briggs01 ~] xdsh frame01sw1 "/usr/cumulus/bin/cl-license -i /root/licensefile.txt"
-[root@briggs01 ~] xdsh frame01sw1 /usr/cumulus/bin/cl-license
+[root@briggs01 ~] xdcp mid05tor25 /install/custom/sw_os/cumulus/licensefile.txt /root/
+[root@briggs01 ~] xdsh mid05tor25 "/usr/cumulus/bin/cl-license -i /root/licensefile.txt"
+[root@briggs01 ~] xdsh mid05tor25 /usr/cumulus/bin/cl-license
 # record output as B
 # A != B
-[root@briggs01 ~] xdsh frame01sw1 reboot
+[root@briggs01 ~] xdsh mid05tor25 reboot
 ```
