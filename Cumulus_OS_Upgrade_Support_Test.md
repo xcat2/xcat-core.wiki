@@ -2,13 +2,13 @@
 
 ## The original test environment and resources:
 
-xcat version:
+xCAT version:
 
-xcat MN: ``briggs01``,  OS version is Pegas Beta 
+xCAT MN: ``briggs01``,  OS version is Pegas Beta 
 
 Cumulus switch: ``mid05tor25``, OS version is 3.2.1
 
-Cumulus switch binary OS iso:  The binaries are saved in ``c910gpfs02:/gpfs/cnfs01/data/xcat/iso/cumulus``
+Cumulus switch OS binary:  The binaries are saved in ``c910gpfs02:/gpfs/cnfs01/data/xcat/iso/cumulus``
 
 Reference links:
 
