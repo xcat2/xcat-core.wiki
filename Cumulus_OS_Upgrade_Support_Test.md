@@ -170,6 +170,14 @@ Upgrade Cumulus switch on line.
 [root@briggs01 ~]# ping mid05tor25
 #should pingable
 
+[root@briggs01 ~] cat /etc/network/interfaces
+source /etc/network/interfaces.d/*.intf
+auto eth0
+iface eth0 inet static
+    address 172.11.205.25
+    netmask 255.255.0.0
+    broadcast 172.11.255.255
+
 [root@briggs01 ~]# ssh mid05tor25
 #should login without password
 
@@ -188,6 +196,14 @@ Upgrade Cumulus switch on line.
 ```
 [root@briggs01 ~]# ping mid05tor25
 #should pingable
+
+[root@briggs01 ~] cat /etc/network/interfaces
+source /etc/network/interfaces.d/*.intf
+auto eth0
+iface eth0 inet static
+    address 172.11.205.25
+    netmask 255.255.0.0
+    broadcast 172.11.255.255
 
 [root@briggs01 ~]# ssh mid05tor25
 #should login without password
