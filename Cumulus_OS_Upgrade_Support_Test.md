@@ -2,7 +2,7 @@
 
 ## The original test environment and resources:
 
-xCAT version:
+xCAT version: 2.13.8
 
 xCAT MN: ``briggs01``,  OS version is Pegas Beta 
 
@@ -124,8 +124,13 @@ PING 172.11.205.25 (172.11.205.25) 56(84) bytes of data.
 2 packets transmitted, 2 received, 0% packet loss, time 999ms
 rtt min/avg/max/mdev = 0.189/0.192/0.195/0.003 ms
 
+[root@briggs01 ~]# makehosts
+[root@briggs01 ~]# makedhcp
+
 [root@briggs01 ~]# ssh mid05tor25
 # can login without passwd
+
+[root@briggs01 ~]# xcatprobe switch_macmap mid05tor25
 ```
 * enable SNMP V3
 ```
