@@ -23,7 +23,6 @@ Reference links:
 
 Reinstall Cumulus switch by image 
 
-* Make sure ``mid05tor25``'s os is cumulus-linux-3.2.1
 * save one physical information about ``mid05tor25``, such like mother board Serial Number
 ```
 root@mid05tor25:/usr/cumulus/bin# dmidecode
