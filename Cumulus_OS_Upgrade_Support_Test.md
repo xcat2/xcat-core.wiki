@@ -24,9 +24,24 @@ Upgrade Cumulus switch on line.
 * Download OS repo to MN ``briggs01``.
 * install ``mid05tor25`` by binary image which version is 3.2.1. 
 * configure ``mid05tor25`` (specific ip/login without password/enable SNMP v3).
+```
+[root@briggs01 ~] updatenode mid05tor25 -P enablesnmp
+[root@briggs01 ~] chdef mid05tor25 snmpauth=sha snmppassword=xcatpassw0rd snmpprivacy=DES snmpusername=xcatadmin
+[root@briggs01 ~] /opt/xcat/share/xcat/scripts/configonie --switches mid05tor25 --snmp
+```
 * Follow the first method of [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html) to upgrade ``mid05tor25``
 * check ``mid05tor25`` os, should be 3.4.1
 * original settings(specific ip/login without password/enable SNMP v3) should still work.
+```
+[root@briggs01 ~]# ping mid05tor25
+#should pingable
+
+[root@briggs01 ~]# ssh mid05tor25
+#should login without password
+
+[root@briggs01 ~]# snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
+#should get result
+```
 
 ## Test Case 2
 
