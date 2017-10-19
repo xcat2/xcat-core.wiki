@@ -15,7 +15,7 @@ Reference links:
 * [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html)
 * [Cumulus discovery/define/setup](https://github.ibm.com/vhu/c910env/blob/master/notes/coral/end2end/edge_switch.md)
 * [Activate Cumulus License](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/install.html#activate-the-license)
-* [Enalbe SNMPV3 in cumulus](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/install.html#activate-the-license)
+* [Enalbe SNMPV3 in cumulus](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/install.html#enable-snmp)
 
 ## Test Case 1
 
