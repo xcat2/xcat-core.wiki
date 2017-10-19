@@ -14,6 +14,8 @@ Reference links:
 
 * [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html)
 * [Cumulus discovery/define/setup](https://github.ibm.com/vhu/c910env/blob/master/notes/coral/end2end/edge_switch.md)
+* [Activate Cumulus License](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/install.html#activate-the-license)
+* [Enalbe SNMPV3 in cumulus](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/install.html#activate-the-license)
 
 ## Test Case 1
 
@@ -70,9 +72,65 @@ root@mid05tor25:/usr/cumulus/bin# dmidecode
 
 ## Test Case 3
 
-Switch discovery base on 3.4.1
+Switch discovery  and configuration base on 3.4.1
 
 * Based on the result of ``Test Case 2`` to do follow test
 * Do switch based switch discovery and setup against ``mid05tor25`` which OS was 3.4.1.
-* Check the ip, login without password and SNMP v3 work.
+```
+1 predefine mid05tor25 for discovery
+[root@briggs01 ~]# lsdef mid05tor25
+Object name: mid05tor25
+    groups=switch,edge_switch
+    ip=172.11.205.25
+    mgt=switch
+    nodetype=switch
+    snmppassword=commRO
+    switch=mgmtsw01
+    switchport=25 
+    usercomment=Edgecore Networks Switch
 
+[root@briggs01 ~]# makehosts mid05tor25
+
+[root@briggs01 ~]# switchdiscover --range 172.11.253.100-172.11.253.200 
+# should discovery 172.11.253.100 mid05tor25
+
+[root@briggs01 ~]# switchdiscover --range 172.11.253.100-172.11.253.200 -w --setup
+
+[root@briggs01 ~]# lsdef mid05tor25
+Object name: mid05tor25
+    groups=switch,edge_switch
+    ip=172.11.205.25
+    mac=A8:2B:B5:59:AC:40
+    mgt=switch
+    nodetype=switch
+    postbootscripts=otherpkgs
+    postscripts=syslog,remoteshell,syncfiles
+    snmppassword=commRO
+    status=configured
+    switch=mgmtsw01
+    switchport=25
+    switchtype=onie
+    updatestatus=synced
+    updatestatustime=10-17-2017 17:03:07
+    usercomment=Edgecore Networks Switch
+```
+* Check the ip, login without password
+
+```
+[root@briggs01 ~]# ping 172.11.205.25
+PING 172.11.205.25 (172.11.205.25) 56(84) bytes of data.
+64 bytes from 172.11.205.25: icmp_seq=1 ttl=64 time=0.195 ms
+--- 172.11.205.25 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 999ms
+rtt min/avg/max/mdev = 0.189/0.192/0.195/0.003 ms
+
+[root@briggs01 ~]# ssh mid05tor25
+# can login without passwd
+```
+* enable SNMP V3
+```
+[root@briggs01 ~] updatenode mid05tor25 -P enablesnmp
+[root@briggs01 ~] chdef mid05tor25 snmpauth=sha snmppassword=xcatpassw0rd snmpprivacy=DES snmpusername=xcatadmin
+[root@briggs01 ~] /opt/xcat/share/xcat/scripts/configonie --switches mid05tor25 --snmp
+[root@briggs01 ~] snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
+```
