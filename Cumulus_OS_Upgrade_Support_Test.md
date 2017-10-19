@@ -30,34 +30,42 @@ root@mid05tor25:/usr/cumulus/bin# dmidecode
 	Serial Number: 11S01FT690YA50YD775ACN
         ......
 ```
-* delete all DHCP configuration about ``mid05tor25`` if needed.
+* Leverage mid05tor25 original dhcp configuration in ``briggs01``
 ```
-[root@briggs01 ~]# makedhcp -d mid05tor25
-[root@briggs01 ~]# chdef mid05tor25 mac=
+[root@briggs01 ~]# cat /var/lib/dhcpd/dhcpd.leases
+.....
+host mid05tor25 {
+  dynamic;
+  hardware ethernet a8:2b:b5:59:ac:40;
+  fixed-address 172.11.205.25;
+        supersede server.ddns-hostname = "mid05tor25";
+        supersede host-name = "mid05tor25";
+}
+....
 ```
-* prepare a DHCP dynamic range which will offer ip address for ``mid05tor25`` after it is installed.
-```
-[root@briggs01 ~]# tabdump networks
-#netname,net,mask,mgtifname,gateway,dhcpserver,tftpserver,nameservers,ntpservers,logservers,dynamicrange,staticrange,staticrangeincrement,nodehostname,ddnsdomain,vlanid,domain,mtu,comments,disable
-"172_11_0_0-255_255_0_0","172.11.0.0","255.255.0.0","enP34p1s0f1",,"172.11.253.27",,,"172.11.253.27",,"172.11.253.100-172.11.253.200",,,,,,,,,
 
-[root@briggs01 ~]# makedhcp -n
-[root@briggs01 ~]# makedhcp -n
-```
 * reinstall ``mid05tor25`` by cumulus-linux-3.4.1-bcm-armel.bin
 ```
 [root@briggs01 ~]# mkdir -p /install/onie/
 [root@briggs01 ~]# cp cumulus-linux-3.4.1-bcm-armel.bin /install/onie/
 [root@briggs01 ~]# xdsh mid05tor25 "/usr/cumulus/bin/onie-install -a -f -i http://172.11.253.27/install/onie/cumulus-linux-3.4.1-bcm-armel.bin && reboot"
 ```
-* After 30 minutes, check if there is ip in ``172.11.253.100-172.11.253.200`` pingable and it is `mid05tor25``
+* After 30 minutes, check if the ip ``172.11.205.25`` pingable and it is `mid05tor25``
 ```
-[root@briggs01 ~]#ping 172.11.253.100 
-[root@briggs01 ~]#ssh 172.11.253.100 -l <usrid> 
-[root@172.11.253.100  ~]dmidecode
+[root@briggs01 ~]#ping 172.11.205.25
+[root@briggs01 ~]#ssh 172.11.205.25 -l <usrid> 
+
+[root@172.11.205.25 ~]dmidecode
 # To check the SN is 11S01FT690YA50YD775ACN
-[root@172.11.253.100  ~] cat /etc/*release*
+
+[root@172.11.205.25 ~]cat /etc/*release*
 # To check VERSION="Cumulus Linux 3.4.1"
+
+[root@172.11.205.25 ~]cat /etc/*release*
+# To check VERSION="Cumulus Linux 3.4.1"
+
+[root@172.11.205.25 ~] cat /etc/network/interfaces
+#The ip should come from DHCP
 ```
 
 ## Test Case 2
@@ -74,17 +82,18 @@ Object name: mid05tor25
     ip=172.11.205.25
     mgt=switch
     nodetype=switch
-    snmppassword=commRO
     switch=mgmtsw01
     switchport=25 
+    snmpauth=sha 
+    snmppassword=xcatpassw0rd 
+    snmpprivacy=DES 
+    snmpusername=xcatadmin
+    snmpversion=3 
     usercomment=Edgecore Networks Switch
 
 [root@briggs01 ~]# makehosts mid05tor25
 
-[root@briggs01 ~]# switchdiscover --range 172.11.253.100-172.11.253.200 
-# should discovery 172.11.253.100 mid05tor25
-
-[root@briggs01 ~]# switchdiscover --range 172.11.253.100-172.11.253.200 -w --setup
+[root@briggs01 ~]# switchdiscover --range 172.11.205.25 -w --setup
 
 [root@briggs01 ~]# lsdef mid05tor25
 Object name: mid05tor25
@@ -95,7 +104,11 @@ Object name: mid05tor25
     nodetype=switch
     postbootscripts=otherpkgs
     postscripts=syslog,remoteshell,syncfiles
-    snmppassword=commRO
+    snmpauth=sha 
+    snmppassword=xcatpassw0rd 
+    snmpprivacy=DES 
+    snmpusername=xcatadmin
+    snmpversion=3 
     status=configured
     switch=mgmtsw01
     switchport=25
@@ -114,6 +127,15 @@ PING 172.11.205.25 (172.11.205.25) 56(84) bytes of data.
 2 packets transmitted, 2 received, 0% packet loss, time 999ms
 rtt min/avg/max/mdev = 0.189/0.192/0.195/0.003 ms
 
+[root@172.11.205.25 ~] cat /etc/network/interfaces
+source /etc/network/interfaces.d/*.intf
+auto eth0
+iface eth0 inet static
+    address 172.11.205.25
+    netmask 255.255.0.0
+    broadcast 172.11.255.255
+
+
 [root@briggs01 ~]# makehosts
 [root@briggs01 ~]# makedhcp
 
@@ -122,11 +144,8 @@ rtt min/avg/max/mdev = 0.189/0.192/0.195/0.003 ms
 
 [root@briggs01 ~]# xcatprobe switch_macmap mid05tor25
 ```
-* enable SNMP V3
+* check SNMP V3
 ```
-[root@briggs01 ~] updatenode mid05tor25 -P enablesnmp
-[root@briggs01 ~] chdef mid05tor25 snmpauth=sha snmppassword=xcatpassw0rd snmpprivacy=DES snmpusername=xcatadmin
-[root@briggs01 ~] /opt/xcat/share/xcat/scripts/configonie --switches mid05tor25 --snmp
 [root@briggs01 ~] snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
 ```
 * Activate the License
@@ -163,10 +182,10 @@ Upgrade Cumulus switch on line.
 #should be 3.2.1
 ```
 * Follow the first method of [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html) to upgrade ``mid05tor25``
-* check ``mid05tor25`` os, should be 3.4.1
+* check ``mid05tor25`` os, should not be 3.2.1
 ```
 [root@briggs01 ~]# xdsh mid05tor25 "cat /etc/*release*"
-#should be 3.4.1
+#should not be 3.2.1
 ```
 * original settings(specific ip/login without password/enable SNMP v3) should still work.
 ```
