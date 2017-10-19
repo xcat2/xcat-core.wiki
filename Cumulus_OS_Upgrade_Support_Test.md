@@ -1,12 +1,19 @@
 # Test design for Cumulus OS Upgrade Support
 
-## The original test environment:
+## The original test environment and resources:
 
 xcat version:
 
-xcat MN: briggs01 (7.4 Beta Pegas)
+xcat MN: ``briggs01``,  OS version is Pegas Beta 
 
-Cumulus switch <mid05tor12>:  os version < 3.4.1
+Cumulus switch: ``mid05tor25``, OS version is 3.2.1
+
+Cumulus switch binary OS iso:  The binaries are saved in ``c910gpfs02:/gpfs/cnfs01/data/xcat/iso/cumulus``
+
+Reference links:
+
+* [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html)
+* [Cumulus discovery/define/setup](https://github.ibm.com/vhu/c910env/blob/master/notes/coral/end2end/edge_switch.md)
 
 ## Test Case 1
 
