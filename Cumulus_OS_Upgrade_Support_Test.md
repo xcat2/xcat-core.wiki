@@ -134,3 +134,14 @@ rtt min/avg/max/mdev = 0.189/0.192/0.195/0.003 ms
 [root@briggs01 ~] /opt/xcat/share/xcat/scripts/configonie --switches mid05tor25 --snmp
 [root@briggs01 ~] snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
 ```
+* Activate the License
+```
+[root@briggs01 ~] xdsh frame01sw1 /usr/cumulus/bin/cl-license
+# record output as A
+[root@briggs01 ~] xdcp frame01sw1 /install/custom/sw_os/cumulus/licensefile.txt /root/
+[root@briggs01 ~] xdsh frame01sw1 "/usr/cumulus/bin/cl-license -i /root/licensefile.txt"
+[root@briggs01 ~] xdsh frame01sw1 /usr/cumulus/bin/cl-license
+# record output as B
+# A != B
+[root@briggs01 ~] xdsh frame01sw1 reboot
+```
