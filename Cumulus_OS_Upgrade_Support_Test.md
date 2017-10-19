@@ -28,10 +28,45 @@ Upgrade Cumulus switch on line.
 
 ## Test Case 2
 
-Reinstall Cumulus switch by image
+Reinstall Cumulus switch by image 
 
-* reinstall ``mid05tor25`` by cumulus-linux-3.4.1-bcm-armel.bin depending on the second method in [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html)
-* checking ``mid05tor25``, the os version should be 3.4.1
+* Make sure ``mid05tor25``'s os is cumulus-linux-3.2.1
+* save one physical information about ``mid05tor25``, such like mother board Serial Number
+```
+root@mid05tor25:/usr/cumulus/bin# dmidecode
+        ......
+	Serial Number: 11S01FT690YA50YD775ACN
+        ......
+```
+* delete all DHCP configuration about ``mid05tor25`` if needed.
+```
+[root@briggs01 ~]# makedhcp -d mid05tor25
+[root@briggs01 ~]# chdef mid05tor25 mac=
+```
+* prepare a DHCP dynamic range which will offer ip address for ``mid05tor25`` after it is installed.
+```
+[root@briggs01 ~]# tabdump networks
+#netname,net,mask,mgtifname,gateway,dhcpserver,tftpserver,nameservers,ntpservers,logservers,dynamicrange,staticrange,staticrangeincrement,nodehostname,ddnsdomain,vlanid,domain,mtu,comments,disable
+"172_11_0_0-255_255_0_0","172.11.0.0","255.255.0.0","enP34p1s0f1",,"172.11.253.27",,,"172.11.253.27",,"172.11.253.100-172.11.253.200",,,,,,,,,
+
+[root@briggs01 ~]# makedhcp -n
+[root@briggs01 ~]# makedhcp -n
+```
+* reinstall ``mid05tor25`` by cumulus-linux-3.4.1-bcm-armel.bin
+```
+[root@briggs01 ~]# mkdir -p /install/onie/
+[root@briggs01 ~]# cp cumulus-linux-3.4.1-bcm-armel.bin /install/onie/
+[root@briggs01 ~]# xdsh mid05tor25 "/usr/cumulus/bin/onie-install -a -f -i http://172.11.253.27/install/onie/cumulus-linux-3.4.1-bcm-armel.bin && reboot"
+```
+* After 30 minutes, check if there is ip in ``172.11.253.100-172.11.253.200`` pingable and it is `mid05tor25``
+```
+[root@briggs01 ~]#ping 172.11.253.100 
+[root@briggs01 ~]#ssh 172.11.253.100 -l <usrid> 
+[root@172.11.253.100  ~]dmidecode
+# To check the SN is 11S01FT690YA50YD775ACN
+[root@172.11.253.100  ~] cat /etc/*release*
+# To check VERSION="Cumulus Linux 3.4.1"
+```
 
 ## Test Case 3
 
