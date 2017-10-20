@@ -69,7 +69,7 @@ host mid05tor25 {
 
 Switch discovery  and configuration base on 3.4.1
 
-* Based on the result of ``Test Case 2`` to do follow test
+* Based on the result of ``Test Case 1`` to do follow test
 * Do switch based switch discovery and setup against ``mid05tor25`` which OS was 3.4.1.
 ```
 # predefine mid05tor25 for discovery
