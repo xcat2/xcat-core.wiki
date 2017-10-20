@@ -197,6 +197,9 @@ iface eth0 inet static
 [root@briggs01 ~]# ping mid05tor25
 #should pingable
 
+[root@briggs01 ~]# ssh mid05tor25
+#should login without password
+
 [root@mid05tor25 ~] cat /etc/network/interfaces
 source /etc/network/interfaces.d/*.intf
 auto eth0
@@ -204,9 +207,6 @@ iface eth0 inet static
     address 172.11.205.25
     netmask 255.255.0.0
     broadcast 172.11.255.255
-
-[root@briggs01 ~]# ssh mid05tor25
-#should login without password
 
 [root@briggs01 ~]# snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
 #should get result
