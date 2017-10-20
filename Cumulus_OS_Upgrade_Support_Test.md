@@ -197,7 +197,7 @@ iface eth0 inet static
 [root@briggs01 ~]# ping mid05tor25
 #should pingable
 
-[root@briggs01 ~] cat /etc/network/interfaces
+[root@mid05tor25 ~] cat /etc/network/interfaces
 source /etc/network/interfaces.d/*.intf
 auto eth0
 iface eth0 inet static
