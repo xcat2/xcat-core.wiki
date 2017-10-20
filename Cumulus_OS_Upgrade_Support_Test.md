@@ -138,8 +138,6 @@ iface eth0 inet static
 
 [root@briggs01 ~]# ssh mid05tor25
 # can login without passwd
-
-[root@briggs01 ~]# xcatprobe switch_macmap mid05tor25
 ```
 * check SNMP V3
 ```
@@ -156,7 +154,11 @@ iface eth0 inet static
 # A != B
 [root@briggs01 ~] xdsh mid05tor25 reboot
 ```
-
+* Check ``switch_macmap`` 
+```
+[root@briggs01 ~]# xcatprobe switch_macmap mid05tor25
+#should work
+```
 
 ## Test Case 3
 
