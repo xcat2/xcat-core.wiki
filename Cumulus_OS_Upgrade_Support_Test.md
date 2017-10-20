@@ -170,7 +170,10 @@ Upgrade Cumulus switch on line.
 [root@briggs01 ~]# ping mid05tor25
 #should pingable
 
-[root@briggs01 ~] cat /etc/network/interfaces
+[root@briggs01 ~]# ssh mid05tor25
+#should login without password
+
+[root@mid05tor25 ~] cat /etc/network/interfaces
 source /etc/network/interfaces.d/*.intf
 auto eth0
 iface eth0 inet static
@@ -178,13 +181,14 @@ iface eth0 inet static
     netmask 255.255.0.0
     broadcast 172.11.255.255
 
-[root@briggs01 ~]# ssh mid05tor25
-#should login without password
-
 [root@briggs01 ~]# snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
 
 [root@briggs01 ~]# xdsh mid05tor25 "cat /etc/*release*"
 #should be 3.2.1
+
+[root@briggs01 cumulus_test]# xdsh mid05tor25 "/usr/cumulus/bin/cl-license"
+#license is A
+
 ```
 * Follow the first method of [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/latest/advanced/networks/onie_switches/os_cumulus/upgrade.html) to upgrade ``mid05tor25``
 * check ``mid05tor25`` os, should not be 3.2.1
@@ -210,4 +214,7 @@ iface eth0 inet static
 
 [root@briggs01 ~]# snmpwalk -v 3 -u xcatadmin -l authPriv -a sha -x DES -A xcatpassw0rd -X xcatpassw0rd mid05tor25 1.3.6.1.2.1.1.1 
 #should get result
+
+[root@briggs01 cumulus_test]# xdsh mid05tor25 "/usr/cumulus/bin/cl-license"
+#license should also be A
 ```
