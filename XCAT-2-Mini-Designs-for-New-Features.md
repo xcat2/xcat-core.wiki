@@ -22,7 +22,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.13 Mini-Designs
-  * [OpenBMC rspconfig network](rspconfig ip/netmask/gateway/vlan) (Xu Wei)
+  * [OpenBMC rspconfig network](rspconfig-network) (Xu Wei)
   * [OpenBMC rflash parallel](Support-uploading-openbmc-firmware-in-parallel) (Cheng Long)
   * [OpenBMC support](openbmc_support) (Xu Wei)
   * [ONIE switch](mini-design-of-ZTP-based-onie-switch-discovery-and-configuration) (Yang Song)
