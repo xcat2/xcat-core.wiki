@@ -65,6 +65,8 @@ And the IOPS of a typical enterprise level mechanical hard disk drive is around 
 
 * Test against 2,000 compute nodes, each of them generate 11,520 bytes console outputs per seconds.
   - Measure the memory consume
+  - Measure the CPU usage
+  - Count the number of child processes the daemon generated
   - See if the daemon run stable
   - See if the I/O throughput is good enough
 
@@ -76,7 +78,7 @@ The default ulimit of open files is 1024. For 2,000 nodes, the console server da
 
 * Test against 2,000 compute nodes, see what happens if the open files of the daemon reach the upper limit. Does the error handling works well?u
 
-### Scenario 2 - Out of Memory
+### Scenario 3 - Out of Memory
 
 See what happens if `malloc()` failed.
 
