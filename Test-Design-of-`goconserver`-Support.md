@@ -2,7 +2,7 @@
 
 A new console server facility, `goconserver` was introduced. Which is developed by CHENG Long. This `goconserver` is intend to replace the existing console server, `conserver` used as a part of xCAT for decade.
 
-And the main purpose of this console server replacement is overcome the functional problem and performance issue in the existing `conserver`.
+And the main purpose of this console server replacement is to overcome the functional problem and performance issue in the existing `conserver`.
 
 ## The Existing Problem of `conserver`
 
@@ -32,6 +32,15 @@ Test if the console can work normally in the following conditions
 ### Scenario 4
 
 ## Performance Test
+
+### Scenario 1 - Memory Cost
+
+* Measure the memory cost of `goconserver` for
+  - 1 compute node,
+  - 2 compute nodes,
+  - 5 compute nodes,
+  - 10 compute nodes,
+  - 100 compute nodes.
 
 ## Stress and Volume Test
 
