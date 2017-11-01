@@ -34,6 +34,8 @@ Test if the console can work normally in the following conditions
 
 ### Scenario 3
 
+* Multiple user connect to the console of the same compute node at the same time
+
 ### Scenario 4 - Stability
 
 * Leave a compute node with no console outputs for a quiet long period of time, say 10 days
@@ -65,5 +67,19 @@ And the IOPS of a typical enterprise level mechanical hard disk drive is around 
   - Measure the memory consume
   - See if the daemon run stable
   - See if the I/O throughput is good enough
+
+See what happen if the I/O throughput does exceed the ability of the hard disk drive.
+
+### Scenario 2 - Limit of Open Files
+
+The default ulimit of open files is 1024. For 2,000 nodes, the console server daemon may need more than 1024 file handlers.
+
+* Test against 2,000 compute nodes, see what happens if the open files of the daemon reach the upper limit. Does the error handling works well?u
+
+### Scenario 2 - Out of Memory
+
+See what happens if `malloc()` failed.
+
+* Set a lower max memory size with `ulimit`
 
 # Environment Requirements
