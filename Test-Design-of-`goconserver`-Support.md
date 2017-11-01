@@ -91,6 +91,6 @@ The default ulimit of open files is 1024. For 2,000 nodes, the console server da
 
 See what happens if `malloc()` failed.
 
-* Set a lower max memory size with `ulimit`
+* Set a lower max memory size with `ulimit -m`
 
 # Environment Requirements
