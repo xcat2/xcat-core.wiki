@@ -32,7 +32,7 @@ Test if the console can work normally in the following conditions
 * Restart the BMC on a OpenPOWER machine with IPMI
 * Disconnect the network between the console server and the OpenBMC/BMC
 
-### Scenario 3
+### Scenario 3 - Multiplex
 
 * Multiple user connect to the console of the same compute node at the same time
 
