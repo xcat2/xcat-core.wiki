@@ -38,7 +38,7 @@ Test if the console can work normally in the following conditions
 
 ### Scenario 4 - Stability
 
-* Leave a compute node with no console outputs for a quiet long period of time, say 10 days
+* Leave a compute node with no console outputs for a quite long period of time, say 10 days
 
 ## Performance Test
 
