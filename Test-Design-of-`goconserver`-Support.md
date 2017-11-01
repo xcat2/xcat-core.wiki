@@ -44,6 +44,16 @@ Test if the console can work normally in the following conditions
 
 ## Stress and Volume Test
 
+For a regular 115,200 baud serial console port, with common 1 start bit, 8 data bits, no parity, and 1 stop bit settings, it may generate 11,520 bytes per second. For 2,000 compute nodes, it may generate around
+```
+11,520 byte/sec x 2,000 = 23,040,000 bytes/sec = 21.97 MiB/s
+```
+And for a typical enterprise level mechanical hard disk drive, the 4K random write speed is around 20 MiB/s. Thus the throughput may not enough.
+
+And the IOPS of a typical enterprise level mechanical hard disk drive is around 175. Thus write 2,000 console log files may also a challenge.
+
+[1] https://en.wikipedia.org/wiki/IOPS 
+
 ## Recovery Test
 
 # Environment Requirements
