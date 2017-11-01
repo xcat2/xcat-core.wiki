@@ -25,17 +25,24 @@ Test if the console can work normally in the following conditions
 * Console against x86-64 machine via IPMI
 * Console against IBM PowerVM LPAR via HMC
 
-### Scenario 2
+### Scenario 2 - Recovery
+
+* Restart a compute node
+* Restart the OpenBMC on a OpenPOWER machine with OpenBMC
+* Restart the BMC on a OpenPOWER machine with IPMI
+* Disconnect the network between the console server and the OpenBMC/BMC
 
 ### Scenario 3
 
-### Scenario 4
+### Scenario 4 - Stability
+
+* Leave a compute node with no console outputs for a quiet long period of time, say 10 days
 
 ## Performance Test
 
 ### Scenario 1 - Memory Cost
 
-* Measure the memory cost of `goconserver` for
+* Measure the memory consume of `goconserver` for
   - 1 compute node,
   - 2 compute nodes,
   - 5 compute nodes,
@@ -43,6 +50,8 @@ Test if the console can work normally in the following conditions
   - 100 compute nodes.
 
 ## Stress and Volume Test
+
+### Scenario 1 - Throughput and IOPS of hard disk drive may be a bottleneck
 
 For a regular 115,200 baud serial console port, with common 1 start bit, 8 data bits, no parity, and 1 stop bit settings, it may generate 11,520 bytes per second. For 2,000 compute nodes, it may generate around
 ```
@@ -52,8 +61,9 @@ And for a typical enterprise level mechanical hard disk drive, the 4K random wri
 
 And the IOPS of a typical enterprise level mechanical hard disk drive is around 175. Thus write 2,000 console log files may also a challenge.
 
-[1] https://en.wikipedia.org/wiki/IOPS 
-
-## Recovery Test
+* Test against 2,000 compute nodes, each of them generate 11,520 bytes console outputs per seconds.
+  - Measure the memory consume
+  - See if the daemon run stable
+  - See if the I/O throughput is good enough
 
 # Environment Requirements
