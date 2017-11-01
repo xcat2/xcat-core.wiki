@@ -17,11 +17,15 @@ The full path/content of cumulus license should be specified in `key` field in `
     disable:	Set to 'yes' or '1' to comment out this row.
 
 how to initiate license distribution?
-1) user run command against the switches
-2) ztp
+
+* user run ``updatenode`` command against the switches
+
+* ztp
 
 2 kinds of license distribution mechanism:
+
 1. individual mode: the full path or content of the license file is specified in prodkey.key, the specified licenses are installed on the switches respectively
+
 2. pool mode: the full path to the directory which holds the license files are specified in prodkey.key, the switches request the appropriate licenses from the pool
 
 
@@ -30,6 +34,7 @@ configuration distribution
 ==========================
 
 the configuration files are distributed to node/switch via `syncfiles`. The synclist file include the following section:
+
 1. the src and dst of files to sync
 2. the commands to apply the configuration files, i.e, restart services, or send SIGHUP
 
@@ -37,6 +42,7 @@ currently synclist only bind to osimage, need to support synclist for node and g
 
 the synclists will be a node/group attribute, user specified the relevant synclist for the specified node or node groups.
 
+like the the behavior of sycfiles , user can run commands like `updatenode/xdsh` to distribute the configuration files actively, or add syncfiles in postbootscripts to distribute the configuration files during switch ztp process
  
 
 
