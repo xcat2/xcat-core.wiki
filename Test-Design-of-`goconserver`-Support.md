@@ -9,7 +9,7 @@ And the main purpose of this console server replacement is to overcome the funct
 * Cost around 4MiB memory for each compute node. Thus, 8GiB memory consume for 2,000 compute nodes.
 * When a configuration change has to be made, the daemon need to be restart. This cause the console connection of all compute nodes get interrupted.
 * When a compute node disconnected, the `conserver` keep retry every 3 seconds and generated a great deal of logs.
-  - Around 150 bytes/node/3 sec, around 4MiB/node/day. Which will fill up /var file system easily.
+  - Around 150 bytes/node/3 sec, around 4MiB/node/day. Which will fill up /var file system quickly.
 
 # Test Strategy
 
@@ -51,6 +51,15 @@ Test if the console can work normally in the following conditions
   - 10 compute nodes,
   - 100 compute nodes.
 
+### Scenario 2 - Number of Open File Handles
+
+* Measure the number of open file handles `goconserver` used for
+  - 1 compute node,
+  - 2 compute nodes,
+  - 5 compute nodes,
+  - 10 compute nodes,
+  - 100 compute nodes.
+
 ## Stress and Volume Test
 
 ### Scenario 1 - Throughput and IOPS of hard disk drive may be a bottleneck
@@ -76,7 +85,7 @@ See what happen if the I/O throughput does exceed the ability of the hard disk d
 
 The default ulimit of open files is 1024. For 2,000 nodes, the console server daemon may need more than 1024 file handlers.
 
-* Test against 2,000 compute nodes, see what happens if the open files of the daemon reach the upper limit. Does the error handling works well?u
+* Test against 2,000 compute nodes, see what happens if the open files of the daemon reach the upper limit. Does the error handling works well?
 
 ### Scenario 3 - Out of Memory
 
