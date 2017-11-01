@@ -42,7 +42,7 @@ currently synclist only bind to osimage, need to support synclist for node and g
 
 the synclists will be a node/group attribute, user specified the relevant synclist for the specified node or node groups.
 
-like the the behavior of sycfiles , user can run commands like `updatenode/xdsh` to distribute the configuration files actively, or add syncfiles in postbootscripts to distribute the configuration files during switch ztp process
+like the the behavior of sycfiles , user can run commands like ``updatenode/xdsh`` to distribute the configuration files actively, or add syncfiles in postbootscripts to distribute the configuration files during switch ztp process
  
 
 
