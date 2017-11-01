@@ -1,0 +1,27 @@
+target
+======
+
+1. license and 
+
+ ::
+
+    [root@c910f03c05k21 xcat-core]# tabdump -d prodkey
+    node:		The node name or group name.
+
+    product:	A string to identify the product (for OSes, the osname would be used, i.e. wink28
+
+    key:		The product key relevant to the aforementioned node/group and product combination
+
+    comments:	Any user-written notes.
+
+    disable:	Set to 'yes' or '1' to comment out this row.
+
+
+
+
+2. configuration 
+
+the configuration are distributed to node/switch via syncfiles, currently synclist only bind to osimage, need to support synclist for node and group
+
+ 
+
