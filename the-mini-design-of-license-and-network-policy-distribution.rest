@@ -1,7 +1,7 @@
 license distribution 
 ====================
 
-The full path/content of cumulus license should be specified in `key` field in `prodkey` table
+The full path/content of cumulus license file should be specified in ``key`` field in ``prodkey`` table
 
  ::
 
@@ -28,6 +28,7 @@ how to initiate license distribution?
 
 * pool mode: the full path to the directory which holds the license files are specified in prodkey.key, the switches request the appropriate licenses from the pool
 
+This actual distribution mode is determined by an environment variable "PRODKEY" in ``mypostscript(.post)`` on the switch, which denotes 2 types of values in the ``prodkey.key`` attribute described above
 
 
 configuration distribution
