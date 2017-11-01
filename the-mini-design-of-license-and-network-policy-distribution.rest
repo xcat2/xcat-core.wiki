@@ -36,7 +36,8 @@ configuration distribution
 the configuration files are distributed to node/switch via `syncfiles`. The synclist file include the following section:
 
 1. the src and dst of files to sync
-2. the commands following ``EXECUTE:/EXECUTEALWAYS `` to apply the configuration files, i.e, restart services, or send SIGHUP
+
+2. the commands following ``EXECUTE/EXECUTEALWAYS `` to apply the configuration files, i.e, restart services, or send SIGHUP
 
 currently synclist only bind to osimage, need to support synclist for node and group.
 
