@@ -1,13 +1,21 @@
-# The existing problem of `conserver`
+# Introduction
+
+A new console server facility, `goconserver` was introduced. Which is developed by CHENG Long. This `goconserver` is intend to replace the existing console server, `conserver` used as a part of xCAT for decade.
+
+And the main purpose of this console server replacement is overcome the functional problem and performance issue in the existing `conserver`.
+
+## The Existing Problem of `conserver`
 
 * Cost around 4MiB memory for each compute node. Thus, 8GiB memory consume for 2,000 compute nodes.
 * When a configuration change has to be made, the daemon need to be restart. This cause the console connection of all compute nodes get interrupted.
 * When a compute node disconnected, the `conserver` keep retry every 3 seconds and generated a great deal of logs.
   - Around 150 bytes/node/3 sec, around 4MiB/node/day. Which will fill up /var file system easily.
 
-# Function verification test
+# Test Strategy
 
-## Scenario 1 - Normal console functionality
+## Function Verification Test
+
+### Scenario 1 - Normal console functionality
 
 Test if the console can work normally in the following conditions
 
@@ -17,12 +25,16 @@ Test if the console can work normally in the following conditions
 * Console against x86-64 machine via IPMI
 * Console against IBM PowerVM LPAR via HMC
 
-## Scenario 2
+### Scenario 2
 
-## Scenario 3
+### Scenario 3
 
-## Scenario 4
+### Scenario 4
 
-# Performance test
+## Performance Test
 
-# Stress test
+## Stress and Volume Test
+
+## Recovery Test
+
+# Environment Requirements
