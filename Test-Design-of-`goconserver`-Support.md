@@ -10,6 +10,7 @@ And the main purpose of this console server replacement is to overcome the funct
 * When a configuration change has to be made, the daemon need to be restart. This cause the console connection of all compute nodes get interrupted. See [issue #4043](https://github.com/xcat2/xcat-core/issues/4043).
 * When a compute node disconnected, the `conserver` keep retry every 3 seconds and generated a great deal of logs.
   - Around 150 byte/node/3 sec, roughly equals 4 MiB/node/day. For a bunch of disconnected nodes, it will fill up `/var` file system very quickly.
+* When the ssh authentication key is not configured on the OpenBMC side, there is no way to pass the ssh authentication with password. Thus, in this situation, the console server failed to work at all. See [issue #4124](https://github.com/xcat2/xcat-core/issues/4124).
 
 # Test Strategy
 
