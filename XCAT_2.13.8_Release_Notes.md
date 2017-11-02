@@ -1,5 +1,3 @@
-# 2.13.8 Pre Release Notes (GA Date: 11/03/17)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
@@ -69,8 +67,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 [Issue #3888](https://github.com/xcat2/xcat-core/issues/3888) If service node is down, control to OpenBMC node never returns
 
-[Issue 3700](https://github.com/xcat2/xcat-core/issues/3700) xcatprobe switch_macmap , does not display VLAN correctly for CumulusLinux
+[Issue #3700](https://github.com/xcat2/xcat-core/issues/3700) xcatprobe switch_macmap , does not display VLAN correctly for CumulusLinux
 
+[Issue #3026](https://github.com/xcat2/xcat-core/issues/3026) xcatd reported "Died at /opt/xcat/sbin/xcatd" when openbmc nodes updated its status from "installing" to "booting"
 
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
