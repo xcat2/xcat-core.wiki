@@ -27,6 +27,7 @@ Table of Contents
   * [OpenBMC support](openbmc_support) (Xu Wei)
   * [ONIE switch](mini-design-of-ZTP-based-onie-switch-discovery-and-configuration) (Yang Song)
   * [confignetwork integrate confignics configeth configib functions usage design](confignetwork-integrate-confignics_configeth_configib-functions-usage) (Bai Yuan)
+  * [the mini design of license and network policy distribution](the-mini-design-of-license-and-network-policy-distribution)(yang song)
 
 ## xCAT 2.12 Mini-Designs
   * [Switch-based switch discovery](minidesign Switch-based switch discovery) (Casandra Qiu)
@@ -232,7 +233,6 @@ Table of Contents
   * [CRHS-like_function](CRHS-like_function) 
   * [getmacs/rnetboot enhancement](Getmacs_and_rnetboot_enhancement) 
   * [OS_Deployment_Monitoring_And_Automatic_Retry](OS_Deployment_Monitoring_And_Automatic_Retry) 
-
 
 
 
