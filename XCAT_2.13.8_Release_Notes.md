@@ -16,11 +16,13 @@
 
 * [To support localdisk for diskless service node](http://xcat-docs.readthedocs.io/en/2.13.8/advanced/hierarchy/provision/diskless_sn.html)
 
-* For hardware discovery
-  * enhance "xcatprobe clusterstatus" tool to report cluster status
+* [Cumulus OS upgrade](http://xcat-docs.readthedocs.io/en/2.13.8/advanced/networks/onie_switches/os_cumulus/upgrade.html)
 
 * [xCAT MN HA](https://github.com/xcat2/xcat-core/pull/4099)
 
+* For hardware discovery
+  * Provide [xCAT-genesis-builder rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-builder-2.13.8-snap201710190001.noarch.rpm) to have user be able to build xCAT-genesis-base rpm package on latest RH host OS.
+ 
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
@@ -59,7 +61,20 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## Key Issues Resolved
 [Issue #4192](https://github.com/xcat2/xcat-core/issues/4192) rpower (or framework) calls is not sent from xCAT in parallel
 
+[Issue #4138](https://github.com/xcat2/xcat-core/issues/4138) the node status cannot be updated on normal system reboot
+
+[Issue #4074](https://github.com/xcat2/xcat-core/issues/4074) rspconfig sshcfg issue where keys are not copied seems to be in xCAT
+
+[Issue #4065](https://github.com/xcat2/xcat-core/issues/4065) bmcsetup as postscript hangs due to background process
+
+[Issue #3888](https://github.com/xcat2/xcat-core/issues/3888) If service node is down, control to OpenBMC node never returns
+
+[Issue 3700](https://github.com/xcat2/xcat-core/issues/3700) xcatprobe switch_macmap , does not display VLAN correctly for CumulusLinux
+
+
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
+
+[Issue #4000](https://github.com/xcat2/xcat-core/issues/4000) Node group name does not work if only consists of numbers
