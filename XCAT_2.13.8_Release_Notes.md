@@ -7,18 +7,19 @@
 #### Highlighted Functions
 
 * OpenBMC support (Alpha level code)  
-  * rspconfig to set OpenBMC ip/netmask/gateway/vlan
-  * rflash and rspconfig `sshcfg` run parallelly
+  * [rflash run parallelly](https://github.com/xcat2/xcat-core/pull/4097)
+  * [rspconfig `sshcfg` parallelly](https://github.com/xcat2/xcat-core/pull/4140)
+  * [enhance of rpower boot/reset](https://github.com/xcat2/xcat-core/pull/4153)
+  
 * performance enhancement
-  * Analyze nodeset db access problem
-  * refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.
+  * [refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.](https://github.com/xcat2/xcat-core/pull/4037)
+
+* [To support localdisk for diskless service node](http://xcat-docs.readthedocs.io/en/2.13.8/advanced/hierarchy/provision/diskless_sn.html)
+
 * For hardware discovery
   * enhance "xcatprobe clusterstatus" tool to report cluster status
-* For culumus switch
-  * culumus switch OS update
-  * configuration store and recovery
-* xCAT MN HA
-* PEGAS 1.0
+
+* [xCAT MN HA](https://github.com/xcat2/xcat-core/pull/4099)
 
 ## xCAT Documentation
 
@@ -56,7 +57,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
-
+[Issue #4192](https://github.com/xcat2/xcat-core/issues/4192) rpower (or framework) calls is not sent from xCAT in parallel
 
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
