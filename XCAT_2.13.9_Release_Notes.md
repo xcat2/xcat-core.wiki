@@ -6,7 +6,7 @@
 
 #### Highlighted Functions
 
-* version control of xCAT configuration data
+* xCAT configuration data export or import for version control
   * For node definitions, osimage, postscript
   
 * goconserver to provide remote access to system consoles
@@ -18,17 +18,19 @@
   
 * performance enhancement
   * deploy the performance test tool to real cluster quickly
-  * collect the performance about updatenode, pping...
+  * collect the performance data about updatenode, pping...
 
 * For hardware discovery
   * enhance "xcatprobe clusterstatus" tool to report cluster status
   * enhance xCAT-genesis-base to include all drivers installed on the host
 
-* For culumus switch
-  * culumus switch OS update
+* For cumulus switch
+  * culumus switch OS update, license management
   * configuration store and recovery
 
-* PEGAS 1.0
+* makehost/makedns enhancement
+
+* verification cuda 9.1, mellanox OFED 4.2.1 on lastest P9 OpenPOWER server
 
 ## xCAT Documentation
 
