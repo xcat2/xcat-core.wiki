@@ -8,7 +8,7 @@
   * [rflash run parallelly](https://github.com/xcat2/xcat-core/pull/4097)
   * [rspconfig `sshcfg` parallelly](https://github.com/xcat2/xcat-core/pull/4140)
   * [enhance of rpower boot/reset](https://github.com/xcat2/xcat-core/pull/4153)
-  
+  * [rpower (or framework) calls is not sent from xCAT in parallel](https://github.com/xcat2/xcat-core/issues/4192) 
 * nodeset error handling enhancement for batch operation
   * [refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.](https://github.com/xcat2/xcat-core/pull/4037)
 
@@ -57,7 +57,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
-[Issue #4192](https://github.com/xcat2/xcat-core/issues/4192) rpower (or framework) calls is not sent from xCAT in parallel
+
 
 [Issue #4138](https://github.com/xcat2/xcat-core/issues/4138) the node status cannot be updated on normal system reboot
 
