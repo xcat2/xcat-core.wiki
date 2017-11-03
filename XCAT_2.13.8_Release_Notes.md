@@ -10,7 +10,7 @@
   * [enhance of rpower boot/reset](https://github.com/xcat2/xcat-core/pull/4153)
   * [rpower (or framework) calls is not sent from xCAT in parallel](https://github.com/xcat2/xcat-core/issues/4192) 
 * nodeset error handling enhancement for batch operation
-  * [refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broke.](https://github.com/xcat2/xcat-core/pull/4037)
+  * [refine nodeset to fix the issue that if one node failed, the nodeset for multiple nodes will be broken.](https://github.com/xcat2/xcat-core/pull/4037)
 
 * [To support localdisk for diskless service node](http://xcat-docs.readthedocs.io/en/2.13.8/advanced/hierarchy/provision/diskless_sn.html)
 
