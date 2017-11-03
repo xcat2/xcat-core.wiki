@@ -19,7 +19,8 @@
 * [xCAT MN HA](https://github.com/xcat2/xcat-core/pull/4099)
 
 * For hardware discovery
-  * Provide [xCAT-genesis-builder rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-builder-2.13.8-snap201710190001.noarch.rpm) to have user be able to build xCAT-genesis-base rpm package on latest RH host OS.
+
+   Hardware discovery on P9 using the Fedora26 based `xCAT-genesis-base` will cause a segmentation faults while running discovery inside the Genesis Kernel. [Issue #3870](https://github.com/xcat2/xcat-core/issues/3870).  See the following [documented workaround procedure](http://xcat-docs.readthedocs.io/en/2.13.8/references/coral/known_issues/genesis_base.html).
  
 ## xCAT Documentation
 
