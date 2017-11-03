@@ -78,8 +78,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
+[Issue #3870](https://github.com/xcat2/xcat-core/issues/3870) Running discover on the latest P9 Processor causes segmentation fault in dodiscovery [Workaround - Build xCAT Genesis Base using RHELS 7.4 for Power9](http://xcat-docs.readthedocs.io/en/2.13.8/references/coral/known_issues/genesis_base.html)
+
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
 
 [Issue #4000](https://github.com/xcat2/xcat-core/issues/4000) Node group name does not work if only consists of numbers
 
 [Issue #274](https://github.com/xcat2/xcat-core/issues/274) rhels7.4/rhels7.2 diskless hang on Power S822LC
+
