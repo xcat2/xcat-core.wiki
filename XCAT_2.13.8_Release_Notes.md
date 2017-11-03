@@ -74,6 +74,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## Restrictions and Known Issues 
 [Issue #4236](https://github.com/xcat2/xcat-core/issues/4236)[OpenBMC] rinv firm verbose shows all firmware as "active" one with *
 
+[Issue #3309](https://github.com/xcat2/xcat-core/issues/3309)[OpenBMC] The support to set hostname in the BMC is complete with xCAT, but an issue with the BMC level > ibm-v1.99.9-0-r4 causes hostname to not be effective. 
+
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
