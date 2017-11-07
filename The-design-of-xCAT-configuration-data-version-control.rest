@@ -78,5 +78,37 @@ rack
 
      [3]. if "image" is an osimage name, the fields should be included in the osimage object
 
-3.  
+3. The mapping between objects and DB tables
+ 
+    * plan#1: SQLALchemy+class for table+object schema+class for object
+      
+        * pros: 
+  
+           - do not need to process the db operation and difference between different backend databases
+ 
+           - support user customized object schema
+   
+           - clear code hierarchy
+      
+           - rich & flexible file format IO support in python
+
+
+     * plan#2: refine XXdef commands to eliminate special case, REGEX translation and attribute inheritance
+
+         * cons:
+   
+            - the code logic of object manipulation is TOO complex and mess up, too many special cases and obscure code logic
+
+     * plan #3: implement a tool with subroutines in Table.pm module
+          
+          * cons:
+         
+            - perl have poor support on the data persistent. 
+
+            - need to re implement the logic for object<==>DB mapping
+             
+                     
+          
+       
+
 
