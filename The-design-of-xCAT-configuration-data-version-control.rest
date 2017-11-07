@@ -1,0 +1,82 @@
+Taget
+======
+1. all the cluster configuration data in xCAT can be exported as objects in yaml files
+
+   * the configuration files can be managed by version control tools 
+   * the object definitions in the configuration files should contain the raw data in DB, without any REGEX translation and group attributes inheritance.
+   * the configuration files can be imported to xCAT DB
+   * the configuration files should be representation of objects, the object schema should be defined based on current xCAT object definitions
+   * the configuration files can be used as the inventory file for configuration management tool (Ansible)   
+   
+2. the related files in object definitions should be exported, include:
+
+   * node object: postscripts, postbootscripts
+   * osimage object: synclists, postscripts, postbootscripts, template, pkglist,otherpkglist, exlist, postinstall, partitionfile
+    
+TODO list
+==========
+
+1. abstract the schema of the xCAT objects
+
+-auditlog-
+
+boottarget
+
+-eventlog-
+
+firmware
+
+**group**
+
+kit
+
+kitcomponent
+
+kitrepo
+
+-monitoring-
+
+**network**
+
+**node**
+
+-notification-
+
+osdistro
+
+osdistroupdate
+
+**osimage(need enhance)**
+
+**pdu**
+
+**policy**
+
+rack
+
+**route**
+
+**site(need enhance)**
+
+-taskstate-
+
+**zone**
+
+**passwd (NEW)**
+
+
+
+2.  special cases in object abstraction
+
+(1). the "xcatdefaults" entry in postscripts table should be included in site object
+
+(2). the litefile, statelite and litetree tables
+     
+     [1]. if "image" is osimage groups, the fields should be included as attributes of the osimage object with the osimage group name
+ 
+     [2]. if "image" is ALL, the fields should be included as attributes of the osimage object with the osimage "ALL" 
+
+     [3]. if "image" is an osimage name, the fields should be included in the osimage object
+
+3.  
+
