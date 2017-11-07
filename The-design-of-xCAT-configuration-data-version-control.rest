@@ -74,7 +74,7 @@ rack
      
      [1]. if "image" is osimage groups, the fields should be included as attributes of the osimage object with the osimage group name
  
-     [2]. if "image" is ALL, the fields should be included as attributes of the osimage object with the osimage "ALL" 
+     [2]. if "image" is ALL, the fields should be included as attributes of the osimage object with the osimage group name "ALL" 
 
      [3]. if "image" is an osimage name, the fields should be included in the osimage object
 
