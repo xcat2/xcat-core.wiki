@@ -28,7 +28,7 @@ Table of Contents
   * [ONIE switch](mini-design-of-ZTP-based-onie-switch-discovery-and-configuration) (Yang Song)
   * [confignetwork integrate confignics configeth configib functions usage design](confignetwork-integrate-confignics_configeth_configib-functions-usage) (Bai Yuan)
   * [the mini design of license and network policy distribution](the-mini-design-of-license-and-network-policy-distribution)(yang song)
-  * [the mini design of xCAT data version control](The-design-of-xCAT-configuration-data-version-control)
+  * [the mini design of xCAT data version control](The-design-of-xCAT-configuration-data-version-control)(yang song)
 
 ## xCAT 2.12 Mini-Designs
   * [Switch-based switch discovery](minidesign Switch-based switch discovery) (Casandra Qiu)
