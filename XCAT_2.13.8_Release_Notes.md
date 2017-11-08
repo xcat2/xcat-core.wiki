@@ -73,6 +73,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 [Issue #3026](https://github.com/xcat2/xcat-core/issues/3026) xcatd reported "Died at /opt/xcat/sbin/xcatd" when openbmc nodes updated its status from "installing" to "booting"
 
 ## Restrictions and Known Issues 
+
+[Issue #4264](https://github.com/xcat2/xcat-core/issues/4264)[OpenBMC] rpower command intermittently reports 503 Service Unavailable Error
+
 [Issue #4236](https://github.com/xcat2/xcat-core/issues/4236)[OpenBMC] rinv firm verbose shows all firmware as "active" one with *
 
 [Issue #3309](https://github.com/xcat2/xcat-core/issues/3309)[OpenBMC] The support to set hostname in the BMC is complete with xCAT, but an issue with the BMC level > ibm-v1.99.9-0-r4 causes hostname to not be effective. 
