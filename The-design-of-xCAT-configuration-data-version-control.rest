@@ -1,22 +1,226 @@
 Taget
 ======
-1. all the cluster configuration data in xCAT can be exported as objects in yaml files
 
-   * the configuration files can be managed by version control tools 
-   * the object definitions in the configuration files should contain the raw data in DB, without any REGEX translation and group attributes inheritance.
-   * the configuration files can be imported to xCAT DB
-   * the configuration files should be representation of objects, the object schema should be defined based on current xCAT object definitions
+1. 3 levels of object abstraction
+
+   * object definition (object definition in xCAT DB)
+   * object data (object definition + configuration files referenced in object definition)
+   * object entity (object data + object backend dirs/files + relationships with other objects + xCAT generated config files )
+
+   As the first step, the "object definition" and "object data" level will be first covered. 
+
+2. all the cluster configuration data in xCAT can be exported/imported as objects in yaml & json format
+
+   * the configuration files should be representation of objects, the schema of objects should be well defined
+
+       - include all KEY information in xCAT DB
+
+       - objects should be loosely coupled 
+
+       - suitable for manipulation with RESTful API and representation on GUI   
+
+   * the object schema can be configurable
+
+   * object attributes should only contain raw data in DB, without any REGEX translation or group attributes inheritance
+
    * the configuration files can be used as the inventory file for configuration management tool (Ansible)   
    
-2. the related files in object definitions should be exported, include:
+3. the config files in "object data" include:
 
    * node object: postscripts, postbootscripts
    * osimage object: synclists, postscripts, postbootscripts, template, pkglist,otherpkglist, exlist, postinstall, partitionfile
     
-TODO list
+
+Plan
+====
+
+1. object abstraction
+   
+   - figure out the key xCAT objects
+   
+   - determine the schemas for the xCAT objects
+
+2. support the mapping between object definitions and tables in xCAT DB
+
+   - ORM: SQLALchemy<==>class for table<= object schema =>class for object 
+
+3. determine the format and layout of object persistent files, need to consider
+   
+   - json/yaml
+   
+   - interaction with configuration management tools(Ansible: https://github.com/chenglch/xcat-play/tree/master/ansible/xcat2)
+
+4. support the persistence of object definitions in yaml/json format
+
+5. support import of persisted object definitions  
+   
+6. support configurable object schema
+
+7. support the persistency of object data 
+
+8. support the "object entity" (TBD)  
+
+
+Progress
 ==========
 
-1. abstract the schema of the xCAT objects
+1. An summary of current xCAT objects and Tables
+
+there are 72 tables in xCAT
+
+auditlog
+bootparams
+boottarget
+cfgmgt
+chain
+deps
+discoverydata
+domain
+eventlog
+firmware
+hosts
+hwinv
+hypervisor
+ipmi
+iscsi
+kit
+kitcomponent
+kitrepo
+kvm_masterdata
+kvm_nodedata
+linuximage
+litefile
+litetree
+mac
+mic
+monitoring
+monsetting
+mp
+mpa
+networks
+nics
+nimimage
+nodegroup
+nodehm
+nodelist
+nodepos
+noderes
+nodetype
+notification
+openbmc
+osdistro
+osdistroupdate
+osimage
+passwd
+pdu
+pduoutlet
+performance
+policy
+postscripts
+ppc
+ppcdirect
+ppchcp
+prescripts
+prodkey
+rack
+routes
+servicenode
+site
+statelite
+storage
+switch
+switches
+taskstate
+token
+virtsd
+vm
+vmmaster
+vpd
+websrv
+winimage
+zone
+zvm
+
+59 of them are abstracted to or referred in xCAT objects
+
+     auditlog
+     bootparams
+     boottarget
+     cfgmgt
+     chain
+     domain
+     eventlog
+     firmware
+     hosts
+     hwinv
+     hypervisor
+     ipmi
+     iscsi
+     kit
+     kitcomponent
+     kitrepo
+     linuximage
+     mac
+     mic
+     monitoring
+     mp
+     mpa
+     networks
+     nics
+     nimimage
+     nodegroup
+     nodehm
+     nodelist
+     nodepos
+     noderes
+     nodetype
+     notification
+     openbmc
+     osdistro
+     osdistroupdate
+     osimage
+     pdu
+     pduoutlet
+     policy
+     postscripts
+     ppc
+     ppcdirect
+     ppchcp
+     prescripts
+     prodkey
+     rack
+     routes
+     servicenode
+     site
+     storage
+     switch
+     switches
+     taskstate
+     vm
+     vpd
+     websrv
+     winimage
+     zone
+     zvm
+
+the following 13 tables are not related to any object:
+
+< deps
+< discoverydata
+< kvm_masterdata
+< kvm_nodedata
+< litefile
+< litetree
+< monsetting
+< passwd
+< performance
+< statelite
+< token
+< virtsd
+< vmmaster
+
+
+2. A draft of xCAT objects available for version control
 
 -auditlog-
 
@@ -36,9 +240,9 @@ kitrepo
 
 -monitoring-
 
-**network**
+**network(need enhance)**
 
-**node**
+**node(need enhance)**
 
 -notification-
 
@@ -66,7 +270,7 @@ rack
 
 
 
-2.  special cases in object abstraction
+3.  some special cases in object abstraction
 
 (1). the "xcatdefaults" entry in postscripts table should be included in site object
 
@@ -78,19 +282,17 @@ rack
 
      [3]. if "image" is an osimage name, the fields should be included in the osimage object
 
-3. The mapping between objects and DB tables
+4. investigated the implementation of DB2OBJ 
  
     * plan#1: SQLALchemy+class for table+object schema+class for object
       
         * pros: 
-  
-           - do not need to process the db operation and difference between different backend databases
+           
+           - no backward compatibility, clean code hierarchy 
  
-           - support user customized object schema
-   
-           - clear code hierarchy
-      
-           - rich & flexible file format IO support in python
+           - support configurable object schema
+         
+           - rich & flexible libraries for DB2OBJ mapping, data persistency in python
 
 
      * plan#2: refine XXdef commands to eliminate special case, REGEX translation and attribute inheritance
@@ -98,17 +300,17 @@ rack
          * cons:
    
             - the code logic of object manipulation is TOO complex and mess up, too many special cases and obscure code logic
-
-     * plan #3: implement a tool with subroutines in Table.pm module
           
-          * cons:
-         
-            - perl have poor support on the data persistent. 
+            - tightly coupled with current xCAT XXdef object ,  
 
-            - need to re implement the logic for object<==>DB mapping
-             
+            - limited room for xCAT object restructure
+
+5. investigated the layout of the inventory files for Ansible
+   
+   - https://github.com/chenglch/xcat-play/blob/master/ansible/xcat2/inventory/inventory.yml.example
+
+       
                      
           
        
-
 
