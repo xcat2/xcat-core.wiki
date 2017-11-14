@@ -106,6 +106,25 @@ See [issue #8](https://github.com/chenglch/goconserver/issues/8)
 - FAILED
 ```
 ## Performance Test
+| VSZ | RSS | OFD | Nodes |
+| ---: | ---: | ---: | ---: |
+| 203776 | 9792 | 13 | 0 node |
+| 205632 | 9792 | 14 | 1 node |
+| 208064 | 9792 | 15 | 2 nodes |
+| 209216 | 9792 | 18 | 5 nodes |
+| 284032 | 9792 | 23 | 10 nodes |
+| 285120 | 9792 | 33 | 20 nodes |
+| 287232 | 9792 | 63 | 50 nodes |
+| 365184 | 14080 | 113 | 100 nodes |
+| 1286080 | 24512 | 213 | 200 nodes |
+| 724480 | 72192 | 513 | 500 nodes |
+| 785600 | 120512 | 1013 | 1000 nodes |
+| ... | ... | ... | ... |
+| ?? | ?? | *n* + 13 | *n* nodes |
+
+VSS - Virtual memory size of the process in KiB (1024-byte units). Device mappings are currently excluded; this is subject to change.
+RSS - Resident set size, the non-swapped physical memory that a task has used (in kiloBytes).
+OFD - Opened file descriptors.
 
 Performance Testing was not done for `goconserver` yet.
 
