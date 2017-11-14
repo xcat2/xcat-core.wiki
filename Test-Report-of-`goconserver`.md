@@ -122,9 +122,9 @@ See [issue #8](https://github.com/chenglch/goconserver/issues/8)
 | ... | ... | ... | ... |
 | ?? | ?? | *n* + 13 | *n* nodes |
 
-VSS - Virtual memory size of the process in KiB (1024-byte units). Device mappings are currently excluded; this is subject to change.
-RSS - Resident set size, the non-swapped physical memory that a task has used (in kiloBytes).
-OFD - Opened file descriptors.
+ * VSS - Virtual memory size of the process in KiB (1024-byte units). Device mappings are currently excluded; this is subject to change.
+ * RSS - Resident set size, the non-swapped physical memory that a task has used (in kiloBytes).
+ * OFD - Opened file descriptors.
 
 Performance Testing was not done for `goconserver` yet.
 
