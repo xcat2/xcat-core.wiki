@@ -76,6 +76,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 [Issue #4264](https://github.com/xcat2/xcat-core/issues/4264)[OpenBMC] rpower command intermittently reports 503 Service Unavailable Error
 
+[Issue #4240](https://github.com/xcat2/xcat-core/issues/4240) bmcdiscover `--check` and `--ipsource` are not supported.
+
 [Issue #4236](https://github.com/xcat2/xcat-core/issues/4236)[OpenBMC] rinv firm verbose shows all firmware as "active" one with *
 
 [Issue #3309](https://github.com/xcat2/xcat-core/issues/3309)[OpenBMC] The support to set hostname in the BMC is complete with xCAT, but an issue with the BMC level > ibm-v1.99.9-0-r4 causes hostname to not be effective. 
@@ -89,4 +91,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 [Issue #4000](https://github.com/xcat2/xcat-core/issues/4000) Node group name does not work if only consists of numbers
 
 [Issue #274](https://github.com/xcat2/xcat-core/issues/274) rhels7.4/rhels7.2 diskless hang on Power S822LC
+
 
