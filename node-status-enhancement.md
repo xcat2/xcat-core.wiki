@@ -4,7 +4,7 @@
 ## Identify the key checkpoint for below kind of node operation
 - Provisioning
 - Discovery
-- Node reboot
+- Node reboot (Diskful)
 
 The goal here is to standardize the xCAT status and provide a way for the Admin to better understand the progress of xCAT provisioning on the nodes and the state changes reflected in the status attribute for the node. If the node is stuck at some status, they can easily determine where the error occurred.
 
@@ -48,7 +48,6 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
 </table>
 
 - Diskless installation
-
 In this kind of OS installation, xCAT will provision the node with a pre-built images. 
 
 <table>
@@ -78,11 +77,44 @@ In this kind of OS installation, xCAT will provision the node with a pre-built i
   </tr>
 </table>
 
+### Node reboot 
+For diskless node, a reboot means a new installation. So here is only for diskful compute nodes.
+<table>
+  <tr>
+    <td>Shut-down</td>
+    <td>powering-off</td>
+    <td>Server is shutting down</td>
+  </tr>
+  <tr>
+    <td>Rebooting</td>
+    <td>powering-on</td>
+    <td>Server is booting</td>
+  </tr>
+  <tr>
+    <td rowspan=4>xCAT Postsbootcript Processing</td> 
+    <td>configuring</td>
+    <td>Post Boot Scripts Running (Only available when `site.runbootscripts=yes`)</td>
+  </tr>
+  <tr>
+    <td>booted|failed</td>
+    <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
+  </tr>
+</table>
+
+
 ## A convenient tool to check the node status
 Now the status are only in log file, it is planned to have a new `xcatprobe` sub-command to show the status changing history.
 ```
 nodecheck config [-n noderange] [-V|--verbose]
 nodecheck status [-n noderange] [-V|--verbose]
+
+Example output:
+boston02:
+07-07-2017 17:01:27 powering-on
+07-07-2017 17:10:26 installing
+07-07-2017 17:31:08 booting
+07-07-2017 17:38:08 configuring
+07-07-2017 17:39:47 booted
 ```
 
 The contents in `/var/log/xcat/cluster.log` like below:
