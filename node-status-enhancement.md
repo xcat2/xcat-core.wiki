@@ -92,9 +92,15 @@ In this kind of OS installation, xCAT will provision the node with a pre-built i
 For diskless node, a reboot means a new installation. So here is only for diskful compute nodes.
 <table>
   <tr>
+    <td><b>Stage</b></td>
+    <td><b>Status</b></td>
+    <td><b>Set by</b></td>
+    <td><b>Notes</b></td>
+  </tr>
+  <tr>
     <td>Shut-down</td>
     <td>powering-off</td>
-    <td><b>Set by</b></td>
+    <td>rpower</td>
     <td>Server is shutting down</td>
   </tr>
   <tr>
