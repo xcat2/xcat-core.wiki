@@ -100,7 +100,7 @@ For diskless node, a reboot means a new installation. So here is only for diskfu
   <tr>
     <td>Shut-down</td>
     <td>powering-off</td>
-    <td>rpower</td>
+    <td>xcatpostinit1</td>
     <td>Server is shutting down</td>
   </tr>
   <tr>
