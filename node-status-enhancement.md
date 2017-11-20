@@ -25,10 +25,10 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
   <tr>
     <td>Booting from net</td>
     <td>powering-on</td>
-    <td>1. Server is powering on 2. And try to boot itself via `bootp` ib provision NIC</td>
+    <td>1. Server is powering on 2. And try to boot itself via `bootp` on provision NIC</td>
   </tr>
   <tr>
-   <td rowspan=2>OS installing</td> 
+   <td rowspan=2>OS Provisioning</td> 
    <td>installing</td>
    <td>Operating System is installing</td>
   </tr>
@@ -43,12 +43,40 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
   </tr>
   <tr>
     <td>booted|failed</td>
-    <td>xCAT completed all defined configuration and OS is deployed. If any postbootscript failed, the status will be failed</td>
+    <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
 
 - Diskless installation
 
+In such kind of OS installation, xCAT will generate the corresponding boot configuration files and leverage the OS primitive installer to finish the whole OS installation and configuration. 
+
+<table>
+  <tr>
+    <td><b>Stage</b></td>
+    <td><b>Status</b></td>
+    <td><b>Notes</b></td>
+  </tr>
+  <tr>
+    <td>Booting from net</td>
+    <td>powering-on</td>
+    <td>1. Server is powering on 2. And try to boot itself via `bootp` on provision NIC</td>
+  </tr>
+  <tr>
+   <td>OS Provisioning</td> 
+   <td>netbooting</td>
+   <td>Operating System is installing</td>
+  </tr>
+  <tr>
+    <td rowspan=4>xCAT Postsbootcript Processing</td> 
+    <td>configuring</td>
+    <td>Post Boot Scripts Running</td>
+  </tr>
+  <tr>
+    <td>booted|failed</td>
+    <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
+  </tr>
+</table>
 
 ## Other Design Considerations
 
