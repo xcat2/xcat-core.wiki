@@ -49,7 +49,7 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
 
 - Diskless installation
 
-In such kind of OS installation, xCAT will generate the corresponding boot configuration files and leverage the OS primitive installer to finish the whole OS installation and configuration. 
+In this kind of OS installation, xCAT will provision the node with a pre-built images. 
 
 <table>
   <tr>
