@@ -78,6 +78,22 @@ In this kind of OS installation, xCAT will provision the node with a pre-built i
   </tr>
 </table>
 
+## A convenient tool to check the node status
+Now the status are only in log file, it is planned to have a new `xcatprobe` sub-command to show the status changing history.
+```
+nodecheck config [-n noderange] [-V|--verbose]
+nodecheck status [-n noderange] [-V|--verbose]
+```
+
+To be able to do something like: `grep "<node> status: " /var/log/xcat/cluster.log` and watch the progression of the provisioning:
+
+```
+cluster.log-20170709:Jul  7 17:01:27 c910f02c05p03 xcat: boston02 status: powering-on statustime: 07-07-2017 17:01:27
+cluster.log-20170709:Jul  7 17:10:26 c910f02c05p03 xcat: boston02 status: installing statustime: 07-07-2017 17:10:26
+cluster.log-20170709:Jul  7 17:31:08 c910f02c05p03 xcat: boston02 status: booting statustime: 07-07-2017 17:31:08
+cluster.log-20170709:Jul  7 17:39:47 c910f02c05p03 xcat: boston02 status: booted statustime: 07-07-2017 17:39:47
+```
+
 ## Other Design Considerations
 
   * **N/A**
