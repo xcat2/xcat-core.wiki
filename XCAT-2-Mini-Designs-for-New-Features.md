@@ -22,6 +22,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.13 Mini-Designs
+  * [Node status enhancement](node-status-enhancement) (Bin Xu)
   * [OpenBMC rspconfig network](rspconfig-network) (Xu Wei)
   * [OpenBMC rflash parallel](Support-uploading-openbmc-firmware-in-parallel) (Cheng Long)
   * [OpenBMC support](openbmc_support) (Xu Wei)
