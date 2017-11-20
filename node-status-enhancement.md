@@ -147,3 +147,6 @@ When the node hang at one status, how to debug and find the root cause.
 ## Other Design Considerations
 
   * **N/A**
+
+## Out of Scope
+As the status is reported by Compute Nodes, so if there might be potential issue the status cannot be reported to management node successfully. (For example, networking issue)
