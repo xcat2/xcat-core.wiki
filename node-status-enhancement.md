@@ -85,14 +85,17 @@ nodecheck config [-n noderange] [-V|--verbose]
 nodecheck status [-n noderange] [-V|--verbose]
 ```
 
-To be able to do something like: `grep "<node> status: " /var/log/xcat/cluster.log` and watch the progression of the provisioning:
-
+The contents in `/var/log/xcat/cluster.log` like below:
 ```
 cluster.log-20170709:Jul  7 17:01:27 c910f02c05p03 xcat: boston02 status: powering-on statustime: 07-07-2017 17:01:27
 cluster.log-20170709:Jul  7 17:10:26 c910f02c05p03 xcat: boston02 status: installing statustime: 07-07-2017 17:10:26
 cluster.log-20170709:Jul  7 17:31:08 c910f02c05p03 xcat: boston02 status: booting statustime: 07-07-2017 17:31:08
 cluster.log-20170709:Jul  7 17:39:47 c910f02c05p03 xcat: boston02 status: booted statustime: 07-07-2017 17:39:47
 ```
+
+## Q & A document on how to debug the issue
+If a node has an intermediate status for a long time, it may mean some issues on it. Here we need provide a Q&A for it.
+When the node hang at one status, how to debug and find the root cause.
 
 ## Other Design Considerations
 
