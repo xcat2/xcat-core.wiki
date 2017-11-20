@@ -20,29 +20,35 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
   <tr>
     <td><b>Stage</b></td>
     <td><b>Status</b></td>
+    <td><b>Set by</b></td>
     <td><b>Notes</b></td>
   </tr>
   <tr>
     <td>Booting from net</td>
     <td>powering-on</td>
+    <td>rpower</td>
     <td>1. Server is powering on 2. And try to boot itself via `bootp` on provision NIC</td>
   </tr>
   <tr>
    <td rowspan=2>OS Provisioning</td> 
    <td>installing</td>
+   <td>pre-script in kickstart</td>
    <td>Operating System is installing</td>
   </tr>
   <tr>
     <td>booting</td>
+    <td>post-script in kickstart</td>
     <td>After finishing all xCAT Postscript and Operating System is rebooting to firstboot</td>
   </tr>
   <tr>
     <td rowspan=4>xCAT Postsbootcript Processing</td> 
     <td>configuring</td>
+    <td>TBD</td>
     <td>Post Boot Scripts Running</td>
   </tr>
   <tr>
     <td>booted|failed</td>
+    <td>xcatpostinit1</td>
     <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
@@ -54,25 +60,30 @@ In this kind of OS installation, xCAT will provision the node with a pre-built i
   <tr>
     <td><b>Stage</b></td>
     <td><b>Status</b></td>
+    <td><b>Set by</b></td>
     <td><b>Notes</b></td>
   </tr>
   <tr>
     <td>Booting from net</td>
     <td>powering-on</td>
+    <td>rpower</td>
     <td>1. Server is powering on 2. And try to boot itself via `bootp` on provision NIC</td>
   </tr>
   <tr>
    <td>OS Provisioning</td> 
    <td>netbooting</td>
+   <td>script in dracut</td>
    <td>Operating System is installing</td>
   </tr>
   <tr>
     <td rowspan=4>xCAT Postsbootcript Processing</td> 
     <td>configuring</td>
+    <td>TBD</td>
     <td>Post Boot Scripts Running</td>
   </tr>
   <tr>
     <td>booted|failed</td>
+    <td>xcatpostinit1</td>
     <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
@@ -83,20 +94,24 @@ For diskless node, a reboot means a new installation. So here is only for diskfu
   <tr>
     <td>Shut-down</td>
     <td>powering-off</td>
+    <td><b>Set by</b></td>
     <td>Server is shutting down</td>
   </tr>
   <tr>
     <td>Rebooting</td>
     <td>powering-on</td>
+    <td>xcatpostinit1</td>
     <td>Server is booting</td>
   </tr>
   <tr>
     <td rowspan=4>xCAT Postsbootcript Processing</td> 
     <td>configuring</td>
+    <td>TBD</td>
     <td>Post Boot Scripts Running (Only available when `site.runbootscripts=yes`)</td>
   </tr>
   <tr>
     <td>booted|failed</td>
+    <td>xcatpostinit1</td>
     <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
