@@ -19,13 +19,13 @@ rflash <noderange> -d /path-to-directory/
      * do some error checking, only 1 PNOR and 1 BMC  are allowed
      * If there is only 1 tar ball file, suggest : user put both 1 PNOR and 1 BMC in this directory or using -a option, exit command
      * upload the 2 tar ball files
-  3. Power OFF the Host
-  4. Activate the BMC
-  5. Activate the PNOR
-  6. Wait here until the BMC and PNOR become Active
-  7. Once both active:
+  3. Activate the BMC
+  4. Activate the PNOR
+  5. Wait here until the BMC and PNOR become Active
+  6. Once both active:
      * Reboot the bmc
      * Wait for BMC to become BMCReady (takes 4-5 minutes or so...
+  7. Power OFF the Host
   8. Power on the host
   9. Exit command.
 
@@ -36,10 +36,6 @@ LOGIN
 RFLASH_FILE_UPLOAD_REQUEST            -------> upload bmc+pnor tar ball
     |
 RFLASH_FILE_UPLOAD_RESPONSE      
-    |
-RPOWER_OFF_REQUEST                    -------> power off host
-    |
-RPOWER_OFF_RESPONSE
     |
 RFLASH_UPDATE_CHECK_ID_REQUEST 
     |
@@ -60,6 +56,10 @@ RFLASH_UPDATE_CHECK_STATE_RESPONSE
 RPOWER_BMCREBOOT_REQUEST              -------> if BMCReady, reboot bmc
     |
 RPOWER_RESET_RESPONSE
+    |
+RPOWER_OFF_REQUEST                    -------> power off host
+    |
+RPOWER_OFF_RESPONSE
     |
 RPOWER_ON_REQUEST                     -------> power on host 
     |
