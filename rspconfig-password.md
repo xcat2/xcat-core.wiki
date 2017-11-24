@@ -8,7 +8,7 @@ Set password: # curl -k b cjar -X POST -H "Content-Type: application/json" -d '{
 
 ## Interface
 
-rspconfig <noderange> bmc_passwd={currentpasswd,newpasswd}
+rspconfig <noderange> admin_passwd={currentpasswd,newpasswd}
 
 ## Status Machine
 
