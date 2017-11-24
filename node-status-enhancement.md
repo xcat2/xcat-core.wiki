@@ -48,7 +48,7 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
   </tr>
   <tr>
     <td>booted|failed</td>
-    <td>xcatpostinit1</td>
+    <td>xcatpostinit1->xcatinstallpost</td>
     <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
@@ -100,30 +100,30 @@ For diskless node, a reboot means a new installation. So here is only for diskfu
   <tr>
     <td>Shut-down</td>
     <td>powering-off</td>
-    <td>xcatpostinit1</td>
+    <td>rpower</td>
     <td>Server is shutting down</td>
   </tr>
   <tr>
     <td>Rebooting</td>
     <td>powering-on</td>
-    <td>xcatpostinit1</td>
+    <td>rpower</td>
     <td>Server is booting</td>
   </tr>
   <tr>
     <td rowspan=4>xCAT Postboot Processing</td> 
+    <td>postbooting</td>
     <td>xcatpostinit1->xcatdlspost</td>
-    <td>TBD</td>
     <td>Post Boot Scripts Running (Only available when `site.runbootscripts=yes`)</td>
   </tr>
   <tr>
     <td>booted|failed</td>
-    <td>xcatpostinit1</td>
+    <td>xcatpostinit1->xcatdlspost</td>
     <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
+Note: if the reboot is triggered from compute node via 'reboot' command, then no 'powering-on' stage, and the 'powering-on'is set by 'xcatpostinit1'
 
-
-## A convenient tool to check the node status
+## A convenient tool to check the node status (After discussion, this feature is defered)
 Now the status are only in log file, it is planned to have a new `xcatprobe` sub-command to show the status changing history.
 ```
 nodecheck config [-n noderange] [-V|--verbose]
