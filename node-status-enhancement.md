@@ -41,9 +41,9 @@ In such kind of OS installation, xCAT will generate the corresponding boot confi
     <td>After finishing all xCAT Postscript and Operating System is rebooting to firstboot</td>
   </tr>
   <tr>
-    <td rowspan=4>xCAT Postsbootcript Processing</td> 
-    <td>configuring</td>
-    <td>TBD</td>
+    <td rowspan=4>xCAT Postboot Processing</td> 
+    <td>postbooting</td>
+    <td>xcatpostinit1->xcatinstallpost</td>
     <td>Post Boot Scripts Running</td>
   </tr>
   <tr>
@@ -76,14 +76,14 @@ In this kind of OS installation, xCAT will provision the node with a pre-built i
    <td>Operating System is installing</td>
   </tr>
   <tr>
-    <td rowspan=4>xCAT Postsbootcript Processing</td> 
-    <td>configuring</td>
-    <td>TBD</td>
+    <td rowspan=4>xCAT Postboot Processing</td> 
+    <td>postbooting</td>
+    <td>xcatpostinit1->xcatdlspost</td>
     <td>Post Boot Scripts Running</td>
   </tr>
   <tr>
     <td>booted|failed</td>
-    <td>xcatpostinit1</td>
+    <td>xcatpostinit1->xcatdlspost</td>
     <td>xCAT completed all defined configuration and OS is deployed. (If any postbootscript failed, the status will be failed)</td>
   </tr>
 </table>
@@ -110,8 +110,8 @@ For diskless node, a reboot means a new installation. So here is only for diskfu
     <td>Server is booting</td>
   </tr>
   <tr>
-    <td rowspan=4>xCAT Postsbootcript Processing</td> 
-    <td>configuring</td>
+    <td rowspan=4>xCAT Postboot Processing</td> 
+    <td>xcatpostinit1->xcatdlspost</td>
     <td>TBD</td>
     <td>Post Boot Scripts Running (Only available when `site.runbootscripts=yes`)</td>
   </tr>
@@ -134,7 +134,7 @@ boston02:
 07-07-2017 17:01:27 powering-on
 07-07-2017 17:10:26 installing
 07-07-2017 17:31:08 booting
-07-07-2017 17:38:08 configuring
+07-07-2017 17:38:08 postbooting
 07-07-2017 17:39:47 booted
 ```
 
