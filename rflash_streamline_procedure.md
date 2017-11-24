@@ -6,9 +6,10 @@ In the past, BMCs also provided a single image with BMC+PNOR or a utility to per
 So for OpenBMC, we can streamline the firmware flash process to do the necessary steps against the target node to help ensure that the BMC and PNOR are updated correctly and the BMC and Host are rebooted for the update to apply.
 ## Interface
 In the past, [-d|--delete] is to delete update image from BMC. 
-In this enhancement, keeping ``--delete`` to delete update image as original function, while using ``-d <path-to-directory>`` to specify BMC+PNOR tar ball directory, like this: 
+In this enhancement, keeping ``--delete`` to delete update image as original function, while using ``-d <path-to-directory>`` to specify BMC+PNOR tar ball directory. If disable reboot host, using ``--no-host-reboot`` option like this: 
 ```
 rflash <noderange> -d /path-to-directory/
+rflash <noderange> -d /path-to-directory/ --no-host-reboot
 ```
 ## Plugin file
 /opt/xcat/lib/perl/xCAT_plugin/openbmc.pm /opt/xcat/lib/perl/xCAT/OPENBMC.pm
