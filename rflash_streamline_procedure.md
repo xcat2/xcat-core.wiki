@@ -29,9 +29,8 @@ rflash <noderange> -d /path-to-directory/ --no-host-reboot
   6. Once both active:
      * Reboot the bmc
      * Wait for BMC to become BMCReady (takes 4-5 minutes or so...
-  7. Power OFF the Host
-  8. Power on the host
-  9. Exit command.
+  7. Power reset the Host
+  8. Exit command.
 
 ## Status Machine
 ```
