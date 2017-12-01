@@ -68,6 +68,6 @@ RPOWER_ON_REQUEST                     -------> power on host
     |
 RPOWER_ON_RESPONSE
 ```
-Add 2 new machine state for pnor: RFLASH_UPDATE_HOST_ACTIVATE_REQUEST and RFLASH_UPDATE_ACTIVATE_RESPONSE
+
 
 
