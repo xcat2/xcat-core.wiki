@@ -22,6 +22,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.13 Mini-Designs
+  * [OpenBMC rspconfig ntpservers](rspconfig-ntpservers) (Xu Wei)
   * [OpenBMC rspconfig password](rspconfig-password) (Xu Wei)
   * [Node status enhancement](node-status-enhancement) (Bin Xu)
   * [OpenBMC rspconfig network](rspconfig-network) (Xu Wei)
@@ -236,6 +237,5 @@ Table of Contents
   * [CRHS-like_function](CRHS-like_function) 
   * [getmacs/rnetboot enhancement](Getmacs_and_rnetboot_enhancement) 
   * [OS_Deployment_Monitoring_And_Automatic_Retry](OS_Deployment_Monitoring_And_Automatic_Retry) 
-
 
 
