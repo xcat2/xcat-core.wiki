@@ -30,5 +30,6 @@ High Level summary of completed and upcoming functions for xCAT 2.13.x.  See ind
 | 2.13.7        | Sept 22, 2017  | [xCAT 2.13.7 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.7_Release_Notes)| [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/30?closed=1) | 
 | 2.13.8        | Nov, 3, 2017  | [xCAT 2.13.8 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.8_Release_Notes)| [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/31?closed=1) | 
 | 2.13.9        | Dec, 15, 2017  | [xCAT 2.13.9 Pre-release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.9_Release_Notes) | TBD | 
-| 2.13.10       | Jan 27, 2018  | TBD | TBD | 
-| 2.13.11       | Mar, 9, 2018  | TBD | TBD | 
+| 2.13.10       | Jan 26, 2018  | TBD | TBD | 
+| 2.13.11       | Mar  9, 2018  | TBD | TBD | 
+| 2.14          | Apr 20, 2018  |  |  | 
