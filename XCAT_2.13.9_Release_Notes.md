@@ -1,4 +1,4 @@
-# 2.13.9 Pre Release Notes (GA Date: 12/15/17)
+# 2.13.9 Pre Release Notes (GA Date: ~~12/15/17~~ Target: 12/18/17)
 
 ## Highlighted Functions and Changes in Behavior
 
