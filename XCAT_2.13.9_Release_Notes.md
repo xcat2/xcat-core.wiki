@@ -32,6 +32,67 @@
 
 * verification cuda 9.1, mellanox OFED 4.2.1 on lastest P9 OpenPOWER server
 
+#### Technical Preview for  **goconserver**(Beta) feature 
+If you would like to try with **goconserver**(beta) - the new lightweight console server of xCAT, follow the below steps:
+
+- Stop and disable **conserver** service on MN and all service nodes
+    ```
+    systemctl stop conserver
+    systemctl disable conserver
+    ```
+- Download the latest **goconserver** package and install it on MN and all service nodes
+    ```
+    wget https://github.com/chenglch/goconserver/files/1558246/goconserver-0.1.0-snap201712140221.ppc64le.rpm.tar.gz
+    tar xvfz goconserver-0.1.0-snap201712140221.ppc64le.rpm.tar.gz
+    yum install goconserver-0.1.0-snap201712140221.ppc64le.rpm
+    ```
+And you could add this package into otherpkgs list of the osimage for service node.
+
+- Define your compute node with as normal, and using **makegocons** to register compute nodes into **goconserver**. Then you could use **rcons** to access the console.
+    ```
+    # chdef cn01 conserver=sn01
+    # makegocons cn01
+    cn01: Created
+    
+    # rcons cn01
+    ```
+
+- Unregister the console for compute nodes
+    ```
+    makegocons -d cn01
+    ```
+
+**Known Issue**:
+- Failed to start **goconserver** on service node, You could copy the certificate files to serivce node for a workaround.
+    ```
+    xdcp service /etc/xcat/cert/* /etc/xcat/cert/
+    makegocons cn01
+    ```
+
+- Failed to register compute node into **goconserver**. 
+If you start `goconserver` service before you running `makegocons`, **/etc/goconserver/server.conf** may not be generated successfully.
+You can workaround it with below steps:
+    ```
+    systemctl stop goconserver
+    makegocons cn01
+    ```
+- **conserver** is started on service node when restarting *xcatd* (node reboot, xCAT upgrade, etc), and it will cause duplicate console session for compute nodes. Just to stop *conserver* manually.
+    ```
+    systemctl stop conserver
+    ```
+
+Note: 
+To switch back to **conserver**, just follow below steps:
+
+    ```
+    makegocons -d
+    systemctl stop goconserver
+    systemctl start conserver
+    systemctl enable conserver
+    makeconservercf
+    ```
+
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
