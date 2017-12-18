@@ -13,7 +13,7 @@
   * enhancement to support hierarchy
   * enhancement for the console replay command (support to customize the number of console lines from rcons) 
 
-* OpenBMC support (Alpha level code)  
+* OpenBMC support 
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
   * new prototype to call OpenBMC RESTful interface?
   
