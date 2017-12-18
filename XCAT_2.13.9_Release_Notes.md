@@ -77,7 +77,7 @@ You can workaround it with below steps:
   * [enhance rspconfig dump to generate and download the dump file](https://github.com/xcat2/xcat-core/issues/4331)
 
 * For hardware discovery
-  * The beta version of xCAT-genesis-base-x86_64 build on centos7 is available at [rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-base-x86_64-2.13.9-snap201711270044.noarch.rpm)/[deb](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/beta/xcat-genesis-base-amd64_2.13.9-snap201711270044_all.deb), they have included *all drivers shipped by Centos7*.
+  * The beta version of xCAT-genesis-base-x86_64 build on centos7 is available at [rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-base-x86_64-2.13.9-snap201711270044.noarch.rpm)/[deb](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/beta/xcat-genesis-base-amd64_2.13.9-snap201711270044_all.deb), they have included **all drivers shipped by Centos7**.
     <details>
         <summary> Notes to use xCAT-genesis-base-x86_64</summary>
         1. before install it, you shall remove the xcat-genesis-scripts-x86_64/amd64 and old xcat-genesis-base-x86_64/amd64_2.13.2. Then, install xcat-genesis-base-x86_64/amd64_2.13.9 package above and reinstall xcat-genesis-scripts-x86_64/amd64.
