@@ -4,8 +4,30 @@
 
 #### Highlighted Functions
   
+* OpenBMC support
+  * [rspconfig to  set OpenBMC ip/netmask/gateway/vlan](https://github.com/xcat2/xcat-core/pull/4383)
+  * [rspconfig hostname](https://github.com/xcat2/xcat-core/pull/4504)
+  * [rspconfig ntpserver](https://github.com/xcat2/xcat-core/pull/4493)
+  * [rspconfig admin_passwd](https://github.com/xcat2/xcat-core/pull/4371)
+  * [enhance the output of reventlog](https://github.com/xcat2/xcat-core/pull/4366)
+  * [enhance the output of rflash -a to summarize the activate result](https://github.com/xcat2/xcat-core/pull/4317)
+  * [enhance rspconfig dump to generate and download the dump file](https://github.com/xcat2/xcat-core/issues/4331)
+
+* For hardware discovery
+  * The beta version of xCAT-genesis-base-x86_64 build on centos7 is available at [rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-base-x86_64-2.13.9-snap201711270044.noarch.rpm)/[deb](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/beta/xcat-genesis-base-amd64_2.13.9-snap201711270044_all.deb), they have included **all drivers shipped by Centos7**.
+    <details>
+        <summary> Notes to use xCAT-genesis-base-x86_64</summary>
+        1. before install it, you shall remove the xcat-genesis-scripts-x86_64/amd64 and old xcat-genesis-base-x86_64/amd64_2.13.2. Then, install xcat-genesis-base-x86_64/amd64_2.13.9 package above and reinstall xcat-genesis-scripts-x86_64/amd64.
+        2. pls run `mknb x86_64` after install.
+    </details>
+
+* [Constellation PDU support](https://github.com/xcat2/xcat-core/pull/4391)
+
+* [Add Q/A for DNS, hostname, alias configuration](http://xcat-docs.readthedocs.io/en/2.13.9/QA/index.html)
+
 * goconserver to provide remote access to system consoles
-  * an independent tool for accessing system consoles, provide the interface rcons, makegocons...
+  * the goconserver daemon v0.1.0 for accessing system consoles is available at https://github.com/chenglch/goconserver/releases 
+  * provide the xcat interface [rcons](https://github.com/xcat2/xcat-core/pull/4357), [makegocons](https://github.com/xcat2/xcat-core/pull/4296)
     <details>
       <summary> Technical Preview for goconserver(Beta) feature </summary>
       If you would like to try goconserver(beta) - the new lightweight console server of xCAT, follow the steps below:
@@ -67,26 +89,6 @@ You can workaround it with below steps:
     makeconservercf
     ```
     </details>
-* OpenBMC support
-  * [rspconfig to  set OpenBMC ip/netmask/gateway/vlan](https://github.com/xcat2/xcat-core/pull/4383)
-  * [rspconfig hostname](https://github.com/xcat2/xcat-core/pull/4504)
-  * [rspconfig ntpserver](https://github.com/xcat2/xcat-core/pull/4493)
-  * [rspconfig admin_passwd](https://github.com/xcat2/xcat-core/pull/4371)
-  * [enhance the output of reventlog](https://github.com/xcat2/xcat-core/pull/4366)
-  * [enhance the output of rflash -a to summarize the activate result](https://github.com/xcat2/xcat-core/pull/4317)
-  * [enhance rspconfig dump to generate and download the dump file](https://github.com/xcat2/xcat-core/issues/4331)
-
-* For hardware discovery
-  * The beta version of xCAT-genesis-base-x86_64 build on centos7 is available at [rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-base-x86_64-2.13.9-snap201711270044.noarch.rpm)/[deb](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/beta/xcat-genesis-base-amd64_2.13.9-snap201711270044_all.deb), they have included **all drivers shipped by Centos7**.
-    <details>
-        <summary> Notes to use xCAT-genesis-base-x86_64</summary>
-        1. before install it, you shall remove the xcat-genesis-scripts-x86_64/amd64 and old xcat-genesis-base-x86_64/amd64_2.13.2. Then, install xcat-genesis-base-x86_64/amd64_2.13.9 package above and reinstall xcat-genesis-scripts-x86_64/amd64.
-        2. pls run `mknb x86_64` after install.
-    </details>
-
-* [Constellation PDU support](https://github.com/xcat2/xcat-core/pull/4391)
-
-* [Add Q/A for DNS, hostname, alias configuration](http://xcat-docs.readthedocs.io/en/2.13.9/QA/index.html)
 
 ## xCAT Documentation
 
