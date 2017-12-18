@@ -1,54 +1,29 @@
-# 2.13.9 Pre Release Notes (GA Date: ~~12/15/17~~ Target: 12/18/17)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
 
 #### Highlighted Functions
-
-* xCAT configuration data export or import for version control
-  * For node definitions, osimage, postscript
   
 * goconserver to provide remote access to system consoles
   * an independent tool for accessing system consoles, provide the interface rcons, makegocons...
+    <details>
+      <summary> Technical Preview for  **goconserver**(Beta) feature </summary>
+      If you would like to try with **goconserver**(beta) - the new lightweight console server of xCAT, follow the below steps:
 
-* OpenBMC support (Alpha level code)  
-  * rspconfig to set OpenBMC ip/netmask/gateway/vlan
-  * enhance the output of reventlog
-  
-* performance enhancement
-  * deploy the performance test tool to real cluster quickly
-  * collect the performance data about updatenode, pping...
-
-* For hardware discovery
-  * enhance "xcatprobe clusterstatus" tool to report cluster status
-  * enhance xCAT-genesis-base to include all drivers installed on the host
-
-* For cumulus switch
-  * culumus switch OS update, license management
-  * configuration store and recovery
-
-* makehost/makedns enhancement
-
-* verification cuda 9.1, mellanox OFED 4.2.1 on lastest P9 OpenPOWER server
-
-#### Technical Preview for  **goconserver**(Beta) feature 
-If you would like to try with **goconserver**(beta) - the new lightweight console server of xCAT, follow the below steps:
-
-- Stop and disable **conserver** service on MN and all service nodes
+      - Stop and disable **conserver** service on MN and all service nodes
     ```
     systemctl stop conserver
     systemctl disable conserver
     ```
-- Download the latest **goconserver** package and install it on MN and all service nodes
+      - Download the latest **goconserver** package and install it on MN and all service nodes
     ```
     wget https://github.com/chenglch/goconserver/files/1558246/goconserver-0.1.0-snap201712140221.ppc64le.rpm.tar.gz
     tar xvfz goconserver-0.1.0-snap201712140221.ppc64le.rpm.tar.gz
     yum install goconserver-0.1.0-snap201712140221.ppc64le.rpm
     ```
-And you could add this package into otherpkgs list of the osimage for service node.
+      And you could add this package into otherpkgs list of the osimage for service node.
 
-- Define your compute node with as normal, and using **makegocons** to register compute nodes into **goconserver**. Then you could use **rcons** to access the console.
+      - Define your compute node with as normal, and using **makegocons** to register compute nodes into **goconserver**. Then you could use **rcons** to access the console.
     ```
     # chdef cn01 conserver=sn01
     # makegocons cn01
@@ -57,32 +32,32 @@ And you could add this package into otherpkgs list of the osimage for service no
     # rcons cn01
     ```
 
-- Unregister the console for compute nodes
+      - Unregister the console for compute nodes
     ```
     makegocons -d cn01
     ```
 
-**Known Issue**:
-- Failed to start **goconserver** on service node, You could copy the certificate files to serivce node for a workaround.
+      **Known Issue**:
+      - Failed to start **goconserver** on service node, You could copy the certificate files to serivce node for a workaround.
     ```
     xdcp service /etc/xcat/cert/* /etc/xcat/cert/
     makegocons cn01
     ```
 
-- Failed to register compute node into **goconserver**. 
-If you start `goconserver` service before you running `makegocons`, **/etc/goconserver/server.conf** may not be generated successfully.
+      - Failed to register compute node into **goconserver**. 
+      If you start `goconserver` service before you running `makegocons`, **/etc/goconserver/server.conf** may not be generated successfully.
 You can workaround it with below steps:
     ```
     systemctl stop goconserver
     makegocons cn01
     ```
-- **conserver** is started on service node when restarting *xcatd* (node reboot, xCAT upgrade, etc), and it will cause duplicate console session for compute nodes. Just to stop *conserver* manually.
+      - **conserver** is started on service node when restarting *xcatd* (node reboot, xCAT upgrade, etc), and it will cause duplicate console session for compute nodes. Just to stop *conserver* manually.
     ```
     systemctl stop conserver
     ```
 
-Note: 
-To switch back to **conserver**, just follow below steps:
+      Note: 
+      To switch back to **conserver**, just follow below steps:
 
     ```
     makegocons -d
@@ -91,7 +66,28 @@ To switch back to **conserver**, just follow below steps:
     systemctl enable conserver
     makeconservercf
     ```
+    </details>
+* OpenBMC support
+  * [rspconfig to  set OpenBMC ip/netmask/gateway/vlan](https://github.com/xcat2/xcat-core/pull/4383)
+  * [rspconfig hostname](https://github.com/xcat2/xcat-core/pull/4504)
+  * [rspconfig ntpserver](https://github.com/xcat2/xcat-core/pull/4493)
+  * [rspconfig admin_passwd](https://github.com/xcat2/xcat-core/pull/4371)
+  * [enhance the output of reventlog](https://github.com/xcat2/xcat-core/pull/4366)
+  * [enhance the output of rflash -a to summarize the activate result](https://github.com/xcat2/xcat-core/pull/4317)
+  * [enhance rspconfig dump to generate and download the dump file](https://github.com/xcat2/xcat-core/issues/4331)
 
+* For hardware discovery
+  * xCAT-genesis-base is enhanced to include all drivers installed on the host
+  * The beta version of xCAT-genesis-base-x86_64 build on centos7 is available at [rpm](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-genesis-base-x86_64-2.13.9-snap201711270044.noarch.rpm)/[deb](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/beta/xcat-genesis-base-amd64_2.13.9-snap201711270044_all.deb)
+    <details>
+        <summary> Notes to use xCAT-genesis-base-x86_64</summary>
+        1. before install it, you shall remove the xcat-genesis-scripts-x86_64/amd64 and old xcat-genesis-base-x86_64/amd64_2.13.2. Then, install xcat-genesis-base-x86_64/amd64_2.13.9 package above and reinstall xcat-genesis-scripts-x86_64/amd64.
+        2. pls run `mknb x86_64` after install.
+    </details>
+
+* [Constellation PDU support](https://github.com/xcat2/xcat-core/pull/4391)
+
+* [Add Q/A for DNS, hostname, alias configuration](http://xcat-docs.readthedocs.io/en/2.13.9/QA/index.html)
 
 ## xCAT Documentation
 
