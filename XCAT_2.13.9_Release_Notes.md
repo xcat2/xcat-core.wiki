@@ -27,7 +27,7 @@
 
 * goconserver to provide remote access to system consoles
   * the goconserver daemon v0.1.0 for accessing system consoles is available at https://github.com/chenglch/goconserver/releases 
-  * provide the xcat interface [rcons](https://github.com/xcat2/xcat-core/pull/4357), [makegocons](https://github.com/xcat2/xcat-core/pull/4296)
+  * integrate with xcat interface [rcons](https://github.com/xcat2/xcat-core/pull/4357), [makegocons](https://github.com/xcat2/xcat-core/pull/4296)
     <details>
       <summary> Technical Preview for goconserver(Beta) feature </summary>
       If you would like to try goconserver(beta) - the new lightweight console server of xCAT, follow the steps below:
