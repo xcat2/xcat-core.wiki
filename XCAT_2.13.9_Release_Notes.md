@@ -125,7 +125,23 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
+[Issue #4456](https://github.com/xcat2/xcat-core/issues/4456) updatenode -f loses directories when copying files to SN 
 
+[Issue #4455](https://github.com/xcat2/xcat-core/issues/4455) updatenode -F not working with hierarchy
+
+[Issue #4433](https://github.com/xcat2/xcat-core/issues/4433) confignetwork does not support multiple bonds of different nic type
+
+[Issue #4426](https://github.com/xcat2/xcat-core/issues/4426) makedhcp does not work well when disjointdhcps=1
+
+[Issue #4416](https://github.com/xcat2/xcat-core/issues/4416) Make the installer server consistent in petitiboot configuraiton
+
+[Issue #4299](https://github.com/xcat2/xcat-core/issues/4299) `xdsh` return with no output when "site.master" is not set 
+
+[Issue #4298](https://github.com/xcat2/xcat-core/issues/4298) Sorting code is removing zeros from string 
+
+[Issue #4205](https://github.com/xcat2/xcat-core/issues/4205) confignetwork create wrong type for vlan
+
+[Issue #4059](https://github.com/xcat2/xcat-core/issues/4059) Incorrect IP address for xcatmaster
 
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
