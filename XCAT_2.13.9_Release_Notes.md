@@ -7,8 +7,8 @@
 * goconserver to provide remote access to system consoles
   * an independent tool for accessing system consoles, provide the interface rcons, makegocons...
     <details>
-      <summary> Technical Preview for  **goconserver**(Beta) feature </summary>
-      If you would like to try with **goconserver**(beta) - the new lightweight console server of xCAT, follow the below steps:
+      <summary> Technical Preview for goconserver(Beta) feature </summary>
+      If you would like to try goconserver(beta) - the new lightweight console server of xCAT, follow the steps below:
 
       - Stop and disable **conserver** service on MN and all service nodes
     ```
