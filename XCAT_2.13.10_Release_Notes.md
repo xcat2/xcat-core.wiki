@@ -19,7 +19,7 @@
   
 * For hardware discovery
   * enhance "xcatprobe clusterstatus" tool to report cluster status
-  * enhance xCAT-genesis-base to include all drivers installed on the host for x86_64 based on centos7
+  * enhance xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
 
 ## xCAT Documentation
 
