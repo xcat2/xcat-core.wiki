@@ -10,8 +10,8 @@
   * For node definitions, osimage, postscript
   
 * goconserver to provide remote access to system consoles
-  * to support IPMI, kvm ...
   * enhancement to support hierarchy
+  * enhancement for the console replay command (support to customize the number of console lines from rcons) 
 
 * OpenBMC support (Alpha level code)  
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
