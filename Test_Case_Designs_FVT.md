@@ -3,7 +3,7 @@
 ## xCAT 2.13.11 Sprint1
 * [Test Design of `makegocons -l`](Test-Design-of-makegocons-option-l)
 * [Test Design of goconserver redirect logs](Test-Design-of-gonconserver-redirect-logs)
-* [Test Design of rcons based goconserver] (Test-Design-of-rcons-based-goconserver)
+* [Test Design of rcons based goconserver](Test-Design-of-rcons-based-goconserver)
 
 ## xCAT 2.13.9 Sprint1
 * [Test Design of `goconserver` Support](Test-Design-of-%60goconserver%60-Support)
