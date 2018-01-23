@@ -4,6 +4,11 @@
 * [Test Design of `makegocons -l`](Test-Design-of-makegocons-option-l)
 * [Test Design of goconserver redirect logs](Test-Design-of-gonconserver-redirect-logs)
 * [Test Design of rcons based goconserver](Test-Design-of-rcons-based-goconserver)
+* [Test Design of rvitals python version](Test-Design-of-rvitals-python-version)
+* [Test Design of rinv python version](Test-Design-of-rinv-python-version)
+* [Test Design of rsetboot python version](Test-Design-of-rsetboot-python-version)
+* [Test Design of rbeacon python version](Test-Design-of-rbeacon-python-version)
+* [Test Design of rpower python version](Test-Design-of-rpower-python-version)
 
 ## xCAT 2.13.9 Sprint1
 * [Test Design of `goconserver` Support](Test-Design-of-%60goconserver%60-Support)
