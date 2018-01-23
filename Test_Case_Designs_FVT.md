@@ -10,6 +10,7 @@
 * [Test Design of rbeacon python version](Test-Design-of-rbeacon-python-version)
 * [Test Design of rpower python version](Test-Design-of-rpower-python-version)
 * [Test Design of rflash python version](Test-Design-of-rflash-python-version)
+* [Test Design of xcat-inventory phase 1](Test-Design-of-xcat-inventory-phase-1)
 
 ## xCAT 2.13.9 Sprint1
 * [Test Design of `goconserver` Support](Test-Design-of-%60goconserver%60-Support)
