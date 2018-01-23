@@ -1,1 +1,1 @@
-# Test design for `makegoncons -l`
+# Test design for `makegocons -l`
