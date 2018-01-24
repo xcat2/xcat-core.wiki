@@ -16,6 +16,21 @@
 * OpenBMC support 
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
   * new prototype to call OpenBMC RESTful interface?
+  * new OpenBMC python version rpm installation steps:
+    * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent and greenlet:
+      ```
+      pip install gevent greenlet
+      ```
+    * Download and install xCAT-openbmc-py-2.13.10-snap201801230426.noarch.rpm:
+      ```
+      wget http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py-2.13.10-snap201801230426.noarch.rpm
+      yum localinstall -y xCAT-openbmc-py-2.13.10-snap201801230426.noarch.rpm
+      ```
+    * enable OpenBMC python version:
+      ```
+      export XCAT_OPENBMC_PYTHON=YES
+      rpower cn1 status
+      ```
   
 * For hardware discovery
   * enhance "xcatprobe clusterstatus" tool to report cluster status
