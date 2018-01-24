@@ -73,6 +73,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
+[Issue #4629](https://github.com/xcat2/xcat-core/issues/4629)For sites that would like to forward to their own DNS servers, the site table includes the 'forwarders' attribute to allow for this. If the site internal DNS resolves RFC1918 addresses, xCAT dns doesn't work.
 
 
 ## Restrictions and Known Issues 
