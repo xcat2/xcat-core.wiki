@@ -17,6 +17,10 @@
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
   * new prototype to call OpenBMC RESTful interface?
   * new OpenBMC python version rpm installation steps:
+    * Use yum install gcc and python-devel.ppc64le:
+      ```
+      yum install -y gcc python-devel.ppc64le 
+      ```
     * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent, greenlet, certifi, chardet, idna, urllib3, requests:
       ```
       pip install gevent greenlet certifi chardet idna urllib3 requests
