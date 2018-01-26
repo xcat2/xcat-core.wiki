@@ -5,40 +5,48 @@
 ### Features
 
 #### Highlighted Functions
-
-* xCAT configuration data export or import for version control
-  * For node definitions, osimage, postscript
   
 * goconserver to provide remote access to system consoles
-  * enhancement to support hierarchy
-  * enhancement for the console replay command (support to customize the number of console lines from rcons) 
+  * [enhancement to support hierarchy](https://github.com/xcat2/xcat-core/pull/4603)
+  * [enhancement of redirecting console log to configured host/port](https://github.com/chenglch/goconserver/issues/14)
 
 * OpenBMC support 
-  * rspconfig to set OpenBMC ip/netmask/gateway/vlan
-  * new prototype to call OpenBMC RESTful interface?
-  * new OpenBMC python version rpm installation steps:
-    * Use yum install gcc and python-devel.ppc64le:
-      ```
-      yum install -y gcc python-devel.ppc64le 
-      ```
-    * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent, greenlet, certifi, chardet, idna, urllib3, requests:
-      ```
-      pip install gevent greenlet certifi chardet idna urllib3 requests
-      ```
-    * Download and install xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm:
-      ```
-      wget http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
-      yum localinstall -y xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
-      ```
-    * enable OpenBMC python version:
-      ```
-      export XCAT_OPENBMC_PYTHON=YES
-      rpower cn1 status
-      ```
+  * rspconfig [powersupplyredundancy](https://github.com/xcat2/xcat-core/issues/4715),[PowerRestorePolicy](https://github.com/xcat2/xcat-core/pull/4634),[bootmode](https://github.com/xcat2/xcat-core/pull/4727)
+  * [revenglog resolved=LED](https://github.com/xcat2/xcat-core/pull/4619)
+
   
+  * `new prototype to call OpenBMC RESTful interface parallely(Alpha)`
+
+    * [rpower for openbmc](https://github.com/xcat2/xcat-core/pull/4587)
+
+    * new OpenBMC python version rpm installation steps:
+
+      * Use yum install gcc and python-devel.ppc64le:
+        ```
+        yum install -y gcc python-devel.ppc64le 
+        ```
+      * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent, greenlet, certifi, chardet, idna, urllib3, requests:
+        ```
+        pip install gevent greenlet certifi chardet idna urllib3 requests
+        ```
+      * Download and install xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm:
+        ```
+        wget http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
+        yum localinstall -y xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
+        ```
+      * enable OpenBMC python version:
+        ```
+        export XCAT_OPENBMC_PYTHON=YES
+        rpower cn1 status
+        ```
+* PDU support
+  * [rvitals](https://github.com/xcat2/xcat-core/pull/4607), [rinv](https://github.com/xcat2/xcat-core/pull/4581) for iPDU
+  * [PDU support document](http://xcat-docs.readthedocs.io/en/2.13.10/advanced/pdu/index.html)  
+
+* Adding 'postbooting' status when deploy nodes, reference [node status enhancement document](https://github.com/xcat2/xcat-core/wiki/node-status-enhancement) for more information
+
 * For hardware discovery
-  * enhance "xcatprobe clusterstatus" tool to report cluster status
-  * enhance xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
+  * rebuild xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
 
 ## xCAT Documentation
 
@@ -79,6 +87,13 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## Key Issues Resolved
 [Issue #4629](https://github.com/xcat2/xcat-core/issues/4629) For sites that would like to forward to their own DNS servers, the site table includes the 'forwarders' attribute to allow for this. If the site internal DNS resolves RFC1918 addresses, xCAT dns doesn't work.
 
+[Issue #4575](https://github.com/xcat2/xcat-core/issues/4575) `lskmodules` cannot list the kernel modules
+
+[Issue #4550](https://github.com/xcat2/xcat-core/issues/4550) rflash unattended quits early before activation is complete
+
+[Issue #4538](https://github.com/xcat2/xcat-core/issues/4538) confignetwork fails when BMC interfaces are defined in the 'nics' table
+
+[Issue #4511](https://github.com/xcat2/xcat-core/issues/4511) "rflash -d" did not support relative paths 
 
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
