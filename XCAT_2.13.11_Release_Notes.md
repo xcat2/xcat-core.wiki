@@ -41,6 +41,8 @@
   * enhance xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
 
 * RH7.5
+  * 2018-03-12	RC
+  * 2018-04-03	GA
 
 ## xCAT Documentation
 
