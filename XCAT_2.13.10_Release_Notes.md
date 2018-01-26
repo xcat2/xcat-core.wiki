@@ -1,6 +1,4 @@
-# 2.13.10 Pre Release Notes (Target: 1/26/18)
-
-## Highlighted Functions and Changes in Behavior
+# 2.13.10 Release Notes
 
 ### Features
 
