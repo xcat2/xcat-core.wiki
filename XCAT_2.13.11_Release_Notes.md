@@ -40,6 +40,8 @@
   * enhance "xcatprobe clusterstatus" tool to report cluster status
   * enhance xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
 
+* RH7.5
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
