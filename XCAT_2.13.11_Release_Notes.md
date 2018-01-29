@@ -10,35 +10,16 @@
   
 
 * goconserver to provide remote access to system consoles
-  * List current console connection status with `makegocons -l` command.
-  * Move goconserver packages into `xcat-dep`.
+  * [List current console connection status with `makegocons -l` command](https://github.com/xcat2/xcat-core/issues/4669).
+  * (Move goconserver packages into `xcat-dep`](https://github.com/xcat2/xcat-core/issues/4683).
 
 * OpenBMC support 
-  * rspconfig to set OpenBMC ip/netmask/gateway/vlan
-  * new prototype to call OpenBMC RESTful interface?
-  * new OpenBMC python version rpm installation steps:
-    * Use yum install gcc and python-devel.ppc64le:
-      ```
-      yum install -y gcc python-devel.ppc64le 
-      ```
-    * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent, greenlet, certifi, chardet, idna, urllib3, requests:
-      ```
-      pip install gevent greenlet certifi chardet idna urllib3 requests
-      ```
-    * Download and install xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm:
-      ```
-      wget http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
-      yum localinstall -y xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
-      ```
-    * enable OpenBMC python version:
-      ```
-      export XCAT_OPENBMC_PYTHON=YES
-      rpower cn1 status
-      ```
+
+  * new prototype to call OpenBMC RESTful interface
+    * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rspconfig](4674),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
   
 * For hardware discovery
-  * enhance "xcatprobe clusterstatus" tool to report cluster status
-  * enhance xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
+  * [move xCAT-genesis-base-ppc64 from Fedora26 to Centos7.4 ppc64le?](https://github.com/xcat2/xcat-core/issues/3196)
 
 * RH7.5
   * 2018-03-12	RC
