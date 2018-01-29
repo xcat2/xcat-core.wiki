@@ -10,8 +10,8 @@
   
 
 * goconserver to provide remote access to system consoles
-  * enhancement to support hierarchy
-  * enhancement for the console replay command (support to customize the number of console lines from rcons) 
+  * List current console connection status with `makegocons -l` command.
+  * Move goconserver packages into `xcat-dep`.
 
 * OpenBMC support 
   * rspconfig to set OpenBMC ip/netmask/gateway/vlan
