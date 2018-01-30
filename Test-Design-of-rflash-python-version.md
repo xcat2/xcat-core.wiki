@@ -10,7 +10,7 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
 
 ## Overview of xCAT FVT
 
-### Test software requirements
+### Test Software Requirements
 
     Operating System ：Red Hat Enterprise Linux Server release 7.4
 
@@ -18,11 +18,31 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
 
     xCAT 2.13.11
 
-### Test Hardware requirements
+### Test Hardware Requirements
 
     MN: any machines with latest xcat installed
     CN: Witherspoon node (p9)
 
 ## xCAT Test  Detail Section 
 
+### Test environment preparation
+    
+    * new OpenBMC python version rpm installation steps:
 
+      * Use yum install gcc and python-devel.ppc64le:
+        ```
+        yum install -y gcc python-devel.ppc64le 
+        ```
+      * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent, greenlet, certifi, chardet, idna, urllib3, requests:
+        ```
+        pip install gevent greenlet certifi chardet idna urllib3 requests
+        ```
+      * Download and install xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm:
+        ```
+        wget http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
+        yum localinstall -y xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm
+        ```
+      * enable OpenBMC python version:
+        ```
+        export XCAT_OPENBMC_PYTHON=YES
+        ```
