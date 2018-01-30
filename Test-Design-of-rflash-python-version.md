@@ -93,3 +93,8 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
   2. Run rflash <noderange> <image_id> -d or rflash <noderange> <image_id> --delete.
   3. Expected output should be the is deleted on the node/bmc
 
+#### Test case 8
+  Check if rflash <noderange> <false_value>.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rflash <noderange> <false_value>
+  3. Expected output should be warning message.
