@@ -10,6 +10,10 @@ List details status of one of the specified console connection
 
 **Scenario Three**
 
+Broken a console connection intentionally, and rerun *Scenario One* and *Scenario Two*
+
 **Scenario Four**
+
+Shutdown `goconserver` and rerun *Scenario One* and *Scenario Two*
 
 **Scenario Five**
