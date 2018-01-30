@@ -12,13 +12,11 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
 
 ### Test software requirements
 
-    Operating System
-    Red Hat Enterprise Linux Server release 7.4
+    Operating System ：Red Hat Enterprise Linux Server release 7.4
 
 ### Other Softwares
 
     xCAT 2.13.11
-  
 
 ### Test Hardware requirements
 
