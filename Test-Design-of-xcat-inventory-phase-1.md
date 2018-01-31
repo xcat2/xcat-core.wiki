@@ -1245,7 +1245,27 @@ The cases in this section are used to test export or import all definition which
 
 **[Description]** This case is used to test xcat-inventory import all definition which type is node by json format.
 
-## 2.9 Error injection
+## 2.9 Export more nodes then import part nodes
+
+**[Test Case]** ``export_more_nodes_import_part_nodes_json``
+
+**[Description]** This case is used to test `xcat-inventory` export more nodes then import part nodes by json between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**[Test Case]** ``export_more_nodes_import_part_nodes_yaml``
+
+**[Description]** This case is used to test `xcat-inventory` export more nodes then import part nodes by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+## 2.10 group
+
+**[Test Case]** ``export_import_single_group_json``
+
+**[Description]** This case is used to test `xcat-inventory` export and import one group by json between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**[Test Case]** ``export_import_single_group_yaml``
+
+**[Description]** This case is used to test `xcat-inventory` export and import one group by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+## 2.11 Error injection
 
 **[Test Case]** ``xcat_inventory_try_to_export_nonexisted_node``
 
