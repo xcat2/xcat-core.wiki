@@ -1213,8 +1213,6 @@ nictypes.enP5p1s0f1.6=unused
 
 The cases in this section are used to test the comma in node range.
 
-**The cases in this section still can cover ``mgt=openbmc``and ``mgt=mp`` scenario.**
-
 **[Test Case]** ``export_import_nodes_delimited_with_comma_by_yaml``
 
 **[Description]** This case is used to test xcat-inventory export and import the definition of nodes delimited with comma by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
@@ -1387,3 +1385,74 @@ The cases in this section are used to test export or import all definition which
 
 
 # 4 osimage definition backup and restore
+
+## 4.1 The full set attribute of single osimage 
+
+**[Test Case]** ``export_import_single_osimage_by_yaml``
+
+**[Description]** This case is used to test xcat-inventory export and import one single osimage definition by json between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**[Test Case]** ``export_import_single_osimage_by_json``
+
+**[Description]** This case is used to test xcat-inventory export and import one single osimage definition by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**The definition of single osimage with full set attribute is:**
+```
+```
+
+## 4.2 Export or import all definition which type is osimage
+
+The cases in this section are used to test export or import all definition which belong to the same type. This is, just specify the type is osimage, without `-o` option.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_osimage_default_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is osimage by default format. I.e, do not specify the format of export, should be json.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_osimage_yaml_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is osimage by yaml format.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_osimage_json_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is osimage by json format.
+
+**[Test Case]** ``xcat_inventory_try_to_import_all_type_is_osimage_yaml_format``
+
+**[Description]** This case is used to test xcat-inventory import all definition which type is osimage by yaml format.
+
+**[Test Case]** ``xcat_inventory_try_to_import_all_type_is_osimage_json_format``
+
+**[Description]** This case is used to test xcat-inventory import all definition which type is site by osimage format.
+
+
+# 5 Modify export file then import 
+
+##  5.1 single node 
+
+##  5.2 site table
+
+##  5.3 single osimage 
+
+##  5.4 hybrid definition 
+
+# 6 Work between different database
+
+The cases in this section are used to test all feature of ``xcat-inventory`` can work between different database. For example, export the definition from sqlite and import the definition into postgresql. 
+
+**[Test Case]**  Run all cases between section 2 to section 5 between 2 sqlite databases.
+
+**[Test Case]**  Run all cases between section 2 to section 5 between 2 Mysql databases.
+
+**[Test Case]**  Run all cases between section 2 to section 5 between 2 postgresql databases.
+
+**[Test Case]**  Run all cases between section 2 to section 5 from sqlite database to mysql database
+
+**[Test Case]**  Run all cases between section 2 to section 5 from sqlite database to postgresql database
+
+**[Test Case]**  Run all cases between section 2 to section 5 from mysql database to sqlite database
+
+**[Test Case]**  Run all cases between section 2 to section 5 from mysql database to postgresql database
+
+**[Test Case]**  Run all cases between section 2 to section 5 from postgresql database to sqlite database
+
+**[Test Case]**  Run all cases between section 2 to section 5 from postgresql database to mysql database
