@@ -98,7 +98,7 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
   3. Expected output should be the image is deleted on the node/bmc
 
 #### Test case 9
-  Check if rflash help information is.
+  Check if rflash help information is correct.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rflash -h or rflash --help 
   3. Expected output should be rflash's help information.
