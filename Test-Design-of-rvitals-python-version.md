@@ -108,7 +108,7 @@ The test cases is given according to the rvitals' help information for machines 
   2. Run rvitals noderange all
   3. Expected output should be the node's all information includes power, voltage ...etc.
 
-#### Test case 10
+#### Test case 11
   Check if  rvitals noderange false_value could give warning message.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange false_value.
