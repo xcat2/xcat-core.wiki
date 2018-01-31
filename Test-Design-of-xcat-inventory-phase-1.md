@@ -243,7 +243,7 @@ nictypes.enP5p1s0f1.5=unused
 nictypes.enP5p1s0f1.6=unused
 ```
 
-## 2.1 Single switch node
+## 2.2 Single switch node
 
 
 **[Test Case]** ``export_import_single_switch_by_yaml``
@@ -438,7 +438,7 @@ nictypes.enP5p1s0f1.5=unused
 nictypes.enP5p1s0f1.6=unused
 ```
 
-## 2.1 Single boston node
+## 2.3 Single boston node
 
 **The cases in this section still can cover p8 physical and x86 physical scenario.**
 
@@ -630,7 +630,7 @@ nictypes.enP5p1s0f1.5=unused
 nictypes.enP5p1s0f1.6=unused
 ```
 
-## 2.1 Single PDU node
+## 2.4 Single PDU node
 
 **[Test Case]** ``export_import_single_pdu_by_json``
 
@@ -749,6 +749,389 @@ side=side
 slot=slot
 snmpuser=snmpuser
 snmpversion=SNMPv1
+status=status
+statustime=statustime
+storagcontroller=storagcontroller
+storagetype=storagetype
+supernode=supernode
+supportedarchs=supportedarchs
+supportproxydhcp=supportproxydhcp
+switch=switch
+switchinterface=switchinterface
+switchport=switchport
+switchvlan=switchvlan
+syslog=syslog
+termport=termport
+termserver=termserver
+tftpdir=tftpdir
+tftpserver=tftpserver
+unit=unit
+updatestatus=updatestatus
+updatestatustime=updatestatustime
+usercomment=usercomment
+username=username
+vmbeacon=vmbeacon
+vmbootorder=vmbootorder
+vmcfgstore=vmcfgstore
+vmcluster=vmcluster
+vmmanager=vmmanager
+vmmaster=vmmaster
+vmnicnicmodel=vmnicnicmodel
+vmphyslots=vmphyslots
+vmstorage=vmstorage
+vmstoragecache=vmstoragecache
+vmstorageformat=vmstorageformat
+vmstoragemodel=vmstoragemodel
+vmtextconsole=vmtextconsole
+vmvirtflags=vmvirtflags
+vmvncport=vmvncport
+xcatmaster=xcatmaster
+zonename=zonename
+nicaliases.eth0="moe larry curly"
+nicaliases.eth1="tom|jerry"
+niccustomscripts.eth0="configeth eth0"
+niccustomscripts.ib0="configib ib0"
+nicdevices.bond0="eth0|eth2"
+nicdevices.br0=bond0
+nicextraparams.eth0="MTU=1500"
+nicextraparams.ib0="MTU=65520 CONNECTED_MODE=yes"
+nichostnameprefixes.eth0="eth0-"
+nichostnameprefixes.ib0="ib-"
+nichostnamesuffixes.eth0="-eth0"
+nichostnamesuffixes.ib0="-ib0"
+nicips.ib0=10.10.100.9
+nicips.enP48p1s0f0=129.40.234.11
+nicips.ib1=10.11.100.9
+nicnetworks.enP5p1s0f1.4=xcat_bmc
+nicnetworks.enP48p1s0f1=xcat_util
+nicnetworks.ib0=IB00
+nicnetworks.enP48p1s0f0=pub_yellow
+nicnetworks.ib3=IB03
+nicnetworks.ib2=IB02
+nicnetworks.enP5p1s0f1=xcat_compute
+nicnetworks.ib1=IB01
+nicnetworks.enP5p1s0f1.5=xcat_infra
+nicnetworks.enP5p1s0f1.6=xcat_pdu
+nicsadapter.enP3p3s0f1="mac=98:be:94:59:fa:cd linkstate=DOWN"
+nicsadapter.enP3p3s0f2="mac=98:be:94:59:fa:ce candidatename=enP3p3s0f2/enx98be9459face"
+nictypes.enP5p1s0f1.4=unused
+nictypes.enP48p1s0f1=unused
+nictypes.ib0=Infiniband
+nictypes.enP48p1s0f0=Ethernet
+nictypes.ib3=unused
+nictypes.ib2=unused
+nictypes.enP5p1s0f1=unused
+nictypes.ib1=Infiniband
+nictypes.enP5p1s0f1.5=unused
+nictypes.enP5p1s0f1.6=unused
+```
+
+## 2.5 Single kvm node
+
+**The cases in this section still can cover p8 VM and x86 VM scenario.**
+
+**[Test Case]** ``export_import_single_kvm_by_json``
+
+**[Description]** This case is used to test xcat-inventory export and import one kvm definition by json between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**[Test Case]** ``export_import_single_kvm_by_yaml``
+
+**[Description]** This case is used to test xcat-inventory export and import one kvm definition by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**The definition of kvm node with full set attribute is:**
+
+```
+groups=bogusgroup
+mgt=kvm
+addkcmdline=addkcmdline
+appstatus=appstatus
+appstatustime=appstatustime
+arch=arch
+authdomain=authdomain
+cfgmgr=cfgmgr
+cfgmgtroles=cfgmgtroles
+cfgserver=cfgserver
+chain=chain
+chassis=chassis
+cmdmapping=cmdmapping
+cons=cons
+conserver=conserver
+consoleondemand=consoleondemand
+cpucount=cpucount
+cputype=cputype
+currchain=currchain
+currstate=currstate
+dhcpinterfaces=dhcpinterfaces
+disksize=disksize
+domainadminpassword=domainadminpassword
+domainadminuser=domainadminuser
+domaintype=domaintype
+getmac=getmac
+hcp=hcp
+height=height
+hidden=hidden
+hostcluster=hostcluster
+hostinterface=hostinterface
+hostmanager=hostmanager
+hostnames=hostnames
+hosttype=hosttype
+id=id
+initrd=initrd
+installnic=installnic
+interface=interface
+ip=ip
+iscsipassword=iscsipassword
+iscsiserver=iscsiserver
+iscsitarget=iscsitarget
+iscsiuserid=iscsiuserid
+kcmdline=kcmdline
+kernel=kernel
+mac=mac
+memory=memory
+migrationdest=migrationdest
+monserver=monserver
+mpa=mpa
+mtm=mtm
+nameservers=nameservers
+netboot=netboot
+nfsdir=nfsdir
+nfsserver=nfsserver
+nimserver=nimserver
+node=node
+ondiscover=ondiscover
+os=os
+osvolume=osvolume
+otherinterfaces=otherinterfaces
+ou=ou
+pdu=pdu
+postbootscripts=postbootscripts
+postscripts=postscripts
+power=power
+prescripts-begin=prescripts-begin
+prescripts-end=prescripts-end
+primarynic=primarynic
+primarysn=primarysn
+productkey=productkey
+profile=profile
+provmethod=provmethod
+rack=rack
+room=room
+routenames=routenames
+serial=serial
+serialflow=serialflow
+serialport=serialport
+serialspeed=serialspeed
+servicenode=servicenode
+setupconserver=setupconserver
+setupdhcp=setupdhcp
+setupftp=setupftp
+setupipforward=setupipforward
+setupldap=setupldap
+setupnameserver=setupnameserver
+setupnfs=setupnfs
+setupnim=setupnim
+setupntp=setupntp
+setupproxydhcp=setupproxydhcp
+setuptftp=setuptftp
+sfp=sfp
+side=side
+slot=slot
+status=status
+statustime=statustime
+storagcontroller=storagcontroller
+storagetype=storagetype
+supernode=supernode
+supportedarchs=supportedarchs
+supportproxydhcp=supportproxydhcp
+switch=switch
+switchinterface=switchinterface
+switchport=switchport
+switchvlan=switchvlan
+syslog=syslog
+termport=termport
+termserver=termserver
+tftpdir=tftpdir
+tftpserver=tftpserver
+unit=unit
+updatestatus=updatestatus
+updatestatustime=updatestatustime
+usercomment=usercomment
+vmbeacon=vmbeacon
+vmbootorder=vmbootorder
+vmcfgstore=vmcfgstore
+vmcluster=vmcluster
+vmcpus=vmcpus
+vmhost=vmhost
+vmmanager=vmmanager
+vmmaster=vmmaster
+vmmemory=vmmemory
+vmnicnicmodel=vmnicnicmodel
+vmnics=vmnics
+vmothersetting=vmothersetting
+vmphyslots=vmphyslots
+vmstorage=vmstorage
+vmstoragecache=vmstoragecache
+vmstorageformat=vmstorageformat
+vmstoragemodel=vmstoragemodel
+vmtextconsole=vmtextconsole
+vmvirtflags=vmvirtflags
+vmvncport=vmvncport
+xcatmaster=xcatmaster
+zonename=zonename
+nicaliases.eth0="moe larry curly"
+nicaliases.eth1="tom|jerry"
+niccustomscripts.eth0="configeth eth0"
+niccustomscripts.ib0="configib ib0"
+nicdevices.bond0="eth0|eth2"
+nicdevices.br0=bond0
+nicextraparams.eth0="MTU=1500"
+nicextraparams.ib0="MTU=65520 CONNECTED_MODE=yes"
+nichostnameprefixes.eth0="eth0-"
+nichostnameprefixes.ib0="ib-"
+nichostnamesuffixes.eth0="-eth0"
+nichostnamesuffixes.ib0="-ib0"
+nicips.ib0=10.10.100.9
+nicips.enP48p1s0f0=129.40.234.11
+nicips.ib1=10.11.100.9
+nicnetworks.enP5p1s0f1.4=xcat_bmc
+nicnetworks.enP48p1s0f1=xcat_util
+nicnetworks.ib0=IB00
+nicnetworks.enP48p1s0f0=pub_yellow
+nicnetworks.ib3=IB03
+nicnetworks.ib2=IB02
+nicnetworks.enP5p1s0f1=xcat_compute
+nicnetworks.ib1=IB01
+nicnetworks.enP5p1s0f1.5=xcat_infra
+nicnetworks.enP5p1s0f1.6=xcat_pdu
+nicsadapter.enP3p3s0f1="mac=98:be:94:59:fa:cd linkstate=DOWN"
+nicsadapter.enP3p3s0f2="mac=98:be:94:59:fa:ce candidatename=enP3p3s0f2/enx98be9459face"
+nictypes.enP5p1s0f1.4=unused
+nictypes.enP48p1s0f1=unused
+nictypes.ib0=Infiniband
+nictypes.enP48p1s0f0=Ethernet
+nictypes.ib3=unused
+nictypes.ib2=unused
+nictypes.enP5p1s0f1=unused
+nictypes.ib1=Infiniband
+nictypes.enP5p1s0f1.5=unused
+nictypes.enP5p1s0f1.6=unused
+```
+
+## 2.6 Single PPC node
+
+**The cases in this section still can cover hmc scenario.**
+
+**[Test Case]** ``export_import_single_ppc_by_json``
+
+**[Description]** This case is used to test xcat-inventory export and import one ppc definition by json between 2 exact same MNs.this case can cover hmc,lpar Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+
+**[Test Case]** ``export_import_single_ppc_by_yaml``
+
+**[Description]** This case is used to test xcat-inventory export and import one ppc definition by yaml between 2 exact same MNs.This case can cover hmc,lpar. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+**The definition of PPC node with full set attribute is:**
+```
+groups=bogusgroup
+mgt=hmc
+nodetype=ppc,osi
+addkcmdline=addkcmdline
+appstatus=appstatus
+appstatustime=appstatustime
+arch=arch
+authdomain=authdomain
+cfgmgr=cfgmgr
+cfgmgtroles=cfgmgtroles
+cfgserver=cfgserver
+chain=chain
+chassis=chassis
+cmdmapping=cmdmapping
+cons=cons
+conserver=conserver
+consoleondemand=consoleondemand
+cpucount=cpucount
+cputype=cputype
+currchain=currchain
+currstate=currstate
+dhcpinterfaces=dhcpinterfaces
+disksize=disksize
+domainadminpassword=domainadminpassword
+domainadminuser=domainadminuser
+domaintype=domaintype
+getmac=getmac
+hcp=hcp
+height=height
+hidden=hidden
+hostcluster=hostcluster
+hostinterface=hostinterface
+hostmanager=hostmanager
+hostnames=hostnames
+hosttype=hosttype
+hwtype=hwtype
+id=id
+initrd=initrd
+installnic=installnic
+interface=interface
+ip=ip
+iscsipassword=iscsipassword
+iscsiserver=iscsiserver
+iscsitarget=iscsitarget
+iscsiuserid=iscsiuserid
+kcmdline=kcmdline
+kernel=kernel
+mac=mac
+memory=memory
+migrationdest=migrationdest
+monserver=monserver
+mpa=mpa
+mtm=mtm
+nameservers=nameservers
+netboot=netboot
+nfsdir=nfsdir
+nfsserver=nfsserver
+nimserver=nimserver
+node=node
+ondiscover=ondiscover
+os=os
+osvolume=osvolume
+otherinterfaces=otherinterfaces
+ou=ou
+parent=parent
+password=password
+pdu=pdu
+postbootscripts=postbootscripts
+postscripts=postscripts
+power=power
+pprofile=pprofile
+prescripts-begin=prescripts-begin
+prescripts-end=prescripts-end
+primarynic=primarynic
+primarysn=primarysn
+productkey=productkey
+profile=profile
+provmethod=provmethod
+rack=rack
+room=room
+routenames=routenames
+serial=serial
+serialflow=serialflow
+serialport=serialport
+serialspeed=serialspeed
+servicenode=servicenode
+setupconserver=setupconserver
+setupdhcp=setupdhcp
+setupftp=setupftp
+setupipforward=setupipforward
+setupldap=setupldap
+setupnameserver=setupnameserver
+setupnfs=setupnfs
+setupnim=setupnim
+setupntp=setupntp
+setupproxydhcp=setupproxydhcp
+setuptftp=setuptftp
+sfp=sfp
+side=side
+slot=slot
 status=status
 statustime=statustime
 storagcontroller=storagcontroller
