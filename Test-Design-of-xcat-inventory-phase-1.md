@@ -1429,11 +1429,45 @@ The cases in this section are used to test export or import all definition which
 
 ##  5.1 single node 
 
+**[Test Case]** ``export_single_node_then_modify_json_then_import``
+
+**[Description]** This case is used to test xcat-inventory import a node definition by json, then modify some attributes in the json, then import the json to another MN.
+
+**[Test Case]** ``export_single_node_then_modify_yaml_then_import``
+
+**[Description]** This case is used to test xcat-inventory import a node definition by yaml, then modify some attributes in the yaml, then import the json to another MN.
+
 ##  5.2 site table
+
+**[Test Case]** ``export_site_table_then_modify_json_then_import``
+
+**[Description]** This case is used to test xcat-inventory import site table by json, then modify some attributes in the json, then import the json to another MN.
+
+**[Test Case]** ``export_single_node_then_modify_yaml_then_import``
+
+**[Description]** This case is used to test xcat-inventory import site table by yaml, then modify some attributes in the yaml, then import the yaml to another MN.
 
 ##  5.3 single osimage 
 
+
+**[Test Case]** ``export_single_osimage_then_modify_json_then_import``
+
+**[Description]** This case is used to test xcat-inventory import a osimage definition by json, then modify some attributes in the json, then import the json to another MN.
+
+**[Test Case]** ``export_single_osimage_then_modify_yaml_then_import``
+
+**[Description]** This case is used to test xcat-inventory import a osimage definition by yaml, then modify some attributes in the yaml, then import the json to another MN.
+
+
 ##  5.4 hybrid definition 
+
+**[Test Case]** ``export_hybrid_definition_then_modify_json_then_import``
+
+**[Description]** This case is used to test xcat-inventory import hybrid definition by json, including nodes, site table and osimages, then modify some attributes in the json, then import the json to another MN.
+
+**[Test Case]** ``export_hybrid_definition_then_modify_yaml_then_import``
+
+**[Description]** This case is used to test xcat-inventory import a osimage definition by yaml, including nodes, site table and osimages, then modify some attributes in the yaml, then import the json to another MN.
 
 # 6 Work between different database
 
