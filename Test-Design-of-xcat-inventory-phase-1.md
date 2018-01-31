@@ -1208,3 +1208,182 @@ nictypes.ib1=Infiniband
 nictypes.enP5p1s0f1.5=unused
 nictypes.enP5p1s0f1.6=unused
 ```
+
+## 2.7 Comma in node range
+
+The cases in this section are used to test the comma in node range.
+
+**The cases in this section still can cover ``mgt=openbmc``and ``mgt=mp`` scenario.**
+
+**[Test Case]** ``export_import_nodes_delimited_with_comma_by_yaml``
+
+**[Description]** This case is used to test xcat-inventory export and import the definition of nodes delimited with comma by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+ 
+**[Test Case]** ``export_import_nodes_delimited_with_comma_by_json``
+
+**[Description]** This case is used to test xcat-inventory export and import the definition of nodes delimited with comma by json between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
+
+## 2.8 Export or import all definition which type is node
+
+The cases in this section are used to test export or import all definition which belong to the same type. This is, just specify the type is node, without node range.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_node_default_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is node by default format. I.e, do not specify the format of export, should be json.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_node_yaml_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is node by yaml format.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_node_json_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is node by json format.
+
+**[Test Case]** ``xcat_inventory_try_to_import_all_type_is_node_yaml_format``
+
+**[Description]** This case is used to test xcat-inventory import all definition which type is node by yaml format.
+
+**[Test Case]** ``xcat_inventory_try_to_import_all_type_is_node_json_format``
+
+**[Description]** This case is used to test xcat-inventory import all definition which type is node by json format.
+
+## 2.9 Error injection
+
+**[Test Case]** ``xcat_inventory_try_to_export_nonexisted_node``
+
+**[Description]** This case is used to test xcat-inventory export a nonexisted node.
+
+**[Test Case]** ``xcat_inventory_try_to_import_nonexisted_node``
+
+**[Description]** This case is used to test xcat-inventory import a nonexisted node.
+
+
+# 3 Site table backup and restore
+
+## 3.1 The full set attribute of site table
+
+**[Test Case]** ``export_import_site_by_yaml``
+
+**[Description]** This case is used to test xcat-inventory export and import site table by yaml between 2 excat same MNs. Before running this case, make sure these two MNs have been installed same excatly, and the current MN can connect the other MN by ssh without password.
+
+**[Test Case]** ``export_import_site_by_json``
+
+**[Description]** This case is used to test xcat-inventory export and import site table by json between 2 excat same MNs. Before running this case, make sure these two MNs have been installed same excatly, and the current MN can connect the other MN by ssh without password.
+
+**The definition of site table with full set attribute is:**
+```
+useSSHonAIX=0
+useNFSv4onAIX=0
+FQDNfirst=1
+SNsyncfiledir='/var/xcat/syncfiles'
+auditnosyslog=0
+auditskipcmds=ALL
+blademaxp=64
+cleanupxcatpost=no
+consoleondemand=no
+databaseloc='/var/lib'
+db2installloc='/mntdb2'
+dbtracelevel=0
+defserialflow=0
+defserialport=0
+defserialspeed=9600
+dhcpinterfaces=eth0
+dhcplease=43200
+dhcpsetup=n
+disjointdhcps=1
+dnshandler=ddns
+dnsinterfaces='xcatmn|eth1,eth2;service|bond0'
+dnsupdaters=dnsupdaters
+domain='pok.stglabs.ibm.com'
+enableASMI=no
+excludenodes=excludenodes
+externaldns=externaldns
+extntpservers=extntpservers
+forwarders=$mnip
+fsptimeout=0
+genmacprefix='00:11:aa'
+genpasswords=genpasswords
+hierarchicalattrs=hierarchicalattrs
+httpport=80
+hwctrldispatch=y
+installdir='/install/'
+installloc='hostname:/path'
+ipmidispatch=y
+ipmimaxp=64
+ipmiretries=3
+ipmisdrcache=no
+ipmitimeout=2
+iscsidir='/iscsidir'
+managedaddressmode=dhcp
+master=$mnip
+maxssh=8
+mnroutenames=mnroutenames
+nameservers=$mnip
+nmapoptions='--min-rtt-timeout'
+nodestatus=n
+nodesyncfiledir='/var/xcat/node/syncfiles'
+ntpservers=$mnip
+persistkvmguests=y
+powerinterval=0
+ppcmaxp=64
+ppcretry=3
+ppctimeout=0
+precreatemypostscripts=1
+pruneservices=1
+runbootscripts=yes
+setinstallnic=1
+sharedinstall=no
+sharedtftp=1
+skiptables=nics
+skipvalidatelog=1
+snmpc=snmpc
+sshbetweennodes=ALLGROUPS
+svloglocal=1
+syspowerinterval=10
+syspowermaxnodes=10
+tftpdir='/tftprot/'
+tftpflags='-v'
+timezone='America/New_York'
+useNmapfromMN=no
+useflowcontrol=no
+usexhrm=no
+vcenterautojoin=no
+vmwarereconfigonpower=no
+vsftp=n
+xcatconfdir='/etc/xcat'
+xcatdebugmode=1
+xcatdport=3001
+xcatiport=3002
+xcatlport=3003
+xcatmaxbatchconnections=64
+xcatmaxconnections=60
+xcatsslciphers='3DES'
+xcatsslversion=TLSv1
+```
+
+## 3.2 Export or import all definition which type is site
+
+The cases in this section are used to test export or import all definition which belong to the same type. This is, just specify the type is site, without `-o` option.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_site_default_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is site by default format. I.e, do not specify the format of export, should be json.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_site_yaml_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is site by yaml format.
+
+**[Test Case]** ``xcat_inventory_try_to_export_all_type_is_site_json_format``
+
+**[Description]** This case is used to test xcat-inventory export all definition which type is site by json format.
+
+**[Test Case]** ``xcat_inventory_try_to_import_all_type_is_site_yaml_format``
+
+**[Description]** This case is used to test xcat-inventory import all definition which type is site by yaml format.
+
+**[Test Case]** ``xcat_inventory_try_to_import_all_type_is_site_json_format``
+
+**[Description]** This case is used to test xcat-inventory import all definition which type is site by json format.
+
+
+# 4 osimage definition backup and restore
