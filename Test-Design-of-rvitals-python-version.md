@@ -46,9 +46,11 @@ The test is against xCAT version 2.13.11. The build of xCAT will be picked up fr
      ```
 ### Test cases
 The test cases is given according to the rvitals' help information for machines managed by openbmc.
-  OpenPOWER (OpenBMC) specific:
-      rvitals noderange [temp|voltage|wattage|fanspeed|power|leds|altitude|all]
 
+｀｀｀
+OpenPOWER (OpenBMC) specific:
+      rvitals noderange [temp|voltage|wattage|fanspeed|power|leds|altitude|all]
+｀｀｀
 #### Test case 1
   Check if rvitals -h or --help could display help information for openbmc.
   1. Run rvitals -h or rvitals --help 
