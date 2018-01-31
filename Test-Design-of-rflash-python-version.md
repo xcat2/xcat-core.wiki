@@ -51,54 +51,54 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
 #### Test case 1
   Check if rflash -c/--check could give out the firmware of node
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> -c or rflash <noderange> --check.
+  2. Run rflash noderange -c or rflash noderange --check.
   3. Expected output should be the nodes' firmware level.
-  4. Run rflash <noderange> -c -V or rflash <noderange> --check -V.
+  4. Run rflash noderange -c -V or rflash noderange --check -V.
   5. Expected output should be the nodes' firmware level and detailed information.
 
 #### Test case 2
   Check if rflash -l/--list could  list out available firmware on the BMC
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> -l or rflash <noderange> --list.
+  2. Run rflash noderange -l or rflash noderange --list.
   3. Expected output should list all available firmwares on the BMC.
 
 #### Test case 3
-  Check if rflash <noderange> <tar_file_path> -c|--check could give out the tar file's firmware level
+  Check if rflash noderange tar_file_path -c|--check could give out the tar file's firmware level
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> <tar_file_path> -c or rflash <noderange> <tar_file_path> --check
+  2. Run rflash noderange tar_file_path -c or rflash noderange tar_file_path --check
   3. Expected output should give out the tar file's firmware level
 
 #### Test case 4
-  Check if rflash <noderange> <tar_file_path> -u|--upload could upload the tar file to the node's bmc
+  Check if rflash noderange tar_file_path -u|--upload could upload the tar file to the node's bmc
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> <tar_file_path> -u or rflash <noderange> <tar_file_path> --upload
-  3. Run rflash <noderange> -l to check if the upload is successful.
+  2. Run rflash noderange tar_file_path -u or rflash noderange tar_file_path --upload
+  3. Run rflash noderange -l to check if the upload is successful.
   4. Expected output should give out the tar file's firmware level.
-  5. Run rflash <noderange> <tar_file_path> -u -V or rflash <noderange> <tar_file_path> --upload -V
+  5. Run rflash noderange tar_file_path -u -V or rflash noderange tar_file_path --upload -V
   6. Expected output should give out the tar file's firmware level and detailed information.
 
 #### Test case 5
-  Check if rflash <noderange> <tar_file_path> -a|--active could upload the tar file to the node's bmc and active the firmware.
+  Check if rflash noderange tar_file_path -a|--active could upload the tar file to the node's bmc and active the firmware.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> <tar_file_path> -a -V or rflash <noderange> <tar_file_path> --active -V.
+  2. Run rflash noderange tar_file_path -a -V or rflash noderange tar_file_path --active -V.
   3. To apply the firmware level, a reboot is required to BMC and HOST
   4. Expected output should upload and active the firmware in a single step. And the detailed information is displayed.
 
 #### Test case 6
-  Check if rflash <noderange> <image_id> -a|--active could active the firmware on the node/bmc.
+  Check if rflash noderange image_id  -a|--active could active the firmware on the node/bmc.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> <image_id> -a or rflash <noderange> <image_id> --active.
+  2. Run rflash noderange image_id -a or rflash noderange image_id --active.
   3. To apply the firmware level, a reboot is required to BMC and HOST
   4. Expected output should be the image_id firmware is activated on the node/bmc
 
 #### Test case 7
-  Check if rflash  <noderange>  <image_id> -d|--delete could delete the image on the node/bmc.
+  Check if rflash  noderange image_id -d|--delete could delete the image on the node/bmc.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> <image_id> -d or rflash <noderange> <image_id> --delete.
+  2. Run rflash noderange image_id -d or rflash noderange image_id --delete.
   3. Expected output should be the image is deleted on the node/bmc
 
 #### Test case 8
-  Check if rflash  <noderange>  <false_value>.
+  Check if rflash  noderange false_value.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rflash <noderange> <false_value>
+  2. Run rflash noderange false_value
   3. Expected output should be warning message.
