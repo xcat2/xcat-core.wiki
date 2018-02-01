@@ -1,6 +1,6 @@
 # Test Design of `rinv` python version
 
-##＃ Introduction
+## Introduction
 
 This document provides an overview of test of command rinv that is conducted on the IBM Witherspoon Physical Machine. This test plan is intended for the use of xCAT FVT team.
 
