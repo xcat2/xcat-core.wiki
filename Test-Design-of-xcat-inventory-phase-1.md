@@ -1250,6 +1250,9 @@ The cases in this section are used to test export or import all definition which
 
 **[Description]** This case is used to test xcat-inventory import all definition which type is node by json format.
 
+> YS: for node object, the import of node with same name but different device types should be tested, for example, there is a node object 'node0001', first export it , then modify the devicetype to 'pdu' or 'switch' and other attributes of the type of device, then import it, check whether 'node0001' has been a 'pdu' or 'switch' in xcat database, or export it and check the yaml/json
+
+
 ## 2.9 Export more nodes then import part nodes
 
 **[Test Case]** ``export_more_nodes_import_part_nodes_json``
