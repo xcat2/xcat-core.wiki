@@ -46,18 +46,67 @@ The test is against xCAT version 2.13.11. The build of xCAT will be picked up fr
      export XCAT_OPENBMC_PYTHON=YES
      ```
 ### Test cases
-The test cases is given according to the rinv' help information for machines managed by openbmc.
+The test cases is given according to the rinv' help information for machines managed by openbmc. -u is not realized in python version. Only -p is realized on python version.
 
-OpenPOWER (OpenBMC) server specific:
-       rinv <noderange> [model|serial|firm|cpu|dimm|all] [-V|--verbose]
+Usage: rsetboot <noderange> [net|hd|cd|floppy|def|stat] [-u] [-p]
+       rsetboot [-h|--help|-v|--version]
 
 #### Test case 1
-  Check if rinv -h or --help could display help information for openbmc.
-  1. Run rinv -h or rinv --help 
+  Check if rsetboot -h or --help could display help information for openbmc.
+  1. Run rsetboot -h or rsetboot --help 
   2. Expected output should be help information.
 
 #### Test case 2
-  Check if rinv noderange model could retrieves the machine's model number.
+  Check if rsetboot -v or --version could display version information for openbmc.
+  1. Run rsetboot -v or rsetboot --version 
+  2. Expected output should be version information.
+
+#### Test case 3
+  Check if rsetboot noderange stat could display the current boot setting.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rinv nodegrange model 
-  3. Expected output should be the node's model information.
+  2. Run rsetboot noderange stat
+  3. Expected output should be the node's current boot setting information.
+
+#### Test case 4
+  Check if rsetboot noderange def or rsetboot noderange default could boot using the default set in BIOS
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Check the BIOS setting.
+  3. Run rsetboot noderange def or rsetboot noderange default
+  4. Run rpower noderange boot
+  5. Check if the noderange boots from the BIOS setting.
+
+#### Test case 5
+  Check if rsetboot noderange hd could boot from hard disk.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rsetboot noderange hd
+  3. Run rpower noderange boot
+  4. Check if the noderange boots from hard disk.
+
+#### Test case 6
+  Check if rsetboot noderange net could boot from network.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rsetboot noderange net
+  3. Run rpower noderange boot
+  4. Check if the noderange boots from network.
+
+#### Test case 7
+  Check if rsetboot noderange net -p could always boot from network.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rsetboot noderange net -p 
+  3. Run rpower noderange  boot for several times.
+  4. Check if noderange always boot from network.
+
+#### Test case 8 
+  Check if rsetboot noderange cd could boot from cd or dvd drive.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rsetboot noderange cd
+  3. Run rpower noderange boot
+  4. Check if the noderange boots from cd or dvd drive.
+
+#### Test case 9 
+  Check if rsetboot noderange false_value could give warning message.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rsetboot noderange false_value
+  3. Check if the warning message is given.
+
+
