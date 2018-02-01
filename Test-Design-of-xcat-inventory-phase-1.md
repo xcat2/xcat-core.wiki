@@ -8,11 +8,13 @@
 
 **[Description]** This case is used to test ``xcat-inventory`` usage information
 
-### 1.2 Option `V`
+### 1.2 Option `V`  
 
 **[Test Case]** ``xcat_inventory_option_V``
 
 **[Description]** This case is used to test `xcat-inventory` option `V` which used to get version information
+
+> YS: `-V` is not supported yet
 
 ### 1.3 Option `t`
 
@@ -35,6 +37,8 @@
 
 **[Description]** This case is used to test `xcat-inventory` `export` subcommand to handle invalid file for option `f`. This is a error injection test.
 
+> YS: `-f` is not supported in export yet
+
 **[Test Case]** ``xcat_inventory_import_option_f_invalid_file``
 
 **[Description]** This case is used to test `xcat-inventory` `import` subcommand to handle invalid file for option `f`. This is a error injection test.
@@ -45,18 +49,19 @@
 
 **[Description]** This case is used to test `xcat-inventory` `import` subcommand to handle missing `-t` or `-o` option. This is a error injection test.
 
+> YS: `-t` and `-a` are not mandatory for import, the test case can be `-o` without `-t`
 
 # 2 Node definition backup and restore
 
 ## 2.1 Single Witherspoon node
 
 **The cases in this section still can cover ``mgt=openbmc``and ``mgt=mp`` scenario.**
-
+> YS: is `mgt=mp` still available for witherspoon node?
 
 **[Test Case]** ``export_import_single_witherspoon_by_yaml``
 
 **[Description]** This case is used to test `xcat-inventory` export and import one witherspoon definition by yaml between 2 exact same MNs. Before running this case, make sure these two MNs have been installed same exactly, and the current MN can connect the other MN by ssh without password.
-
+> YS: do we still need 2 MNs? is it ok to perform this in the same MN? the steps can be 1) export the node definition A with `lsdef -z` to A.stanza; 2) export the node definition A with `xcat-inventory export` to A.yaml; 3) remove the node definition A with `rmdef` 4)import A.yaml with `xcat-inventory import` 5)export the new definition A with `lsdef -z` to A'.stanza 6) `diff -y A.stanza A'.stanza` 
 
 **[Test Case]** ``export_import_single_witherspoon_by_json``
 
