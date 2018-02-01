@@ -62,54 +62,48 @@ OpenPOWER (OpenBMC) specific:
   3. Expected output should be the node's temperature information.
 
 #### Test case 3
-  Check if  rvitals noderange temp could display the machine's temperature.
-  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
-  2. Run rvitals noderange temp 
-  3. Expected output should be the node's temperature information.
-
-#### Test case 4
   Check if  rvitals noderange voltage could display the machine's voltage.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange voltage 
   3. Expected output should be the node's power supply and VRM voltage readings.
 
-#### Test case 5
+#### Test case 4
   Check if  rvitals noderange wattage could display the machine's wattage information.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange wattage 
   3. Expected output should be the node's wattage information.
 
-#### Test case 6
+#### Test case 5
   Check if  rvitals noderange fanspeed could display the machine's fanspeed information.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange fanspeed 
   3. Expected output should be the node's fanspeed information.
 
-#### Test case 7
+#### Test case 6
   Check if  rvitals noderange power could display the machine's power information.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange power 
   3. Expected output should be the node's power information.
 
-#### Test case 8
+#### Test case 7 
   Check if  rvitals noderange leds could display the machine's leds information.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange leds 
   3. Expected output should be the node's leds information.
 
-#### Test case 9
+#### Test case 8
   Check if  rvitals noderange altitude could display the machine's altitude information.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange altitude 
   3. Expected output should be the node's altitude information.
 
-#### Test case 10
+#### Test case 9
   Check if  rvitals noderange all could display the machine's all information.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange all
   3. Expected output should be the node's all information includes power, voltage ...etc.
 
-#### Test case 11
+#### Test case 10
   Check if  rvitals noderange false_value could give warning message.
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rvitals noderange false_value.
