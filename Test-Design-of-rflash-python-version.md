@@ -100,11 +100,13 @@ rflash_usage
 ```
 3. Run following commands to start your test.
 ```
-
+[root@briggs01 testcase]# XCATTEST_CN=mid05tor12cn05 xcattest -b rflash.bundle
 ```
 4. Check the result under following directory
 ```
-
+[root@briggs01 result]# pwd
+/opt/xcat/share/xcat/tools/autotest/result
+[root@briggs01 result]# vi failedcases.20180201192605
 ```
 
 #### Manually cases 
