@@ -49,9 +49,22 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
 ### Test cases
 
 #### Automation cases
-
-Here is the automation cases list for rflash.
+We have some rflash automation cases in file rflash_openbmc.0 under /opt/xcat/share/xcat/tools/autotest/testcase/rflash. After you install xcat-test, you will find the file.
 ```
+[root@briggs01 rflash]# pwd
+/opt/xcat/share/xcat/tools/autotest/testcase/rflash
+[root@briggs01 rflash]# ls
+rflash_openbmc.0
+```
+
+The steps to run automation cases.
+1. Install xcat-test on your testing nodes
+2. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+3. create rflash cases bundle file by yourself.
+```
+[root@briggs01 bundle]# pwd
+/opt/xcat/share/xcat/tools/autotest/bundle
+[root@briggs01 bundle]# cat rflash.bundle
 rflash_option_c_without_specify_noderange
 rflash_option_l_without_specify_noderange
 rflash_option_a_without_specify_noderange
@@ -85,9 +98,6 @@ rflash_option_d_with_multiple_values
 rflash_option_d_with_non_existent_dir
 rflash_usage
 ```
-The steps to run automation cases.
-1. Install xcat-test on your testing nodes
-2. Define node. The node's definition should have bmc's ip. BMC should work correctly.
 3. Run following commands to start your test.
 ```
 
