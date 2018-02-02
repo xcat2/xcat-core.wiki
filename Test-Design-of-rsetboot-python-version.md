@@ -46,7 +46,7 @@ The test is against xCAT version 2.13.11. The build of xCAT will be picked up fr
      export XCAT_OPENBMC_PYTHON=YES
      ```
 ### Test cases
-The test cases is given according to the rinv' help information for machines managed by openbmc. -u is not realized in python version. Only -p is realized on python version.
+The test cases is given according to the rsetboot' help information for machines managed by openbmc. -u is not realized in python version. Only -p is realized on python version.
 
 Usage: rsetboot <noderange> [net|hd|cd|floppy|def|stat] [-u] [-p]
        rsetboot [-h|--help|-v|--version]
