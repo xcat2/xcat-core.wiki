@@ -60,3 +60,32 @@ Usage: rbeacon <noderange> [on|off|stat] [-V|--verbose]
   1. Run rbeacon -v or rbeacon --version 
   2. Expected output should be version information.
 
+#### Test case 3
+  Check if rbeacon noderange stat could gives status of a node or noderange.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rbeacon nodegrange stat.
+  3. Expected output should be the node's status of a light on the front of the it.
+
+#### Test case 4
+  Check if rbeacon noderange on could turn on the light of a node or noderange.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rbeacon nodegrange on.
+  3. Expected output should turn on the light on the front of the it.
+
+#### Test case 5
+  Check if rbeacon noderange off could turn off the light of a node or noderange.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rbeacon nodegrange off.
+  3. Expected output should turn off the light on the front of the it.
+
+#### Test case 6
+  Check if rbeacon noderange blink could turn blink the light of a node or noderange.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rbeacon nodegrange blink.
+  3. Expected output should turn blink of the light on the front of the it.
+
+#### Test case 7
+  Check if rbeacon noderange false_value could give warning message.
+  1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+  2. Run rbeacon nodegrange false_value.
+  3. Expected output should give warning message.
