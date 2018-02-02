@@ -110,6 +110,8 @@ rflash_usage
 ```
 
 #### Manually cases 
+You can also reference to https://github.ibm.com/xcat2/team_process/blob/master/FVT/docs/rflash_Manual_Test_Steps.md for some detailed steps.
+
 ##### Test case 1
   Check if rflash -c/--check could give out the firmware of node
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
