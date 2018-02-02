@@ -48,7 +48,10 @@ pfd.austin.ibm.com/releasenotes/indexop910.html
      ```
 ### Test cases
 
-#### Test case 1
+#### Automation cases
+
+#### Manually cases list
+##### Test case 1
   Check if rflash -c/--check could give out the firmware of node
   1. Define node. The node's definition should have bmc's ip. BMC should work correctly.
   2. Run rflash noderange -c or rflash noderange --check.
