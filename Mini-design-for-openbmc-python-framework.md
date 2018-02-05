@@ -58,3 +58,19 @@ It is composed with three parts:
 - BMC clients
   * openbmc_client.py  - to define the atomic API based on one REST API or some tight integrated REST APIs
   * ...
+
+### Example on Manager 
+manager will invoke the specified functions defined in executors based on `reflection`.
+For example, the interface is `get_example`, it will invoke a series of functions (when it is defined in executor class) in below order: 
+`validate_get_example -> pre_get_example -> get_example -> post_get_example`
+
+```
+class OpenBMCExampleTask(ParallelNodesCommand):
+    """Executor for power-related actions."""
+
+    def validate_get_example(self, **kw): pass
+    def pre_get_example(self, **kw): pass
+    def get_example(self, **kw): pass
+    def post_example(self, **kw): pass
+
+```
