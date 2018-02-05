@@ -2,7 +2,7 @@
 
 **Scenario One**
 
-List existing status of all the console connections
+On a regular xCAT management node with 20+ computer nodes. The user interface should list current state of all the console connections.
 
 **Scenario Two**
 
