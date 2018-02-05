@@ -66,7 +66,7 @@ For example, the interface is `get_example`, it will invoke a series of function
 
 ```
 class OpenBMCExampleTask(ParallelNodesCommand):
-    """Executor for power-related actions."""
+    """Executor for example-related actions."""
 
     def validate_get_example(self, **kw): pass
     def pre_get_example(self, **kw): pass
