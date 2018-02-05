@@ -22,6 +22,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.13 Mini-Designs
+  * [OpenBMC Python Framework](openbmc-python) (Bin Xu/Cheng Long)
   * [OpenBMC rspconfig ntpservers](rspconfig-ntpservers) (Xu Wei)
   * [OpenBMC rspconfig password](rspconfig-password) (Xu Wei)
   * [Node status enhancement](node-status-enhancement) (Bin Xu)
