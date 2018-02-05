@@ -59,8 +59,8 @@ It is composed with three parts:
   * openbmc_client.py  - to define the atomic API based on one REST API or some tight integrated REST APIs
   * ...
 
-### Example on Manager 
-manager will invoke the specified functions defined in executors based on `reflection`.
+### How to implement executors (inherit from `ParallelNodesCommand`) 
+Manager will invoke the specified functions defined in executors based on `reflection`.
 For example, the interface is `get_example`, it will invoke a series of functions (when it is defined in executor class) in below order: 
 `validate_get_example -> pre_get_example -> get_example -> post_get_example`
 
