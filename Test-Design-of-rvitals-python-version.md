@@ -45,6 +45,50 @@ The test is against xCAT version 2.13.11. The build of xCAT will be picked up fr
      export XCAT_OPENBMC_PYTHON=YES
      ```
 ### Test cases
+
+
+#### Automation cases
+We have rvitals automation cases in file cases0 under /opt/xcat/share/xcat/tools/autotest/testcase/rvitals. After you install xcat-test, you will find the file.
+```
+[root@briggs01 rvitals]# pwd
+/opt/xcat/share/xcat/tools/autotest/testcase/rvitals
+[root@briggs01 rvitals]# ls
+cases0  openbmctest.sh
+```
+
+The steps to run automation cases.
+1. Install xcat-test on your testing nodes
+2. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+3. create rvitals cases bundle file by yourself.
+```
+[root@briggs01 bundle]# pwd
+/opt/xcat/share/xcat/tools/autotest/bundle
+[root@briggs01 bundle]# cat rvitals.bundle
+rvitals_h
+rvitals_v
+rvitals_errorcommand
+rvitals_temp
+rvitals_voltage
+rvitals_all
+rvitals_noderange_err
+rvitals_wattage
+rvitals_fanspeed
+rvitals_power
+rvitals_altitude
+```
+3. Run following commands to start your test.
+```
+[root@briggs01 testcase]# XCATTEST_CN=mid05tor12cn05 xcattest -b rvitals.bundle
+```
+4. Check the result under following directory
+```
+[root@briggs01 result]# pwd
+/opt/xcat/share/xcat/tools/autotest/result
+[root@briggs01 result]# vi xcattest.log.20180204054757
+```
+
+###Manual cases
+
 The test cases is given according to the rvitals' help information for machines managed by openbmc.
 
 OpenPOWER (OpenBMC) specific:
