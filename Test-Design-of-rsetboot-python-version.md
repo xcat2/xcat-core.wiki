@@ -46,6 +46,49 @@ The test is against xCAT version 2.13.11. The build of xCAT will be picked up fr
      export XCAT_OPENBMC_PYTHON=YES
      ```
 ### Test cases
+
+#### Automation cases
+We have some rsetboot automation cases in file cases0 under /opt/xcat/share/xcat/tools/autotest/testcase/rsetboot. After you install xcat-test, you will find the file.
+```
+[root@briggs01 rsetboot]# pwd
+/opt/xcat/share/xcat/tools/autotest/testcase/rsetboot
+[root@briggs01 rsetboot]# ls
+cases0
+```
+
+The steps to run automation cases.
+1. Install xcat-test on your testing nodes
+2. Define node. The node's definition should have bmc's ip. BMC should work correctly.
+3. create rsetboot cases bundle file by yourself.
+```
+[root@briggs01 bundle]# pwd
+/opt/xcat/share/xcat/tools/autotest/bundle
+[root@briggs01 bundle]# cat rsetboot.bundle
+rsetboot_net_statcheck
+rsetboot_cd_statcheck
+rsetboot_default_statcheck
+rsetboot_h
+rsetboot_help
+rsetboot_v
+rsetboot_node_invalidnode
+rsetboot_noderange_net
+rsetboot_node_invalidaction
+rsetboot_group_net
+```
+3. Run following commands to start your test.
+```
+[root@briggs01 testcase]# XCATTEST_CN=mid05tor12cn05 xcattest -b rsetboot.bundle
+```
+4. Check the result under following directory
+```
+[root@briggs01 result]# pwd
+/opt/xcat/share/xcat/tools/autotest/result
+[root@briggs01 result]# vi failedcases.20180201192605
+```
+
+#### Manually cases 
+
+
 The test cases is given according to the rsetboot' help information for machines managed by openbmc. -u is not realized in python version. Only -p is realized on python version.
 
 Usage: rsetboot <noderange> [net|hd|cd|floppy|def|stat] [-u] [-p]
