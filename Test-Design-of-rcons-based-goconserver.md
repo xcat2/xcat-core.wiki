@@ -2,6 +2,12 @@
 
 ## Function Verification Test
 
+### Scenario 0 - Installation and basic setup
+
+* Install `goconserver` along with `xCAT`, and make it running.
+  + Shutdown `conserver`
+  + Run `makegocons`
+
 ### Scenario 1 - Normal console functionality
 
 Test if the console can work normally in the following conditions
