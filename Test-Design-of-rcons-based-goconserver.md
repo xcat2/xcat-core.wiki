@@ -13,10 +13,21 @@
 Test if the console can work normally in the following conditions
 
 * Console against OpenPOWER machine via OpenBMC
+  + Create a node definition with `openbmc` as its `cons` attribute
+  + Run `makegocons` against this node
+  + Run `rcons` against this node
 * Console against OpenPOWER machine via IPMI
-* Console against KVM guest via ssh to KVM host
+  + Create a node definition with `ipmi` as its `cons` attribute
+  + Run `makegocons` against this node
+  + Run `rcons` against this node* Console against KVM guest via ssh to KVM host
 * Console against x86-64 machine via IPMI
+  + Create a node definition with `ipmi` as its `cons` attribute
+  + Run `makegocons` against this node
+  + Run `rcons` against this node
 * Console against IBM PowerVM LPAR via HMC
+  + Create a node definition with `hmc` as its `cons` attribute
+  + Run `makegocons` against this node
+  + Run `rcons` against this node
 
 ### Scenario 2 - Recovery
 
