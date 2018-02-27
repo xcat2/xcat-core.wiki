@@ -87,7 +87,7 @@ rvitals_altitude
 [root@briggs01 result]# vi xcattest.log.20180204054757
 ```
 
-###Manual cases
+###Manual cases (Notice: by 2.13.11, the automation cases cover all the options in following help information. FVT doesn't need to run manual cases at the moment)
 
 The test cases is given according to the rvitals' help information for machines managed by openbmc.
 
