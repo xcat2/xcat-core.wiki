@@ -25,7 +25,7 @@
         ```
       * Install pip refer to https://pip.pypa.io/en/stable/installing/. Use pip to install gevent, greenlet, certifi, chardet, idna, urllib3, requests:
         ```
-        pip install gevent greenlet certifi chardet idna urllib3 requests
+        pip install gevent greenlet certifi chardet idna urllib3 requests paramiko scp
         ```
       * Download and install xCAT-openbmc-py-2.13.10-snap201801250418.noarch.rpm:
         ```
