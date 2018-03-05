@@ -13,10 +13,38 @@
   * [List current console connection status with `makegocons -l` command](https://github.com/xcat2/xcat-core/issues/4669).
   * [Move goconserver packages into `xcat-dep`](https://github.com/xcat2/xcat-core/issues/4683).
 
-* OpenBMC support 
-
-  * new prototype to call OpenBMC RESTful interface
+* OpenBMC support: new prototype to call OpenBMC RESTful interface
     * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rspconfig](4674),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
+
+    *  The following table documents the support for Python interface with OpenBMC:
+
+          | Command | Python | Available | 
+          |-----|-----|----
+          | rpower | yes | 2.13.10 | 
+          | rinv | yes | 2.13.11 |
+          | rbeacon | yes | 2.13.11 |
+          | rsetboot | yes | 2.13.11 |
+          | rvitals | yes | 2.13.11 |
+          | rflash | no | 2.13.11 |
+          | reventlog | yes (except "resolved=") | 2.13.11 |
+          | rspconfig | yes (except setting bmc IP) | 2.13.11 |
+    * Install Instructions: 
+ 
+        1. By upgrading to xCAT 2.13.11, `xCAT-openbmc-py` will automatically be installed. 
+ 
+           If you do not wish to run the Python code, remove `xCAT-openbmc-py` package:
+
+           ```
+           rpm -e xCAT-openbmc-py
+           ```
+        2. The python code requires some python libraries provided by `pip`, 
+           * install `pip` following: https://pip.pypa.io/en/stable/installing/
+           * use `pip` to install the following packages:
+           ```
+           # satisfy the requirements for building architecture specific python libraries
+           yum -y install gcc python-devel libffi-devel openssl-devel
+           pip install gevent docopt requests paramiko  scp 
+           ```
   
 * For hardware discovery
   * [move xCAT-genesis-base-ppc64 from Fedora26 to Centos7.4 ppc64le?](https://github.com/xcat2/xcat-core/issues/3196)
