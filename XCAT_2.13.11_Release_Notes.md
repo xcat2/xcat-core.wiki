@@ -26,8 +26,8 @@
           | rsetboot | yes | 2.13.11 |
           | rvitals | yes | 2.13.11 |
           | rflash | no | 2.13.11 |
-          | reventlog | yes (except "resolved=") | 2.13.11 |
-          | rspconfig | yes (except setting bmc IP) | 2.13.11 |
+          | reventlog | yes | 2.14(Apr, 20) |
+          | rspconfig | yes | 2.14(Apr, 20) |
     * Install Instructions: 
  
         1. By upgrading to xCAT 2.13.11, `xCAT-openbmc-py` will automatically be installed. 
