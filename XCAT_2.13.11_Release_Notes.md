@@ -15,37 +15,42 @@
 
 * OpenBMC support: new prototype to call OpenBMC RESTful interface
     * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rspconfig](4674),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
+* OpenBMC Support
 
-    *  The following table documents the support for Python interface with OpenBMC:
+   * **Python Support**
+
+     In our scale up testing in 3Q 2017, it revealed that the xCAT Perl framework did not interface well with REST APIs and was not sending commands in parallel to the BMCs.  We decided to start working on a Python-based implementation that proved to be better performing.  With 2.13.11, we will default to execute the Python code as it becomes ready: 
+
+      *  The following table documents the support for Python interface with OpenBMC:
 
           | Command | Python | Available | 
           |-----|-----|----
           | rpower | yes | 2.13.10 | 
           | rinv | yes | 2.13.11 |
           | rbeacon | yes | 2.13.11 |
+          | rspconfig | yes (except setting bmc IP) | 2.13.11 |
           | rsetboot | yes | 2.13.11 |
           | rvitals | yes | 2.13.11 |
-          | rflash | no | 2.13.11 |
-          | reventlog | yes | 2.14(Apr, 20) |
-          | rspconfig | yes | 2.14(Apr, 20) |
-    * Install Instructions: 
+          | rflash | No | No ETA | 
+          | reventlog | yes (except "resolved=") | 2.13.11 |
  
-        1. By upgrading to xCAT 2.13.11, `xCAT-openbmc-py` will automatically be installed. 
+       * Install Instructions: 
  
-           If you do not wish to run the Python code, remove `xCAT-openbmc-py` package:
+            1. By upgrading to xCAT 2.13.11, `xCAT-openbmc-py` will automatically be installed. 
+ 
+                If you do not wish to run the Python code:
+                ```
+                 chdef -t site clustersite openbmcperl=ALL
+                ```
 
-           ```
-           rpm -e xCAT-openbmc-py
-           ```
-        2. The python code requires some python libraries provided by `pip`, 
-           * install `pip` following: https://pip.pypa.io/en/stable/installing/
-           * use `pip` to install the following packages:
-           ```
-           # satisfy the requirements for building architecture specific python libraries
-           yum -y install gcc python-devel libffi-devel openssl-devel
-           pip install gevent docopt requests paramiko  scp 
-           ```
-  
+            2. The python code requires some python libraries provided by `pip`, 
+                 * install `pip` following: https://pip.pypa.io/en/stable/installing/
+                 * use `pip` to install the following packages:
+                   ```
+                   # satisfy the requirements for building architecture specific python libraries
+                   yum -y install gcc python-devel libffi-devel openssl-devel
+                   pip install gevent docopt requests paramiko  scp 
+                   ```
 * For hardware discovery
   * [move xCAT-genesis-base-ppc64 from Fedora26 to Centos7.4 ppc64le?](https://github.com/xcat2/xcat-core/issues/3196)
 
