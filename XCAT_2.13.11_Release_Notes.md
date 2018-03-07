@@ -10,7 +10,8 @@
   
 
 * goconserver to provide remote access to system consoles
-  * [List current console connection status with `makegocons -l` command](https://github.com/xcat2/xcat-core/issues/4669).
+  * [List current console connection status with `makegocons -q` command](https://github.com/xcat2/xcat-core/pull/4796).
+  * [remove entries for nodes which have been removed](https://github.com/xcat2/xcat-core/pull/4870)
   * [Move goconserver packages into `xcat-dep`](https://github.com/xcat2/xcat-core/issues/4683).
 
 * OpenBMC support: new prototype to call OpenBMC RESTful interface
