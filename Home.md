@@ -1,7 +1,7 @@
 Note: this wiki is only for release information, designs, wish lists, and security notices.  xCAT user documentation is at [ReadTheDocs](http://xcat-docs.readthedocs.io/)
 
 ## General Release Information and Planning
-
+* [xCAT 2.14](xCAT_2.14_ReleaseInformation)
 * [xCAT 2.13](xCAT_2.13_ReleaseInformation) (current)
 * [xCAT 2.12](xCAT_2.12_ReleaseInformation)  
 
