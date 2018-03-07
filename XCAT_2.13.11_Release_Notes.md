@@ -18,40 +18,49 @@
     * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rspconfig](4674),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
 * OpenBMC Support
 
-   * **Python Support**
+  * **Python Support**
 
-     In our scale up testing in 3Q 2017, it revealed that the xCAT Perl framework did not interface well with REST APIs and was not sending commands in parallel to the BMCs.  We decided to start working on a Python-based implementation that proved to be better performing.  With 2.13.11, we will default to execute the Python code as it becomes ready: 
+    In our scale up testing in 3Q 2017, it revealed that the xCAT Perl framework did not interface well with REST APIs and was not sending commands in parallel to the BMCs.  We decided to start working on a Python-based implementation that proved to be better performing.  With 2.13.11, we will default to execute the Python code as it becomes ready: 
 
-      *  The following table documents the support for Python interface with OpenBMC:
+    The following table documents the support for Python interface with OpenBMC:
 
-          | Command | Python | Available | 
-          |-----|-----|----
-          | rpower | yes | 2.13.10 | 
-          | rinv | yes | 2.13.11 |
-          | rbeacon | yes | 2.13.11 |
-          | rspconfig | yes (except setting bmc IP) | 2.13.11 |
-          | rsetboot | yes | 2.13.11 |
-          | rvitals | yes | 2.13.11 |
-          | rflash | No | No ETA | 
-          | reventlog | yes (except "resolved=") | 2.13.11 |
+    | Command | Python | Available | 
+    |-----|-----|----
+    | rpower | Yes | 2.13.10 | 
+    | rinv | Yes | 2.13.11 |
+    | rbeacon | Yes | 2.13.11 |
+    | rspconfig | No| 2.14 ETA |
+    | rsetboot | Yes | 2.13.11 |
+    | rvitals | Yes | 2.13.11 |
+    | rflash | No | No ETA | 
+    | reventlog | No | 2.14 ETA | 
  
-       * Install Instructions: 
+    * Install Instructions: 
  
-            1. By upgrading to xCAT 2.13.11, `xCAT-openbmc-py` will automatically be installed. 
- 
-                If you do not wish to run the Python code:
-                ```
-                 chdef -t site clustersite openbmcperl=ALL
-                ```
+      Upgrading to 2.13.11 will automatically install the `xCAT-openbmc-py` RPM (Only affects `mgt=openbmc`).  Without Python dependencies satisfied, you will get some errors.  To revert back to the Perl framework, run: 
+       
+         ```
+         chdef -t site clustersite openbmcperl=ALL
+         ```
 
-            2. The python code requires some python libraries provided by `pip`, 
-                 * install `pip` following: https://pip.pypa.io/en/stable/installing/
-                 * use `pip` to install the following packages:
-                   ```
-                   # satisfy the requirements for building architecture specific python libraries
-                   yum -y install gcc python-devel libffi-devel openssl-devel
-                   pip install gevent docopt requests paramiko  scp 
-                   ```
+      The python code requires some python libraries provided by `pip`, 
+         
+      1. install `pip` using one of the following methods:
+          * Follow: https://pip.pypa.io/en/stable/installing/
+          * install from EPEL: `yum install python2-pip`
+        
+      2. Install OS packages to build pip packages
+
+         ```
+         yum -y install gcc python-devel libffi-devel openssl-devel
+         ```
+
+      3. Use `pip` to install the following packages:
+
+         ``` 
+         pip install gevent docopt requests paramiko  scp 
+         ```
+
 * For hardware discovery
   * [move xCAT-genesis-base-ppc64 from Fedora26 to Centos7.4 ppc64le?](https://github.com/xcat2/xcat-core/issues/3196)
 
