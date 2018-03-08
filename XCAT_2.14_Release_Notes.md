@@ -10,7 +10,7 @@
   
 
 * OpenBMC support: new prototype to call OpenBMC RESTful interface
-    * [rspconfig set bmc ip](https://github.com/xcat2/xcat-core/pull/4884)
+    * [rspconfig basics][rspconfig set bmc ip](https://github.com/xcat2/xcat-core/pull/4884)
     * [reventlog clear/ resolved](https://github.com/xcat2/xcat-core/pull/4877)
 
 * OpenBMC Support
