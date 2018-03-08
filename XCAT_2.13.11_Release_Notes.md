@@ -1,4 +1,4 @@
-# 2.13.11 Pre Release Notes (Target: 3/9/18)
+# 2.13.11 Pre Release Notes (GA Target: 3/9/18)
 
 ## Highlighted Functions and Changes in Behavior
 
