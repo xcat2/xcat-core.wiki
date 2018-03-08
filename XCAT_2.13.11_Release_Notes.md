@@ -1,5 +1,3 @@
-# 2.13.11 Pre Release Notes (GA Target: 3/9/18)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
@@ -60,9 +58,6 @@
          ``` 
          pip install gevent docopt requests paramiko  scp 
          ```
-
-* For hardware discovery
-  * [move xCAT-genesis-base-ppc64 from Fedora26 to Centos7.4 ppc64le?](https://github.com/xcat2/xcat-core/issues/3196)
 
 * RH7.5
   * 2018-03-12	RC
