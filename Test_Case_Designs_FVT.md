@@ -1,5 +1,9 @@
 # The Designs of Test Cases
 
+## xCAT 2.14 Sprint1
+* [Test Design of rspconfig python version](Test-Design-of-rspconfig-python-version)
+* [Test Design of reventlog python version](Test-Design-of-revenlog-python-version)
+
 ## xCAT 2.13.11 Sprint1
 * [Test Design of `makegocons -l`](Test-Design-of-makegocons-option-l)
 * [Test Design of goconserver redirect logs](Test-Design-of-gonconserver-redirect-logs)
