@@ -13,7 +13,7 @@
   * [Move goconserver packages into `xcat-dep`](https://github.com/xcat2/xcat-core/issues/4683).
 
 * OpenBMC support: new prototype to call OpenBMC RESTful interface
-    * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rspconfig](4674),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
+    * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
 * OpenBMC Support
 
   * **Python Support**
