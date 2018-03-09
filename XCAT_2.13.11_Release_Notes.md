@@ -1,3 +1,9 @@
+# PRE-RELEASE NOTES (Target GA: 3/9/18)
+
+# Update: 2.13.11 GA is delayed (New Target: TBD) 
+
+We apologize for any inconvenience this may cause and will update a new target date as soon as possible. 
+
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
