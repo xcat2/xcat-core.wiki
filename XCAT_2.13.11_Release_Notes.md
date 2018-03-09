@@ -20,7 +20,7 @@
 
     An optional Python framework is available with this release of xCAT which improves the response time for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution. 
  
-    See this [reference documentation](TODO) for supported commands and install instructions. 
+    See this [reference documentation](http://xcat-docs.readthedocs.io/en/latest/references/coral/cluster_mgmt/scalability/python/install/index.html) for supported commands and install instructions. 
 
 * RH7.5
   * 2018-03-12	RC
