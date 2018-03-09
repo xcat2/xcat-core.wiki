@@ -18,46 +18,9 @@
 
   * **Python Support**
 
-    In our scale up testing in 3Q 2017, it revealed that the xCAT Perl framework did not interface well with REST APIs and was not sending commands in parallel to the BMCs.  We decided to start working on a Python-based implementation that proved to be better performing.  With 2.13.11, we will default to execute the Python code as it becomes ready: 
-
-    The following table documents the support for Python interface with OpenBMC:
-
-    | Command | Python | Available | 
-    |-----|-----|----
-    | rpower | Yes | 2.13.10 | 
-    | rinv | Yes | 2.13.11 |
-    | rbeacon | Yes | 2.13.11 |
-    | rspconfig | No| 2.14 ETA |
-    | rsetboot | Yes | 2.13.11 |
-    | rvitals | Yes | 2.13.11 |
-    | rflash | No | No ETA | 
-    | reventlog | No | 2.14 ETA | 
+    An optional Python framework is available with this release of xCAT which improves the response time for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution. 
  
-    * Install Instructions: 
- 
-      Upgrading to 2.13.11 will automatically install the `xCAT-openbmc-py` RPM (Only affects `mgt=openbmc`).  Without Python dependencies satisfied, you will get some errors.  To revert back to the Perl framework, run: 
-       
-         ```
-         chdef -t site clustersite openbmcperl=ALL
-         ```
-
-      The python code requires some python libraries provided by `pip`, 
-         
-      1. install `pip` using one of the following methods:
-          * Follow: https://pip.pypa.io/en/stable/installing/
-          * install from EPEL: `yum install python2-pip`
-        
-      2. Install OS packages to build pip packages
-
-         ```
-         yum -y install gcc python-devel libffi-devel openssl-devel
-         ```
-
-      3. Use `pip` to install the following packages:
-
-         ``` 
-         pip install gevent docopt requests paramiko  scp 
-         ```
+    See this [reference documentation](TODO) for supported commands and install instructions. 
 
 * RH7.5
   * 2018-03-12	RC
