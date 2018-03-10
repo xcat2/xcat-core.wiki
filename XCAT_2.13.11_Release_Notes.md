@@ -10,7 +10,7 @@ We apologize for any inconvenience this may cause and will update a new target d
 
 #### Highlighted Functions
 
-* [xcat-inventory](https://github.com/xcat2/xcat-inventory)(Alpha): an inventory tool to process configuration data in xCAT cluster, enable cluster Admin:
+* [xcat-inventory](https://github.com/xcat2/xcat-inventory)(Alpha): an inventory tool to manipulate configuration data in xCAT cluster, enable cluster Admin to:
    * manage xCAT cluster configuration under source control
    * define and create a xCAT cluster easily
     
