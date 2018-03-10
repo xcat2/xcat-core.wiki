@@ -10,9 +10,10 @@ We apologize for any inconvenience this may cause and will update a new target d
 
 #### Highlighted Functions
 
-* [xCAT configuration data export or import for version control](https://github.com/xcat2/xcat-core/issues/4201)(Alpha)
-  
-
+* [xcat-inventory](https://github.com/xcat2/xcat-inventory)(Alpha): an inventory tool to process configuration data in xCAT cluster, enable cluster Admin:
+   * manage xCAT cluster configuration under source control
+   * define and create a xCAT cluster easily
+    
 * goconserver to provide remote access to system consoles
   * [`makegocons -q` to list current console connection status](https://github.com/xcat2/xcat-core/pull/4796).
   * [`makegocons -C|--cleanup` to remove entries for nodes whose definition have been removed](https://github.com/xcat2/xcat-core/pull/4870)
