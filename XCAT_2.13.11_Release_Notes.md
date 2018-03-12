@@ -92,7 +92,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues 
 
-[Issue #4922](https://github.com/xcat2/xcat-core/issues/4922) https://github.com/xcat2/xcat-core/issues/4922
+[Issue #4922](https://github.com/xcat2/xcat-core/issues/4922) python framework concurrent issue
 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
