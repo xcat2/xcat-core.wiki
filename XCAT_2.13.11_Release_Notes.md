@@ -70,8 +70,25 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
-[Issue #4629](https://github.com/xcat2/xcat-core/issues/4629) For sites that would like to forward to their own DNS servers, the site table includes the 'forwarders' attribute to allow for this. If the site internal DNS resolves RFC1918 addresses, xCAT dns doesn't work.
+[Issue #4840](https://github.com/xcat2/xcat-core/issues/4840) verify the kdump on pegas 1.x diskless
 
+[Issue #4820](https://github.com/xcat2/xcat-core/issues/4820) error message improvement when adding users in hierarchical configuration
+
+[Issue #4811](https://github.com/xcat2/xcat-core/issues/4811) not set domain in site table will cause dhcp service failed to start
+
+[Issue #4754](https://github.com/xcat2/xcat-core/issues/4754) confignetwork -s prevents nodes to be deployed
+
+[Issue #4743](https://github.com/xcat2/xcat-core/issues/4743) setroute doesn't work for DHCP interfaces
+
+[Issue #4735](https://github.com/xcat2/xcat-core/issues/4735) enhance Installing a New Kernel in the Diskless Image doc 
+
+[Issue #4652](https://github.com/xcat2/xcat-core/issues/4652) bmcdiscover command will not able to find Boston node
+
+[Issue #4615](https://github.com/xcat2/xcat-core/issues/4615) Enhance output of rflash -c for ipmi controlled machines
+
+[Issue #4582](https://github.com/xcat2/xcat-core/issues/4582) Install loops forever, no easy way to trace install progress of diskful nodes
+
+[Issue #4629](https://github.com/xcat2/xcat-core/issues/4629) For sites that would like to forward to their own DNS servers, the site table includes the 'forwarders' attribute to allow for this. If the site internal DNS resolves RFC1918 addresses, xCAT dns doesn't work.
 
 ## Restrictions and Known Issues 
 
