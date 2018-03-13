@@ -10,27 +10,34 @@ We apologize for any inconvenience this may cause and will update a new target d
 
 #### Highlighted Functions
 
-* [xcat-inventory](https://github.com/xcat2/xcat-inventory)(Alpha): an inventory tool to manipulate configuration data in xCAT cluster, enable cluster Admin to:
-   * manage xCAT cluster configuration under source control
-   * define and create a xCAT cluster easily
-    
-* goconserver to provide remote access to system consoles
-  * [`makegocons -q` to list current console connection status](https://github.com/xcat2/xcat-core/pull/4796).
-  * [`makegocons -C|--cleanup` to remove entries for nodes whose definition have been removed](https://github.com/xcat2/xcat-core/pull/4870)
-  * [Move goconserver packages into `xcat-dep`](https://github.com/xcat2/xcat-core/issues/4683).
+* goconserver - A new console service to replace conserver
+ 
+  With this release, ``goconserver`` is packaged in xcat-dep and is installed as part. of xCAT install/update. The following table shows the corresponding commands between the two services: 
 
-* OpenBMC Python Support (Beta)
+  | purpose | goconserver | conserver | 
+  |---|---|---|
+  | start/stop service | service goconserver start/stop | service conserver start/stop | 
+  | create console files |makegocons | makeconservercf | 
+  | clean up invalid consoles | makegocons -C | makeconservercf -C | 
+  | list console connection status | makegocons -q | | 
+  
+  ``goconserver`` also allows for the ability to write console logs to TCP/UDP ports, configure this in ``/etc/goconserver/server.conf``.  
+
+* OpenBMC **Python** Framework (Beta) - Feedback is appreciated
 
     _Please treat this as Beta as we are still working out some of the framework issues_
  
-    An optional Python framework is available with this release of xCAT which improves the response time significantly for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution. 
+    An new Python-based framework is introduced with this release of xCAT which improves the response time significantly for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution.  
  
     See this [reference documentation](http://xcat-docs.readthedocs.io/en/latest/references/coral/cluster_mgmt/scalability/index.html) for supported more information.
 
+* New project: [xcat2/xcat-inventory](https://github.com/xcat2/xcat-inventory)(Alpha) - An inventory tool to manipulate xCAT configuration data
 
-* RHEL7.5
-  * 2018-03-12	RC
-  * 2018-04-03	GA
+   This tool enables cluster administrators to:
+
+   * manage xCAT cluster configuration under source control
+   * define and create an xCAT cluster more easily
+    
 
 ## xCAT Documentation
 
