@@ -19,17 +19,16 @@ We apologize for any inconvenience this may cause and will update a new target d
   * [`makegocons -C|--cleanup` to remove entries for nodes whose definition have been removed](https://github.com/xcat2/xcat-core/pull/4870)
   * [Move goconserver packages into `xcat-dep`](https://github.com/xcat2/xcat-core/issues/4683).
 
-* OpenBMC support: new prototype to call OpenBMC RESTful interface
-    * [rinv](https://github.com/xcat2/xcat-core/issues/4673),[rvitals](https://github.com/xcat2/xcat-core/issues/4680),[rbeacon](https://github.com/xcat2/xcat-core/issues/4646),[rsetboot](https://github.com/xcat2/xcat-core/issues/4681)
-* OpenBMC Support
+* OpenBMC Python Support (Beta)
 
-  * **Python Support**
-
-    An optional Python framework is available with this release of xCAT which improves the response time for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution. 
+    _Please treat this as Beta as we are still working out some of the framework issues_
  
-    See this [reference documentation](http://xcat-docs.readthedocs.io/en/latest/references/coral/cluster_mgmt/scalability/python/install/index.html) for supported commands and install instructions. 
+    An optional Python framework is available with this release of xCAT which improves the response time significantly for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution. 
+ 
+    See this [reference documentation](http://xcat-docs.readthedocs.io/en/latest/references/coral/cluster_mgmt/scalability/index.html) for supported more information.
 
-* RH7.5
+
+* RHEL7.5
   * 2018-03-12	RC
   * 2018-04-03	GA
 
@@ -92,7 +91,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues 
 
-[Issue #4922](https://github.com/xcat2/xcat-core/issues/4922) python framework concurrent issue
+[Issue #4936](https://github.com/xcat2/xcat-core/issues/4936) Python framework stops responding, commands reply empty response
 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
