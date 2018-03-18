@@ -44,7 +44,7 @@
 * Adding 'postbooting' status when deploy nodes, reference [node status enhancement document](https://github.com/xcat2/xcat-core/wiki/node-status-enhancement) for more information
 
 * For hardware discovery
-  * rebuild xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7)
+  * rebuild xCAT-genesis-base to include all drivers installed on the host for ppc64(Fedora 26) and x86_64(centos7) 
 
 ## xCAT Documentation
 
@@ -95,7 +95,11 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 [Issue #4735](https://github.com/xcat2/xcat-core/issues/4735) enhance Installing a New Kernel in the Diskless Image doc 
 
+[PR #4727](https://github.com/xcat2/xcat-core/pull/4527) Do not comment out rsyslog /var/log/messages on MN
+
 ## Restrictions and Known Issues 
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
+
+[PR #4727](https://github.com/xcat2/xcat-core/pull/4527) After you upgrade xCAT from former version, need to modify /etc/rsyslog.conf to make the logs to /var/log/messages again 
