@@ -1,5 +1,9 @@
 # The Designs of Test Cases
 
+## xCAT 2.14 Sprint2
+* [Test Design of xcat-inventory user case](Test-Design-of-xcat-inventory-user-case)
+* [Test Design of xcat-inventory export/import performance](Test-Design-of-xcat-inventory-export-import-performance)
+
 ## xCAT 2.14 Sprint1
 * [Test Design of rspconfig python version](Test-Design-of-rspconfig-python-version)
 * [Test Design of reventlog python version](Test-Design-of-revenlog-python-version)
