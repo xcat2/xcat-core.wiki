@@ -3,6 +3,8 @@
 ## xCAT 2.14 Sprint2
 * [Test Design of xcat-inventory user case](Test-Design-of-xcat-inventory-user-case)
 * [Test Design of xcat-inventory export/import performance](Test-Design-of-xcat-inventory-export-import-performance)
+* [Test plan of hardware control regression against any xcat build for coral](Test-Design-of-hardware-control-regression)
+* [Test plan of go-conserver regression against any xcat build for coral](Test-Design-of-goconserver-regression)
 
 ## xCAT 2.14 Sprint1
 * [Test Design of rspconfig python version](Test-Design-of-rspconfig-python-version)
