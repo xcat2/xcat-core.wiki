@@ -75,11 +75,11 @@ rsetboot_noderange_net
 rsetboot_node_invalidaction
 rsetboot_group_net
 ```
-3. Run following commands to start your test.
+4. Run following commands to start your test.
 ```
 [root@briggs01 testcase]# XCATTEST_CN=mid05tor12cn05 xcattest -b rsetboot.bundle
 ```
-4. Check the result under following directory
+5. Check the result under following directory
 ```
 [root@briggs01 result]# pwd
 /opt/xcat/share/xcat/tools/autotest/result
