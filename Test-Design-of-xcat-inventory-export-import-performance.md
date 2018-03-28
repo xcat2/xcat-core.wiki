@@ -4,7 +4,7 @@
 
 1. Install xCAT
 2. Install xcat-inventory
-3. Create multipl nodes
+3. Create multiple nodes
 4. Export configuration to *.yaml file, record time spent
 5. Delete all nodes
 6. Import configuration file, record time spent
@@ -15,8 +15,12 @@
 
 100/200/500/1000/2000/5000/10000
 
-* Nodes types:
+* Number of node attributes
 
-OpenBMC controlled PowerLE servers, IPMI controlled Power servers(commented out)
+10/20/50/80/100
 
-PowerKVM based VM nodes
+* Import mode
+
+  * Update mode
+
+  * Clean mode: xcat-inventory import -c|--clean
