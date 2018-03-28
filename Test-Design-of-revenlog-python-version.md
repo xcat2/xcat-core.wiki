@@ -70,7 +70,7 @@ reventlog_s_openbmc
 [root@briggs01 result]# pwd
 /opt/xcat/share/xcat/tools/autotest/result
 [root@briggs01 result]# vi failedcases.20180201192605
-
+```
 
 #### Manually cases 
 
