@@ -76,11 +76,12 @@ reventlog_s_openbmc
 
 
 The test cases is given according to the reventlog' help information for machines managed by openbmc. 
-
+```
 [root@briggs01 ~]# reventlog -h
 Usage: reventlog <noderange> [all [-s]|clear|<number of entries to retrieve> [-s]] [-V|--verbose]
        reventlog <noderange> [resolved={<id list>|LED}]
        reventlog [-h|--help|-v|--version]
+```
 
 ##### Some cases list
 
