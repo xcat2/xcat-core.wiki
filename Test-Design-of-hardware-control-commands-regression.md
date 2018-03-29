@@ -7,6 +7,7 @@ This document provides an overview of test of hardware control commands that is 
 The test is against xCAT version 2.14. The build of xCAT will be picked up from the xcat.org 
 
 This test plan includes following test commands. These commands except for rflash should be tested in python version. rflash should be tested in perl.
+```
 1.rpower
 2.rflash
 3.rbeacon
@@ -15,8 +16,9 @@ This test plan includes following test commands. These commands except for rflas
 6.rvitals
 7.rspconfig
 8.reventlog
-
+```
 Based on above commands. The test plans are following links.
+```
 1. rpower
 https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rpower-python-version
 2. rflash
@@ -33,7 +35,7 @@ https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rvitals-python-version
 https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rspconfig-python-version
 8.reventlog
 https://github.com/xcat2/xcat-core/wiki/Test-Design-of-revenlog-python-version
-
+```
 
 
 
