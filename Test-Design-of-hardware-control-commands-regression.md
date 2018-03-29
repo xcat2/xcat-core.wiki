@@ -19,23 +19,28 @@ This test plan includes following test commands. These commands except for rflas
 ```
 Based on above commands. The test plans are following links.
 
-1. rpower
+###1. rpower
 [Test Design of rpower python version](Test-Design-of-rpower-python-version)
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rpower-python-version
-2. rflash
+
+###2. rflash
 [Test Design of rflash python version](Test-Design-of-rflash-python-version) 
-3. rbeacon
+
+###3. rbeacon
 [Test Design of rbeacon](Test-Design-of-rbeacon-python-version)
-4.rsetboot
+
+###4.rsetboot
 [Test Design of rsetboot](Test-Design-of-rsetboot-python-version)
-5. rinv
+
+###5. rinv
 [Test Design of rinv](Test-Design-of-rinv-python-version)
-6.rvitals
+
+###6.rvitals
 [Test Design of rvitals](Test-Design-of-rvitals-python-version)
-7.rspconfig
+
+###7.rspconfig
 [Test Design of rspconfig](Test-Design-of-rspconfig-python-version)
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rspconfig-python-version
-8.reventlog
+
+###8.reventlog
 [Test Design of reventlog](Test-Design-of-reventlog-python-version)
 
 
