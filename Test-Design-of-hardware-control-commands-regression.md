@@ -20,6 +20,9 @@ This test plan includes following test commands. These commands except for rflas
 Based on above commands. The test plans are following links.
 
 ### rpower
+```
+Total cases number: 10. Automation cases: 10, manual cases:0
+```
 [Test Design of rpower python version](Test-Design-of-rpower-python-version)
 
 ### rflash
