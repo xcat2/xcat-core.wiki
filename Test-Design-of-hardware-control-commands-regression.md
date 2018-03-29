@@ -19,28 +19,28 @@ This test plan includes following test commands. These commands except for rflas
 ```
 Based on above commands. The test plans are following links.
 
-###1. rpower
+### rpower
 [Test Design of rpower python version](Test-Design-of-rpower-python-version)
 
-###2. rflash
+### rflash
 [Test Design of rflash python version](Test-Design-of-rflash-python-version) 
 
-###3. rbeacon
+### rbeacon
 [Test Design of rbeacon](Test-Design-of-rbeacon-python-version)
 
-###4.rsetboot
+### rsetboot
 [Test Design of rsetboot](Test-Design-of-rsetboot-python-version)
 
-###5. rinv
+### rinv
 [Test Design of rinv](Test-Design-of-rinv-python-version)
 
-###6.rvitals
+### rvitals
 [Test Design of rvitals](Test-Design-of-rvitals-python-version)
 
-###7.rspconfig
+### rspconfig
 [Test Design of rspconfig](Test-Design-of-rspconfig-python-version)
 
-###8.reventlog
+### reventlog
 [Test Design of reventlog](Test-Design-of-reventlog-python-version)
 
 
