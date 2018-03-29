@@ -29,12 +29,14 @@ The test is against xCAT version 2.14. The build of xCAT will be picked up from 
  * new OpenBMC python version rpm installation steps:
 
    Please refer to following link to install python dependency.
+   ```
    http://xcat-docs.readthedocs.io/en/latest/references/coral/cluster_mgmt/scalability/python/install/rpm.html
+   ```
 
-   * enable OpenBMC python version:
-     ```
-     export XCAT_OPENBMC_PYTHON=YES
-     ```
+ * enable OpenBMC python version:
+   ```
+   export XCAT_OPENBMC_PYTHON=YES
+   ```
 ### Test cases
 
 #### Automation cases
