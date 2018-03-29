@@ -33,8 +33,6 @@ Test if the console can work normally with the console of the following machine 
  | IBM System x | IPMI | x86-64 |
  | IBM PowerVM LPAR | HMC | ppc64 |
 
-
-
 ### Scenario 3 - Recovery
 
 Verify the console can continue work in the following conditions.
@@ -62,19 +60,20 @@ Verify the console can continue work in the following conditions.
 
 ## Bug Verification
 
-Verify if the following bugs were fixed.
+Verify if the following bugs were fixed in the Release Candidate build.
 
  * [Need RETRY in `congo` session, if something went wrong and disconnected the ssh session](https://github.com/xcat2/goconserver/issues/1)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
- * [](https://github.com/xcat2/goconserver/issues/)
+ * [Escape sequence is sent to the remote side, which should be avoid](https://github.com/xcat2/goconserver/issues/2)
+ * [Send SIGSTOP and then SIGCONT to `congo` cause it crash](https://github.com/xcat2/goconserver/issues/3)
+ * [After /var file system filled up, `congo console` stop working](https://github.com/xcat2/goconserver/issues/8)
+ * [Consider log rotate](https://github.com/xcat2/goconserver/issues/11)
+ * [When console is not created, the error message doesn't help user](https://github.com/xcat2/goconserver/issues/13)
+ * [Output plugins](https://github.com/xcat2/goconserver/issues/14)
+ * [File output timestamps are output before their content](https://github.com/xcat2/goconserver/issues/17)
+ * [TCP output contains carriage returns at the end of message](https://github.com/xcat2/goconserver/issues/18)
+ * [LineLogger NewLineBuf timestamp format](https://github.com/xcat2/goconserver/issues/19)
+ * [RPM upgrade overwrites server.conf](https://github.com/xcat2/goconserver/issues/20)
+
 # Reference
 
 1. [Test Design of `goconserver` Support](https://github.com/xcat2/xcat-core/wiki/Test-Design-of-%60goconserver%60-Support)
