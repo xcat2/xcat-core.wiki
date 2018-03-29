@@ -86,8 +86,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
-| IBM Power System AC922    |   [RHEL 7.4 for Power Little Endian (POWER9)](https://www.redhat.com/en/blog/red-hat-launches-support-latest-ibm-hardware-red-hat-enterprise-linux) |
-| IBM Power S822LC for HPC    |   RHEL 7.4             |  
+| IBM Power System AC922    |   [RHEL 7.5 for Power Little Endian (POWER9)](https://www.redhat.com/en/blog/red-hat-launches-support-latest-ibm-hardware-red-hat-enterprise-linux) |
+| IBM Power S822LC for HPC    |   RHEL 7.5             |  
 | IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
 | IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
