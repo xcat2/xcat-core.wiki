@@ -35,6 +35,13 @@ Test if the console can work normally with the console of the following machine 
 
 ### Scenario 3 - Recovery
 
+Verify the console can continue work in the following conditions.
+
+ * Restart a compute node
+ * Restart the OpenBMC on a OpenPOWER machine with OpenBMC
+ * Restart the BMC on a OpenPOWER machine with IPMI
+ * Disconnect the network between the console server and the OpenBMC/BMC
+
 ### Scenario 4 - Log Redirection
 
  * Redirect console log of compute nodes to remote `rsyslogd`, which is listen on UDP 514 port.
