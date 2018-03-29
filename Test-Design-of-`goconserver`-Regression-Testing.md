@@ -33,6 +33,8 @@ Test if the console can work normally with the console of the following machine 
  | IBM System x | IPMI | x86-64 |
  | IBM PowerVM LPAR | HMC | ppc64 |
 
+
+
 ### Scenario 3 - Recovery
 
 Verify the console can continue work in the following conditions.
@@ -56,8 +58,23 @@ Verify the console can continue work in the following conditions.
  * Verify the man page.
  * Verify the documentations on [Read the Docs](http://xcat-docs.readthedocs.io/en/2.14/).
 
+*In scenario 2 through 99, `goconserver` will be tested and run on a RHEL 7.5 ppc64le environment.*
+
 ## Bug Verification
 
+Verify if the following bugs were fixed.
+
+ * [Need RETRY in `congo` session, if something went wrong and disconnected the ssh session](https://github.com/xcat2/goconserver/issues/1)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
+ * [](https://github.com/xcat2/goconserver/issues/)
 # Reference
 
 1. [Test Design of `goconserver` Support](https://github.com/xcat2/xcat-core/wiki/Test-Design-of-%60goconserver%60-Support)
