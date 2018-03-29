@@ -47,11 +47,11 @@ Verify the console can continue work in the following conditions.
  * Redirect console log of compute nodes to remote `rsyslogd`, which is listen on UDP 514 port.
  * Redirect console log of compute nodes to remote `rsyslogd`, which is listen on TCP 514 port.
 
-### Scenario 5 Hierarchy Support
+### Scenario 5 - Hierarchy Support
 
  * Use `goconserver` with xCAT service node involved.
 
-### Scenario 99 Documentation
+### Scenario 99 - Documentation
 
  * Verify the man page.
  * Verify the documentations on [Read the Docs](http://xcat-docs.readthedocs.io/en/2.14/).
