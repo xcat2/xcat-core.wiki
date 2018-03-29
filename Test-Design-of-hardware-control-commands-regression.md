@@ -18,24 +18,26 @@ This test plan includes following test commands. These commands except for rflas
 8.reventlog
 ```
 Based on above commands. The test plans are following links.
-```
+
 1. rpower
+[Test Design of rpower python version](Test-Design-of-rpower-python-version)
 https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rpower-python-version
 2. rflash
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rflash-python-version
+[Test Design of rflash python version](Test-Design-of-rflash-python-version) 
 3. rbeacon
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rbeacon-python-version
+[Test Design of rbeacon](Test-Design-of-rbeacon-python-version)
 4.rsetboot
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rsetboot-python-version
+[Test Design of rsetboot](Test-Design-of-rsetboot-python-version)
 5. rinv
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rinv-python-version
+[Test Design of rinv](Test-Design-of-rinv-python-version)
 6.rvitals
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rvitals-python-version
+[Test Design of rvitals](Test-Design-of-rvitals-python-version)
 7.rspconfig
+[Test Design of rspconfig](Test-Design-of-rspconfig-python-version)
 https://github.com/xcat2/xcat-core/wiki/Test-Design-of-rspconfig-python-version
 8.reventlog
-https://github.com/xcat2/xcat-core/wiki/Test-Design-of-revenlog-python-version
-```
+[Test Design of reventlog](Test-Design-of-reventlog-python-version)
+
 
 
 
