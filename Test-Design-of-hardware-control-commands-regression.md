@@ -26,6 +26,9 @@ Total cases number: 10. Automation cases: 10, manual cases:0
 [Test Design of rpower python version](Test-Design-of-rpower-python-version)
 
 ### rflash
+```
+Total cases number:   Automation cases: 32 , Manual cases: 
+```
 [Test Design of rflash python version](Test-Design-of-rflash-python-version) 
 
 ### rbeacon
