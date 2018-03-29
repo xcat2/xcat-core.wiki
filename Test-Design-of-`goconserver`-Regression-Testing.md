@@ -1,13 +1,35 @@
 # Introduction
 
-A new console server facility, `goconserver` was introduced in xCAT for quite a time. This `goconserver` is intend to replace the existing console server, `conserver` used as a part of xCAT for decade. This test design is intend to provide a plan for the regression testing against `goconserver` in xCAT 2.14 release. Since xCAT version 2.14 will be a important release for the near future.
-
+A new console server facility, `goconserver` was introduced in xCAT for quite a time. This `goconserver` is intend to replace the existing console server, `conserver` used as a part of xCAT for decade. This test design is intend to provide a plan for the regression testing against `goconserver` in xCAT 2.14 release. Since xCAT version 2.14 will be an important release in the near future.
 
 # Test Strategy
 
-## Function Verification Test
+## Verify the Basic Function
 
-### Scenario 1 - Normal console functionality
+### Scenario 1 - Installation
+
+Test package installation on the following Linux distro and architecture combination.
+
+ * Fresh installation
+ * Upgrade `goconserver` package from previous version, say 2.1.0. Verify if the existing configuration can be preserved.
+
+ | Linux Distro | Architecture |
+ |--|--|
+ | RHEL 7.5 | x86-64 |
+ | RHEL 7.5 | ppc64le |
+ | RHEL 7.5 ALT | ppc64le |
+ | Ubuntu 16.04 | x86-64 |
+ | Ubuntu 16.04 | ppc64le |
+
+### Scenario 2 - Normal Console Functionality
+
+ | Machine Type | Console Type | Architecture |
+ |--|--|--|
+ | IBM OpenPOWER | OpenBMC | ppc64le |
+ | IBM OpenPOWER | IPMI | ppc64le |
+ | IBM OpenPOWER | KVM | ppc64le |
+ | IBM System x | IPMI | x86-64 |
+ | IBM PowerVM LPAR | HMC | ppc64 |
 
 # Reference
 
