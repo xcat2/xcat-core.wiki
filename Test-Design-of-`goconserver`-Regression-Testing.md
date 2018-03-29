@@ -4,11 +4,11 @@ A new console server facility, `goconserver` was introduced in xCAT for quite a 
 
 # Test Strategy
 
-## Verify the Basic Function
+## Basic Function Verification
 
 ### Scenario 1 - Installation
 
-Test package installation on the following Linux distro and architecture combination.
+Test package installation on the following Linux distro, and architecture combinations.
 
  * Fresh installation
  * Upgrade `goconserver` package from previous version, say 2.1.0. Verify if the existing configuration can be preserved.
@@ -23,6 +23,8 @@ Test package installation on the following Linux distro and architecture combina
 
 ### Scenario 2 - Normal Console Functionality
 
+Test if the console can work normally with the console of the following machine type, console, and architecture combinations.
+
  | Machine Type | Console Type | Architecture |
  |--|--|--|
  | IBM OpenPOWER | OpenBMC | ppc64le |
@@ -30,6 +32,24 @@ Test package installation on the following Linux distro and architecture combina
  | IBM OpenPOWER | KVM | ppc64le |
  | IBM System x | IPMI | x86-64 |
  | IBM PowerVM LPAR | HMC | ppc64 |
+
+### Scenario 3 - Recovery
+
+### Scenario 4 - Log Redirection
+
+ * Redirect console log of compute nodes to remote `rsyslogd`, which is listen on UDP 514 port.
+ * Redirect console log of compute nodes to remote `rsyslogd`, which is listen on TCP 514 port.
+
+### Scenario 5 Hierarchy Support
+
+ * Use `goconserver` with xCAT service node involved.
+
+### Scenario 99 Documentation
+
+ * Verify the man page.
+ * Verify the documentations on [Read the Docs](http://xcat-docs.readthedocs.io/en/2.14/).
+
+## Bug Verification
 
 # Reference
 
