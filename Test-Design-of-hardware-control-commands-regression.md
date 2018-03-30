@@ -63,7 +63,7 @@ Total cases number:70   Automation cases: 25 , Manual cases: 45
 
 ### reventlog
 ```
-Total cases number:   Automation cases: 5 , Manual cases: 14
+Total cases number: 19  Automation cases: 5 , Manual cases: 14
 ```
 [Test Design of reventlog](Test-Design-of-reventlog-python-version)
 
