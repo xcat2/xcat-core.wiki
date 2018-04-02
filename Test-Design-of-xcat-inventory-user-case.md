@@ -49,3 +49,6 @@ passwd
 networks
 nics
 ...
+
+
+Test result is recored in https://github.com/xcat2/xcat2-task-management/issues/28.
