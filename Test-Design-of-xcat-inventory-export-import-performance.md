@@ -24,3 +24,6 @@
   * Update mode
 
   * Clean mode: xcat-inventory import -c|--clean
+
+
+Test result is recorded in https://github.com/xcat2/xcat2-task-management/issues/29.
