@@ -39,7 +39,7 @@ Total cases number:10   Automation cases: 0 , Manual cases: 10
 
 ### rsetboot
 ```
-Total cases number:11   Automation cases: 11 , Manual cases: 10
+Total cases number:11   Automation cases: 11 , Manual cases: 0
 ```
 [Test Design of rsetboot](Test-Design-of-rsetboot-python-version)
 
