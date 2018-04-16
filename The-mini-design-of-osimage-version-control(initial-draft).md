@@ -36,17 +36,17 @@
   schema_version: '2.0'
 ```
 •	the files inferred in the osimage definition:
-o	pkglist(if customized)
-o	otherpkglist(if customized)
-o	postscripts(if customized)
-o	postbootscripts(if customized) 
-o	diskpartitionspec
-o	filestosync
-o	template(if customized)
-o	exlist(if customized)
-o	postinstall(if customized)
-o	initrd and compressed rootimg(not by default)
-o	the information about the repo under pkgdir and otherpkgdir directories
+* 	pkglist(if customized)
+* 	otherpkglist(if customized)
+* 	postscripts(if customized)
+* 	postbootscripts(if customized) 
+* 	diskpartitionspec
+* 	filestosync
+* 	template(if customized)
+* 	exlist(if customized)
+* 	postinstall(if customized)
+* 	initrd and compressed rootimg(not by default)
+* 	the information about the repo under pkgdir and otherpkgdir directories
 
 ### 2.	the directory hierarchy of osimage entity
 the related path of the files under the osimage directory follows the relative path in the osimage definition under “/”, the directory hierarchy of the osimage “rhels7.4-ppc64le-netboot-compute” is:
