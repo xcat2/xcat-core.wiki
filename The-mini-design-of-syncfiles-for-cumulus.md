@@ -61,5 +61,5 @@
 4. refine the code logic in `startsyncfiles.awk` , add an option `-r` to select the `scp` or `rsync`, the compute node can select the `scp/rsync` according to the existence of the 2 executables
 
     ```
-    #xcat command: syncfiles -r   /usr/bin/scp
+    # syncfiles -r usr/bin/scp
     ```
