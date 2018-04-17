@@ -32,7 +32,7 @@ Object name: cumulus3.5.2-armel
     osarch=armel
     osvers=Cumulus Linux 3.5.2
     pkgdir=/install/osimages/cumulus-3.5.2-armel/
-    provmethod=/install/osimages/cumulus-3.5.2-armel/cumulus-linux-3.5.2-bcm-armel.bin
+    provmethod=/install/osimages/cumulus-3.5.2-armel/cumulus-linux-3.5.2-bcm-armel.bin #<<<<<full path to binary to keep backward compatibility
     synclists=/tmp/compute.synclist #<<<<<<<synclist specified here>>>>>>>>>>>>
     postscripts=xxxx
     postbootscripts=xxxx
