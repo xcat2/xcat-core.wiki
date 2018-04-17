@@ -1,6 +1,6 @@
 1. the generation of cumulus osimage
    `copycds /iso/cumulus-3.5.2-armel/cumulus-linux-3.5.2-bcm-armel.bin`
-   determine the `file ./cumulus-linux-3.5.2-bcm-armel.bin`, if the output is `data`, it will perform the following 2 steps:
+   determine the `file ./cumulus-linux-3.5.2-bcm-armel.bin`, if the output is `data`, it will perform the following 3 steps:
 
   (1) run “cumulus-linux-3.5.2-bcm-armel.bin” and get the binary information and generate the osimage name
 ```
