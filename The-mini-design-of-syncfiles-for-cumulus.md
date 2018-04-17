@@ -2,7 +2,7 @@
    `copycds /iso/cumulus-3.5.2-armel/cumulus-linux-3.5.2-bcm-armel.bin`
    determine the `file ./cumulus-linux-3.5.2-bcm-armel.bin`, if the output is `data`, it will perform the following 2 steps:
 
-  (1) run “cumulus-linux-3.5.2-bcm-armel.bin” and get the binary information
+  (1) run “cumulus-linux-3.5.2-bcm-armel.bin” and get the binary information and generate the osimage name
 ```
 # ./cumulus-linux-3.5.2-bcm-armel.bin
 Verifying image checksum ...OK.
@@ -22,7 +22,9 @@ Min-Ram-Size: 536870912
 mkimage-version: cl3u13
 ```
 
-   (2) create the the following osimage definition
+   (2) copy the binary to the `/install/osimages/cumulus-3.5.2-armel/`
+
+   (3) create the the following osimage definition
 ```
 [root@c910f03c05k21 cumulus_mlx]# lsdef -t osimage -o cumulus3.5.2-armel
 Object name: cumulus3.5.2-armel
@@ -57,4 +59,3 @@ Object name: mid05tor12
 ```
 #xcat command: syncfiles -r   /usr/bin/scp
 ```
-
