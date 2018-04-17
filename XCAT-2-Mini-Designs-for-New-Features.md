@@ -23,7 +23,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.14 Mini-Designs
-  * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song)
+  * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song/Bin Xu)
 
 ## xCAT 2.13 Mini-Designs
   * [OpenBMC Python Framework](openbmc-python) (Bin Xu/Cheng Long)
