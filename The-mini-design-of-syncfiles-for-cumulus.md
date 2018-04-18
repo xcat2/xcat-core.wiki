@@ -22,7 +22,7 @@
       mkimage-version: cl3u13
       ```
 
-      b. copy the binary to the `/install/osimages/cumulus-3.5.2-armel/`
+      b. copy the binary to the `/install/cumulus3.5.2/cumulus-3.5.2-armel/`
 
       c. create the the following osimage definition, the `provmethod` attribute should be the full path to the installation binary for backward compatibility 
 
@@ -31,9 +31,8 @@
       Object name: cumulus3.5.2-armel
           imagetype=onie
           osarch=armel
-          osvers=Cumulus Linux 3.5.2
-          pkgdir=/install/osimages/cumulus-3.5.2-armel/
-          provmethod=/install/osimages/cumulus-3.5.2-armel/cumulus-linux-3.5.2-bcm-armel.bin #<<<<<full path to binary to keep backward compatibility
+          osvers=cumulus3.5.2
+          pkgdir=/install/cumulus3.5.2/armel/ #<<< might be a comma separated list, the 1st should be the dir holding the bin file
           synclists=/tmp/compute.synclist #<<<<<<<synclist specified here>>>>>>>>>>>>
           postscripts=xxxx
           postbootscripts=xxxx
@@ -50,6 +49,10 @@
         mgt=switch
         netboot=onie
     ```
+    `nodeset` performs the following operations:
+    (1) find the "*.bin" file under the first entry in osimage.pkgdir, then copy the "*.bin" to `/install/osimages/cumulus3.5.2-armel` 
+    (2)assign the node.provmethod of to the full path of the bin file under `/install/osimages/cumulus3.5.2-armel` 
+    (3)run "makedhcp -a <node>"
 
 3. add an option `-r [the full path to scp or rsync]`  for `updatenode` to select scp/rsync, refine the code logic in `updatenode` and `xdcp` to enable this
 
