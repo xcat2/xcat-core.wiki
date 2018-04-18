@@ -51,7 +51,7 @@
     ```
     `nodeset` performs the following operations:
 
-    (1) find the "\*.bin" file under the first entry in osimage.pkgdir, then copy the "*.bin" to `/install/osimages/cumulus3.5.2-armel` 
+    (1) find the "\*.bin" file under the first entry in osimage.pkgdir, then copy the "\*.bin" to `/install/osimages/cumulus3.5.2-armel` 
 
     (2)assign the node.provmethod of to the full path of the bin file under `/install/osimages/cumulus3.5.2-armel` 
 
