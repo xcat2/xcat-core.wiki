@@ -59,11 +59,18 @@
          ```
 
 * For hardware discovery
-  * [move xCAT-genesis-base-ppc64 from Fedora26 to Centos7.4 ppc64le?](https://github.com/xcat2/xcat-core/issues/3196)
+
+  For user who build xCAT-genesis-base-ppc64 with xCAT-genesis-builder get from https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/:
+    * To use latest xCAT-genesis-base-ppc64 package shipped by xCAT, use the command below to uninstall original package before update xCAT:
+      ```
+      rpm -e xCAT-genesis-base-ppc64-xxx.noarch --nodeps
+      ```
+    * To build a newer version of xCAT-genesis-base-ppc64, download xCAT-genesis-builder-2.13.11-snap201803200001.noarch.rpm from https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/, then rebuild and install it. 
+
+
+  **The main updating is including 'libnss_dns' into xCAT-genesis-base for hostname resolution.**
 
 * RH7.5
-  * 2018-03-12	RC
-  * 2018-04-03	GA
 
 ## xCAT Documentation
 
