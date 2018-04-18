@@ -50,8 +50,11 @@
         netboot=onie
     ```
     `nodeset` performs the following operations:
+
     (1) find the "*.bin" file under the first entry in osimage.pkgdir, then copy the "*.bin" to `/install/osimages/cumulus3.5.2-armel` 
+
     (2)assign the node.provmethod of to the full path of the bin file under `/install/osimages/cumulus3.5.2-armel` 
+
     (3)run "makedhcp -a <node>"
 
 3. add an option `-r [the full path to scp or rsync]`  for `updatenode` to select scp/rsync, refine the code logic in `updatenode` and `xdcp` to enable this
