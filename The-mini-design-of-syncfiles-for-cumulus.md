@@ -29,7 +29,7 @@
       ```
       [root@c910f03c05k21 cumulus_mlx]# lsdef -t osimage -o cumulus3.5.2-armel
       Object name: cumulus3.5.2-armel
-          imagetype=onie
+          imagetype=linux
           osarch=armel
           osvers=cumulus3.5.2
           pkgdir=/install/cumulus3.5.2/armel/ #<<< might be a comma separated list, the 1st should be the dir holding the bin file
