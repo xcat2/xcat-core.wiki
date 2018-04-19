@@ -32,7 +32,7 @@
           imagetype=linux
           osarch=armel
           osvers=cumulus3.5.2
-          pkgdir=/install/cumulus3.5.2/armel/ #<<< might be a comma separated list, the 1st should be the dir holding the bin file
+          pkgdir=/install/cumulus3.5.2/armel/cumulus-linux-3.5.2-bcm-armel.bin  #<<< might be a comma separated list, the 1st should be the full path to the bin file
           synclists=/tmp/compute.synclist #<<<<<<<synclist specified here>>>>>>>>>>>>
           postscripts=xxxx
           postbootscripts=xxxx
