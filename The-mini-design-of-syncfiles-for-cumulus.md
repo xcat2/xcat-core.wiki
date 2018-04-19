@@ -24,7 +24,7 @@
 
       b. copy the binary to the `/install/cumulus3.5.2/cumulus-3.5.2-armel/`
 
-      c. create the the following osimage definition, the `provmethod` attribute should be the full path to the installation binary for backward compatibility 
+      c. create the the following osimage definition
 
       ```
       [root@c910f03c05k21 cumulus_mlx]# lsdef -t osimage -o cumulus3.5.2-armel
