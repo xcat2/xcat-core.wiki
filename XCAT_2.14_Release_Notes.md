@@ -1,5 +1,3 @@
-# 2.14 Pre Release Notes (GA Target: 4/20/18)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
