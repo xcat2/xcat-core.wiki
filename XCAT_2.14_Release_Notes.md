@@ -24,7 +24,7 @@
 
   **The main updating is including 'libnss_dns' into xCAT-genesis-base for hostname resolution.**
 
-* [xcat2/xcat-inventory](https://github.com/xcat2/xcat-inventory) - An inventory tool to manipulate xCAT configuration data
+* [xcat2/xcat-inventory](https://github.com/xcat2/xcat-inventory) - An inventory tool to manipulate xCAT configuration data, See this [reference documentation](http://xcat-docs.readthedocs.io/en/2.14.0/advanced/xcat-inventory/index.html) for more information.
 
    This tool enables cluster administrators to:
 
