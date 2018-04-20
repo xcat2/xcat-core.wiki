@@ -6,13 +6,6 @@
 
 #### Highlighted Functions
 
-* [xCAT configuration data export or import for version control](https://github.com/xcat2/xcat-core/issues/4201)(Alpha)
-  
-
-* OpenBMC support: new prototype to call OpenBMC RESTful interface
-    * [rspconfig basics][rspconfig set bmc ip](https://github.com/xcat2/xcat-core/pull/4884)
-    * [reventlog clear/ resolved](https://github.com/xcat2/xcat-core/pull/4877)
-
 * OpenBMC **Python** Framework - Feedback is appreciated
 
     An new Python-based framework is introduced with this release of xCAT which improves the response time significantly for xCAT commands issued against OpenBMC REST API.  This framework has dependencies on Python libraries that may not be available from the OS distribution.  
@@ -31,7 +24,12 @@
 
   **The main updating is including 'libnss_dns' into xCAT-genesis-base for hostname resolution.**
 
-* RH7.5
+* [xcat2/xcat-inventory](https://github.com/xcat2/xcat-inventory) - An inventory tool to manipulate xCAT configuration data
+
+   This tool enables cluster administrators to:
+
+   * manage xCAT cluster configuration under source control
+   * define and create an xCAT cluster more easily
 
 ## xCAT Documentation
 
