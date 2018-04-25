@@ -24,24 +24,26 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
       * configure networks object
       * configure route object
       * configure policy object
+      * import node object
+      * import osimage object
 
    3. switch Database (Mysql or Postgresql) ------(Not Done) 
 
    4. OS image management ------(partially Done, osimage template is not ready in xcat-inventory )
-      * generate basic osimage definition ----- extract and define osimage
+      * generate basic osimage definition
       * customize osimage with other application -------mellanox and cuda etc
    
-   5. Define xCAT nodes using xcat-inventory templates ------(Not Done)
-      * compute nodes ------(#task55)
-      * service nodes ------(service node template is not ready in xcat-inventory)
+   5. xCAT nodes management ------(Not Done)
+      * node.list
+      * node.delete
+      * node.update
 
    6. xCAT network service management ------(Not Done)
       * DNS
       * DHCP
 
-   7. OS provision ------(partially Done)
-      * diskfull provision (rinstall)
-      * diskless provision (genimage,packimage,rinstall)
+   7. invoke OS provision ------(Not Done)
+      * rinstall/nodeset/rsetboot/rpower to invoke OS provision
 
 # The structure of the playbooks design
 
@@ -58,7 +60,7 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
       ansible-playbook -i hosts osimage.yaml
       ```
       * `install_xcat.yaml` is to install xCAT on MN
-      * `configure_xcat.yaml` is to configure xCAT MN
+      * `configure_xcat.yaml` is to configure xCAT MN, using `xcat-inventory`
       * `osimage.yaml` is to generate osimage
       * `provison.yaml` is to configure DNS/DHCP, rinstall the nodes 
       * `xcat_inventory_template.yaml` is customized xcat-inventory template yaml file, it contains site,network,route,passwd and node object.
@@ -69,10 +71,12 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
       * the xcat directory contains xcat function playbook. 
          * `install.xcat` is to install xCAT using go-xcat.
          * `configure.xcat` is to configure xCAT MN using xcat-inventory templates
+         * `nodes` is to manage node object:
+           * `node.list|update|delete` is list|update|delete node definition using xcat-inventory
          * `osimage` is to manage osimage object: 
            * `copycds` is to generate basic osimage definition
            * `genimage` is to genimage and packimage diskless osimage
-           * `osimage.list` is list osimage definition
+           * `osimage.list|update|delete` is list|update|delete osimage definition using xcat-inventory
            * `software` is to customize osimage with other application
          * `provision` is to use `rinstall` or `nodeset,rsetboot,rpower` to invoke OS provision 
 ```
@@ -105,12 +109,15 @@ xcat-automation
         │   ├── DHCP
         │   └── DNS
         ├── nodes
-        │   ├── compute.nodes
-        │   └── service.nodes
+        │   ├── node.list
+        │   ├── node.update       
+        │   └── node.delete
         ├── osimage
         │   ├── copycds
         │   ├── genimage
         │   ├── osimage.list
+        │   ├── osimage.update
+        │   ├── osimage.delete
         │   └── software
         │       ├── mellanox.ofed
         │       └── nvidia.cuda
