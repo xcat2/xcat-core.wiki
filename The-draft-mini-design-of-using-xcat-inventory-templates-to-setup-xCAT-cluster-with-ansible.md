@@ -50,7 +50,7 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
 
    The playbook is named `xcat-automation`, its structure is at the end of this part. Here is the explanation of the structure.
 
-   1. `xcat-automation` is the playbooks top directory name. It contains `hosts`, 6 yaml files and 3 directories (`group_vars`, `host_vars` and `roles`).
+   1. `xcat-automation` is the playbooks top directory name. It contains `hosts`, 7 yaml files and 3 directories (`group_vars`, `host_vars` and `roles`).
    2. `hosts` is inventory file for production servers.
    3. `fast_cluster.yaml` is the main playbook, it runs the whole cluster setup process:
       ```
@@ -65,6 +65,7 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
       * `osimage.yaml` is to generate osimage
       * `provison.yaml` is to configure DNS/DHCP, rinstall the nodes 
       * `xcat_inventory_template.yaml` is customized xcat-inventory template yaml file, it contains site,network,route,passwd and node object.
+      * `switch_db.yaml` is to switch database to mysql or postgresql
    4. `group_vars` directory stores variables for particular groups
    5. `host_vars` directory stores variables for particular systems
    6. `roles` directory contains common and xcat directories. 
