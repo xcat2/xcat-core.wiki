@@ -10,7 +10,7 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
 
    3. download xcat-inventory cluster templates to `xcat-automation` directory on host1, name it as `xcat_inventory_template.yaml`. 
 
-   4. manually customize the object in the `xcat_inventory_template.yaml`, including site object, network object, passwd object and node object.
+   4. manually customize the object in the `xcat_inventory_template.yaml`, including site object, network object, passwd object, node object and osimage object.
 
    5. run `ansible-playbook` command using main playbook under xcat-automation diretory to setup xCAT cluster, for example `ansible-playbook -i hosts fast_cluster.yaml`. After the command is finished, xCAT cluster is ready on host2.
 
