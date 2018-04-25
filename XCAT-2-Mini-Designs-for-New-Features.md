@@ -24,6 +24,7 @@ Table of Contents
 
 ## xCAT 2.14 Mini-Designs
   * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song/Bin Xu)
+  * [using xcat-inventory templates to setup a xcat cluster with ansible) (Bai yuan/Victor)
 
 ## xCAT 2.13 Mini-Designs
   * [OpenBMC Python Framework](openbmc-python) (Bin Xu/Cheng Long)
