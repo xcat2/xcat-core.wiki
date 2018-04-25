@@ -32,6 +32,7 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
    4. OS image management ------(partially Done, osimage template is not ready in xcat-inventory )
       * generate basic osimage definition
       * customize osimage with other application -------mellanox and cuda etc
+      * osimage list|update|delete using xcat-inventory
    
    5. xCAT nodes management ------(Not Done)
       * node.list
