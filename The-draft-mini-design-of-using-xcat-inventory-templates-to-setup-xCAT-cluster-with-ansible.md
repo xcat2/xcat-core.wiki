@@ -79,6 +79,7 @@ As a xCAT user, I have 2 hosts named host1 and host2. I want to install ansible 
            * `genimage` is to genimage and packimage diskless osimage
            * `osimage.list|update|delete` is list|update|delete osimage definition using xcat-inventory
            * `software` is to customize osimage with other application
+         * `database` is to switch db ( mysql, postgresql)
          * `provision` is to use `rinstall` or `nodeset,rsetboot,rpower` to invoke OS provision 
 ```
 xcat-automation
@@ -122,5 +123,8 @@ xcat-automation
         │   └── software
         │       ├── mellanox.ofed
         │       └── nvidia.cuda
+        ├── database
+        │       ├── mysql
+        │       └── postgresql
         └── provision
 ```
