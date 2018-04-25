@@ -90,6 +90,7 @@ xcat-automation
 ├── configure_xcat.yaml
 ├── osimage.yaml
 ├── provision.yaml
+├── switch_db.yaml
 ├── xcat_inventory_template.yaml
 │ 
 ├── group_vars
