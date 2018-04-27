@@ -4,7 +4,7 @@ As a xCAT user, I can setup xCAT testing/production cluster rapidly with ansible
 ## The summary of the user case:
 
 As a xCAT user, I have ansible node host1, xCAT automation playbook and xcat-inventory data in github. I want to use ansible to setup host2 as xCAT MN cluster rapidly. (host1 and host2 can be the same host)
-My steps:
+   The steps:
    1. Make sure ssh password-less between host1 and host2. 
    2. git checkout xCAT ansible playbook `xcat-automation` on host1, run `ansible-playbook` command using main playbook under xcat-automation diretory to setup and configure xCAT cluster on host2. After the command is finished, xCAT cluster is ready on host2.
 
