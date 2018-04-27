@@ -10,13 +10,15 @@
   * [the user case:](https://github.com/xcat2/xcat2-task-management/issues/50)
   * the design and implementation
 
-* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)
-
 * [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
 
 * xcatprobe enhancement:
   * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
   * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
+
+* [etcd investigate and integrate with gocons](https://github.com/xcat2/xcat2-task-management/issues/51)
+
+* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)
 
 ## xCAT Documentation
 
