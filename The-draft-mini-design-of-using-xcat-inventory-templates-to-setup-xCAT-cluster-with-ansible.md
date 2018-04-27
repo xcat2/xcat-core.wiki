@@ -1,7 +1,8 @@
 # User case:
-As a xCAT user, I want to setup a xCAT cluster rapidly. 
+As a xCAT user, I can setup xCAT testing/production cluster rapidly with ansible, I can testing things in a testing environment, then setup production cluster rapidly.
 
 ## The summary of the user case:
+
 As a xCAT user, I have ansible node host1, xCAT automation playbook and xcat-inventory data. I want to use ansible to setup host2 as xCAT MN cluster rapidly. My steps:
    1. Make sure ssh password-less between host1 and host2. 
    2. download xCAT ansible playbook `xcat-automation` on host1, run `ansible-playbook` command using main playbook under xcat-automation diretory to setup and configure xCAT cluster on host2. After the command is finished, xCAT cluster is ready on host2.
@@ -17,7 +18,7 @@ As a xCAT user, I have ansible node host1, xCAT automation playbook and xcat-inv
       * configure route object
       * configure policy object
       * import node object
-      * import osimage object
+      * import osimage object (pending)
 
    3. switch Database (Mysql or Postgresql) ------(Not Done) 
 
