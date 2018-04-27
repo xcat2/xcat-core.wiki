@@ -92,7 +92,12 @@ xcat-automation
     ├── common   
     └── xcat
         ├── install.xcat
-        ├── configure.xcat   
+        │ 
+        ├── configure.xcat 
+        │   ├── defaults
+        │   ├── var
+        │   └── tasks
+        │    
         ├── network.service
         │   ├── DHCP
         │   └── DNS
