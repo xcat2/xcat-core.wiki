@@ -40,23 +40,25 @@ As a xCAT user, I have ansible node host1, xCAT automation playbook and xcat-inv
 
    The playbook is named `xcat-automation`, its structure is at the end of this part. Here is the explanation of the structure.
 
-   1. `xcat-automation` is the playbooks top directory name. It contains `hosts`,  playbook entry files and 4 directories (`xcat-data`, `group_vars`, `host_vars` and `roles`).
-   2. `hosts` is default inventory file for production servers.
-   3. `fast_cluster.yaml` is the main playbook, it runs the whole cluster setup process as:
-      ```
-      ansible-playbook -i hosts fast_cluster.yaml
-      ```
-      `fast_cluster.yaml` calls other entry playbook files. All the other playbook files can also run separately like:
-      ```
-      ansible-playbook -i hosts osimage.yaml
-      ```
+   1. `xcat-automation` is the playbooks top directory name. It contains playbook entry files and 3 directories (`xcat-data`, `inventory` and `roles`).
+   2. `inventory` stores inventory file for ansible
+       * `inventory/hosts` is default inventory file for production servers.
+       * `inventory/group_vars` directory stores variables for particular groups
+       * `inventory/host_vars` directory stores variables for particular systems
+   3. entry yaml files:
+      * `fast_cluster.yaml` is the main playbook, it runs the whole cluster setup process as:
+        ```
+        ansible-playbook -i hosts fast_cluster.yaml
+        ```
+        `fast_cluster.yaml` calls other entry playbook files. All the other playbook files can also run separately like:
+        ```
+        ansible-playbook -i hosts osimage.yaml
+        ```
       * `install_xcat.yaml` is to install xCAT and xcat-inventory on MN
       * `configure_xcat.yaml` is to configure xCAT MN, using `xcat-inventory`
       * `osimage.yaml` is to generate osimage
       * `provison.yaml` is to configure DNS/DHCP, rinstall the nodes 
       * `switch_db.yaml` is to switch database to mysql or postgresql
-   4. `group_vars` directory stores variables for particular groups
-   5. `host_vars` directory stores variables for particular systems
    6. `xcat-data` directory contains xcat-inventory data yaml/json which contains site,network,route,passwd and node object etc.
    7. `roles` directory contains common and xcat directories. 
       * the common directory contains non-xcat function playbook.
@@ -69,7 +71,6 @@ As a xCAT user, I have ansible node host1, xCAT automation playbook and xcat-inv
          * `provision` is to use `rinstall` or `nodeset,rsetboot,rpower` to invoke OS provision 
 ```
 xcat-automation
-├── hosts
 ├── fast_cluster.yaml
 ├── install_xcat.yaml
 ├── configure_xcat.yaml
@@ -81,13 +82,14 @@ xcat-automation
 │    ├── xcat_inventory_group1_data.yaml
 │    └── xcat_inventory_group2_data.yaml
 │ 
-├── group_vars
-│    ├── group1
-│    └── group2
-│ 
-├── host_vars
-│   ├── hostname1
-│   └── hostname2
+├── inventory
+│   ├── hosts
+│   ├── group_vars
+│   │   ├── group1
+│   │   └── group2
+│   └── host_vars
+│       ├── hostname1
+│       └── hostname2
 │ 
 └── roles
     ├── common   
