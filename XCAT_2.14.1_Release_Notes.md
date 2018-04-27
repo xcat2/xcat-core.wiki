@@ -7,14 +7,14 @@
 #### Highlighted Functions
 
 * xcat-inventory osimage support:
-  the user case
-  the design and implementation
+  * the user case
+  * the design and implementation
 
 * xCAT integrate with Ansible
 
 * xcatprobe enhancement:
-  xcatmn to check tuning parameters
-  [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
+  * xcatmn to check tuning parameters
+  * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
 
 ## xCAT Documentation
 
