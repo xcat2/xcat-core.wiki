@@ -1,5 +1,5 @@
 # User case:
-As a xCAT user, I can setup xCAT testing/production cluster rapidly with ansible, I can testing things in a testing environment, then setup production cluster rapidly.
+As a xCAT user, I can setup xCAT testing/production cluster rapidly with ansible, I can testing things in a testing environment, then rapidly setup production cluster.
 
 ## The summary of the user case:
 
