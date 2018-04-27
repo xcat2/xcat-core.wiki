@@ -78,7 +78,8 @@ xcat-automation
 ├── switch_db.yaml
 │
 ├── xcat_data
-│    └── xcat_inventory_template.yaml
+│    ├── xcat_inventory_group1_data.yaml
+│    └── xcat_inventory_group2_data.yaml
 │ 
 ├── group_vars
 │    ├── group1
@@ -94,9 +95,13 @@ xcat-automation
         ├── install.xcat
         │ 
         ├── configure.xcat 
-        │   ├── defaults
-        │   ├── var
         │   └── tasks
+        │        ├── main.yaml
+        │        ├── networks.yaml
+        │        ├── passwd.yaml
+        │        ├── site.yaml
+        │        ├── node.yaml
+        │        └── ... ...
         │    
         ├── network.service
         │   ├── DHCP
