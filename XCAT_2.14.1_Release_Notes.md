@@ -6,11 +6,13 @@
 
 #### Highlighted Functions
 
-* xcat-inventory osimage support:
-  * the user case
+* [xcat-inventory osimage support](https://github.com/xcat2/xcat2-task-management/issues/48):
+  * [the user case:](https://github.com/xcat2/xcat2-task-management/issues/50)
   * the design and implementation
 
-* xCAT integrate with Ansible
+* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)
+
+* [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
 
 * xcatprobe enhancement:
   * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
