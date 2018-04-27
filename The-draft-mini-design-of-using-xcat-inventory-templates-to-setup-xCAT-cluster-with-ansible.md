@@ -40,7 +40,7 @@ As a xCAT user, I have ansible node host1, xCAT automation playbook and xcat-inv
 
    The playbook is named `xcat-automation`, its structure is at the end of this part. Here is the explanation of the structure.
 
-   1. `xcat-automation` is the playbooks top directory name. It contains playbook entry files and 3 directories (`xcat-data`, `inventory` and `roles`).
+   1. `xcat-automation` is the playbooks top directory name. It contains playbook entry files and 2 directories (`inventory` and `roles`).
    2. `inventory` stores inventory files for ansible
        * `production`: inventory file for production servers
        * `testing`: inventory file for testing environment
