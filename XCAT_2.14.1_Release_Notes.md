@@ -13,7 +13,7 @@
 * xCAT integrate with Ansible
 
 * xcatprobe enhancement:
-  * xcatmn to check tuning parameters
+  * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
   * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
 
 ## xCAT Documentation
