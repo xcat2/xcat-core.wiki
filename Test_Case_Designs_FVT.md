@@ -1,5 +1,9 @@
 # The Designs of Test Cases
 
+## xCAT 2.14.1 Sprint2
+* [Test Design of syncfiles](Test-Design-of-syncfiles)
+* [Test Design of CumulusLinux osimage support](Test-Design-of-cumulus_osimage)
+
 ## xCAT 2.14 Sprint2
 * [Test Design of xcat-inventory user case](Test-Design-of-xcat-inventory-user-case)
 * [Test Design of xcat-inventory export/import performance](Test-Design-of-xcat-inventory-export-import-performance)
