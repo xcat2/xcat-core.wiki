@@ -59,6 +59,7 @@ Object name: cumulus3.5.2-armel
 [root@briggs01 cumulus_mlx]# ls -l /install/cumulus3.5.2/armel/cumulus-linux-3.5.2-bcm-armel.bin
 -rwxr-xr-x 1 root root 180570582 May  6 22:44 /install/cumulus3.5.2/armel/cumulus-linux-3.5.2-bcm-armel.bin
 ```
+
 ##specify the synclist files for osimage cumulus3.5.2-armel
 ```
 [root@briggs01 cumulus_mlx]# chdef -t osimage -o cumulus3.5.2-armel synclists=/tmp/synclists
@@ -102,6 +103,7 @@ host mid05tor26 {
 ```
 
 ##sync files with /usr/bin/scp instead of rsync
+
 ```
 [root@briggs01 cumulus_mlx]# updatenode mid05tor26 -F -r /usr/bin/scpFile synchronization has completed for nodes: "mid05tor26"
 [root@briggs01 cumulus_mlx]# echo $?
