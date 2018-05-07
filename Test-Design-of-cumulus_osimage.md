@@ -102,10 +102,19 @@ host mid05tor26 {
 }
 ```
 
-## 5. sync files with /usr/bin/scp instead of rsync
+## 5. reboot cumulus switch to begin installation
+```
+[root@briggs01 ~]# xdsh mid05tor26  "/usr/cumulus/bin/onie-select -i -f;reboot"
+mid05tor26: Enabling ONIE install mode at next reboot...done.
+mid05tor26: Reboot required to take effect.
+mid05tor26: Connection to mid05tor26 closed by remote host.
+```
+
+## 6. sync files with /usr/bin/scp instead of rsync after installation.
 
 ```
-[root@briggs01 cumulus_mlx]# updatenode mid05tor26 -F -r /usr/bin/scpFile synchronization has completed for nodes: "mid05tor26"
+[root@briggs01 cumulus_mlx]# updatenode mid05tor26 -F -r /usr/bin/scp
+File synchronization has completed for nodes: "mid05tor26"
 [root@briggs01 cumulus_mlx]# echo $?
 0
 [root@briggs01 cumulus_mlx]# ssh mid05tor26
