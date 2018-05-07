@@ -7,7 +7,7 @@ https://github.com/xcat2/xcat-core/pull/5122
 https://github.com/xcat2/xcat-core/pull/5144
 ```
 
-#Test Steps
+# Test Steps
 ## Define switch node
 ```
 [root@briggs01 cumulus_mlx]# lsdef -l mid05tor26
@@ -60,7 +60,7 @@ Object name: cumulus3.5.2-armel
 -rwxr-xr-x 1 root root 180570582 May  6 22:44 /install/cumulus3.5.2/armel/cumulus-linux-3.5.2-bcm-armel.bin
 ```
 
-##specify the synclist files for osimage cumulus3.5.2-armel
+## Specify the synclist files for osimage cumulus3.5.2-armel
 ```
 [root@briggs01 cumulus_mlx]# chdef -t osimage -o cumulus3.5.2-armel synclists=/tmp/synclists
 1 object definitions have been created or modified.
@@ -79,7 +79,7 @@ EXECUTEALWAYS:
 mv /tmp/aa /tmp/mm
 ```
 
-##nodeset the osimage to the switch
+## nodeset the osimage to the switch
 ```
 [root@briggs01 cumulus_mlx]# nodeset mid05tor26 osimage=cumulus3.5.2-armel
 mid05tor26 has provmethod=cumulus3.5.2-armel
@@ -102,7 +102,7 @@ host mid05tor26 {
 }
 ```
 
-##sync files with /usr/bin/scp instead of rsync
+## sync files with /usr/bin/scp instead of rsync
 
 ```
 [root@briggs01 cumulus_mlx]# updatenode mid05tor26 -F -r /usr/bin/scpFile synchronization has completed for nodes: "mid05tor26"
