@@ -1,6 +1,6 @@
 ## the export of osimages
 ```
-xcat-inventory export -t osimage [-o <osimage name>] -f|--path <destdir>  [--format <format>]
+xcat-inventory export -t osimage [-o <osimage name>] -f|--path <destdir>  [--format <format>] [--archive] 
 ```
 
 * if option `-f|--path <destdir>` is not specified, keep the current behavior to display the osimage definition in stdout
@@ -9,7 +9,7 @@ xcat-inventory export -t osimage [-o <osimage name>] -f|--path <destdir>  [--for
   (1) `definition.yaml`: the definition of the osimage in the specified `<format>`
 
   (2) the directory hierarchy of the osimage customized files referenced in osimage definition 
-
+* if `--archive`  is specified, a tarball instead of osimage directory will be created
 An example:
 ```
 [root@c910f03c05k21 osimage]# xcat-inventory export -t osimage -o rhels7.4sp1-x86_64-netboot-compute --format yaml --path //opt/inventory/site/osimage/
@@ -59,8 +59,7 @@ schema_version: '1.0'
 ```
 xcat-inventory import [-t osimage] [-o <osimage name>] -f|--path <srcdir> 
 ```
-
-* if `<srcdir>` is a flat file, keep the current behavior of `xcat-inventory import` 
+* if `<srcdir>` is a flat text file, keep the current behavior of `xcat-inventory import` 
 * if `<srcdir>` is a directory, check whether the file "definition.yaml" exists under `<srcdir>`
   - if yes, `<srcdir>` is an osimage directory
     - if `[-o <osimage name>]` is specified, compare the specified osimage name `<osimage name>` and the osimage name in `definition.yaml` 
@@ -69,6 +68,8 @@ xcat-inventory import [-t osimage] [-o <osimage name>] -f|--path <srcdir>
   - if no, `<srcdir>` might be an directory holding osimage directories
     - if `[-o <osimage name>]` is specified, find the directory `<osimage name>` under `<srcdir>`, import `<osimage name>` if it is a valid osimage directory
     - if `[-o <osimage name>]` is not specified, import all the valid osimage directories under  `<srcdir>`
+* if `<srcdir>` is a tarball file, extract the tarball first and import the unarchived file/directory
+
   
          
     
