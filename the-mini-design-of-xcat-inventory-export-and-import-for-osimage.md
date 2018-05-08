@@ -65,7 +65,7 @@ xcat-inventory import [-t osimage] [-o <osimage name>] -f|--path <srcdir>
 * if `<srcdir>` is a directory, check whether the file "definition.yaml" exists under `<srcdir>`
   - if yes, `<srcdir>` is an osimage directory
     - if `[-o <osimage name>]` is specified, compare the specified osimage name `<osimage name>` and the osimage name in `definition.yaml` 
-      - if the specified osimage name matches the osimage name in `definition.yaml`, import osimage definition into xCAT DB, copy the customized osimage files referenced in osimage definition to the destination path in osimage definition; otherwise, complain the specified osimage does not exist under `<srcdir>`
+      - if the specified osimage name matches the osimage name in `definition.yaml`, import osimage definition into xCAT DB, copy the customized osimage files referenced in osimage definition to the destination path in osimage definition; otherwise, complain the specified osimage does not exist under `<srcdir>`. If the destination file is exactly the same as the source file, just import osimage definition into xCAT DB, skip file copy.
     - if `[-o <osimage name>]` is not specified, import the osimage definition and customized osimage files under `<srcdir>`
   - if no, `<srcdir>` might be an directory holding osimage directories
     - if `[-o <osimage name>]` is specified, find the directory `<osimage name>` under `<srcdir>`, import `<osimage name>` if it is a valid osimage directory
