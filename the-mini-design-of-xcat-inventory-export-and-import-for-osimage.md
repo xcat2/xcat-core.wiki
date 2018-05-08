@@ -11,6 +11,7 @@ xcat-inventory export -t osimage [-o <osimage name>] -f|--path <destdir>  [--for
   (2) the directory hierarchy of the osimage customized files referenced in osimage definition, the osimage customized files under the path which shipped by xCAT will not be exported.
    
 * if `--archive`  is specified, a tarball instead of osimage directory will be created
+
 An example:
 ```
 [root@c910f03c05k21 osimage]# xcat-inventory export -t osimage -o rhels7.4sp1-x86_64-netboot-compute --format yaml --path //opt/inventory/site/osimage/
