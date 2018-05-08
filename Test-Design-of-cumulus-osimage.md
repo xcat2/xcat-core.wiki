@@ -1,0 +1,1 @@
+# Test Design of cumulus osimage
