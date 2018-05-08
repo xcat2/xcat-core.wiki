@@ -25,6 +25,7 @@ Table of Contents
 ## xCAT 2.14 Mini-Designs
   * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song/Bin Xu)
   * [using xcat-inventory templates to setup a xcat cluster with ansible](The-mini-design-of-using-xcat-inventory-templates-to-setup-xCAT-cluster-with-ansible) (Bai yuan)
+  * [the mini design of xcat inventory export and import for osimage](https://github.com/xcat2/xcat-core/wiki/the-mini-design-of-xcat-inventory-export-and-import-for-osimage) (yang song)
 
 ## xCAT 2.13 Mini-Designs
   * [OpenBMC Python Framework](openbmc-python) (Bin Xu/Cheng Long)
@@ -244,4 +245,3 @@ Table of Contents
   * [CRHS-like_function](CRHS-like_function) 
   * [getmacs/rnetboot enhancement](Getmacs_and_rnetboot_enhancement) 
   * [OS_Deployment_Monitoring_And_Automatic_Retry](OS_Deployment_Monitoring_And_Automatic_Retry) 
-
