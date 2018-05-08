@@ -1,4 +1,4 @@
-## the export of osimages:
+## the export of osimages
 ```
 xcat-inventory export -t osimage [-o <osimage name>] -f|--path <destdir>  [--format <format>]
 ```
@@ -55,7 +55,7 @@ schema_version: '1.0'
 5 directories, 7 files
 ```
 
-## the import of osimage 
+## the import of osimages 
 ```
 xcat-inventory import [-t osimage] [-o <osimage name>] -f|--path <srcdir> 
 ```
