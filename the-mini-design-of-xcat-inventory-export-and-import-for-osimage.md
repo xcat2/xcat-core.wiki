@@ -8,7 +8,8 @@ xcat-inventory export -t osimage [-o <osimage name>] -f|--path <destdir>  [--for
 
   (1) `definition.yaml`: the definition of the osimage in the specified `<format>`
 
-  (2) the directory hierarchy of the osimage customized files referenced in osimage definition 
+  (2) the directory hierarchy of the osimage customized files referenced in osimage definition, the osimage customized files under the path which shipped by xCAT will not be exported.
+   
 * if `--archive`  is specified, a tarball instead of osimage directory will be created
 An example:
 ```
