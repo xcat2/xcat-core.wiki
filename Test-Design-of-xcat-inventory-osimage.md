@@ -1,0 +1,1 @@
+# Test Design of xcat inventory osimage
