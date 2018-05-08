@@ -2,7 +2,8 @@
 
 ## xCAT 2.14.1 Sprint2
 * [Test Design of syncfiles](Test-Design-of-syncfiles)
-* [Test Design of CumulusLinux osimage support](Test-Design-of-cumulus_osimage)
+* [Test Design of CumulusLinux osimage support](Test-Design-of-cumulus-osimage)
+* [Test Design of xcat-inventory osimage ](Test-Design-of-xcat-inventory-osimage)
 
 ## xCAT 2.14 Sprint2
 * [Test Design of xcat-inventory user case](Test-Design-of-xcat-inventory-user-case)
