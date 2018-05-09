@@ -16,7 +16,7 @@ There are 2 scenarios:
    1. Install xCAT on xCAT standby MN host2 using VIP and its hostname 
    2. Switch DB to required type as needed
    3. Deactivate xCAT standby MN host2
-   4. Install host1 as active xcat primary MN using VIP and its hostname, configure all related service stop from starting on reboot on both 2 nodes 
+   4. Install host1 as active xcat primary MN using VIP and its hostname
 
 ### Scenario 2 user uses host1 as xCAT MN, he wants to add another new node host2 as xCAT standby MN node
    1. The original xCAT MN host1 ip becomes virtual IP, user should add another new IP for host1,
