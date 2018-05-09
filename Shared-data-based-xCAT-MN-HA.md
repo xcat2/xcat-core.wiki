@@ -10,15 +10,16 @@ As a xCAT user, I have host1 and host2 with the same shared data directory, I wa
    Net mask
    ```
 ## 1. setup 2 xCAT MN nodes
-There are 2 scenarios:
+There are 3 scenarios:
 
 ### Scenario 1 xCAT is not installed on 2 xCAT MN nodes
    1. Install xCAT on both nodes
    2. Switch DB to required type as needed
    3. Configure host1 as active xcat primary MN, configure host2 as xcat standby MN, configure all related service stop from starting on reboot on both 2 nodes 
 
-### Scenario 2 xCAT is installed on xCAT MN nodes
-   1. Configure host1 as active xcat primary MN, configure host2 as xcat standby MN, configure all related services stop from starting on reboot on both 2 nodes
+### Scenario 2 user uses host1 as xCAT MN, he wants to add another new node host2 as xCAT standby MN node
+   1. The original virtual ip becomes virtual IP, user should add another new IP for the original xCAT MN host 
+   2. User installs host2 as a xCAT standby MN
 
 ## 2. Different failover scenarios: 
 
