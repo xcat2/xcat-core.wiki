@@ -13,10 +13,30 @@ As a xCAT user, I have host1 and host2 with the same shared data directory, I wa
 There are 2 scenarios:
 
 ### Scenario 1 xCAT is not installed on 2 xCAT MN nodes
-   1. Install xCAT on xCAT standby MN host2 using VIP and its hostname 
+   1. Install xCAT on xCAT standby MN host2 using VIP/its hostname, details:
+      1. configure VIP and its hostname
+      2. make symbolic link to share data directories
+         ```
+         /install -> /HA-data/install
+         /etc/xcat ->/HA-data/etc/xcat
+         /root/.xcat -> /HA-data/root/.xcat
+         /var/lib/pgsql -> /HA-data/var/lib/pgsql
+         /tftpboot -> /HA-data/tftpboot
+         ```
+      3. install xCAT 
    2. Switch DB to required type as needed
-   3. Deactivate xCAT standby MN host2
+   3. Deactivate xCAT standby MN host2  ---> details refer to section 1 in "failover scenario 1" 
    4. Install host1 as active xcat primary MN using VIP and its hostname
+      1. configure VIP and its hostname
+      2. make symbolic link to share data directories
+         ```
+         /install -> /HA-data/install
+         /etc/xcat ->/HA-data/etc/xcat
+         /root/.xcat -> /HA-data/root/.xcat
+         /var/lib/pgsql -> /HA-data/var/lib/pgsql
+         /tftpboot -> /HA-data/tftpboot
+         ```
+      3. install xCAT 
 
 ### Scenario 2 user uses host1 as xCAT MN, he wants to add another new node host2 as xCAT standby MN node
    1. The original xCAT MN host1 ip becomes virtual IP, user should add another new IP for host1,
