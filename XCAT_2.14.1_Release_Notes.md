@@ -10,7 +10,17 @@
   * [the user case:](https://github.com/xcat2/xcat2-task-management/issues/50)
   * the design and implementation
 
+* [shared-data based xCAT MN HA](https://github.com/xcat2/xcat-core/issues/5170)
+
 * [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
+
+* openbmc support enhancement:
+  * [rinv enhancement for specified options](https://github.com/xcat2/xcat-core/issues/5158)
+  * [rflash operation cause 100% CPU used](https://github.com/xcat2/xcat-core/issues/5176)
+
+* hardware discovery enhancement:
+  * [node discovery failed due to large findme request package](https://github.com/xcat2/xcat-core/issues/5177)
+  * [ondiscover loop and error log in cluster.log](https://github.com/xcat2/xcat-core/issues/5098)
 
 * xcatprobe enhancement:
   * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
