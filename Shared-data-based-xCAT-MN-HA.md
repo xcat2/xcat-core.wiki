@@ -13,6 +13,7 @@ As a xCAT user, I have host1 and host2 with the same shared data directory, I wa
 There are 2 scenarios:
 
 ### Scenario 1 xCAT is not installed on 2 xCAT MN nodes
+host1 is installed as xCAT primary MN, host2 is installed as xCAT standby MN
    1. Install xCAT on xCAT standby MN host2 using VIP/its hostname, details:
       1. configure VIP and its hostname
       2. make symbolic link to share data directories
@@ -26,7 +27,7 @@ There are 2 scenarios:
       3. install xCAT 
    2. Switch DB to required type as needed
    3. Deactivate xCAT standby MN host2  ---> details refer to section 1 in "failover scenario 1" 
-   4. Install host1 as active xcat primary MN using VIP and its hostname
+   4. Install host1 as active xcat primary MN using VIP and its hostname, details steps:
       1. configure VIP and its hostname
       2. make symbolic link to share data directories
          ```
