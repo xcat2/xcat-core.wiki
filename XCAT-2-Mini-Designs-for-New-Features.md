@@ -23,6 +23,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.14 Mini-Designs
+  * [shared data based xCAT MN HA](shared-data-based-xcat-mn-ha) (Bai yuan)
   * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song/Bin Xu)
   * [using xcat-inventory templates to setup a xcat cluster with ansible](The-mini-design-of-using-xcat-inventory-templates-to-setup-xCAT-cluster-with-ansible) (Bai yuan)
   * [the mini design of xcat inventory export and import for osimage](https://github.com/xcat2/xcat-core/wiki/the-mini-design-of-xcat-inventory-export-and-import-for-osimage) (yang song)
