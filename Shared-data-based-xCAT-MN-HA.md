@@ -1,4 +1,4 @@
-# The draft of the shared data based xCAT MN HA user case
+# The shared data based xCAT MN HA user case
 As a xCAT user, I have host1 and host2 with the same shared data directory, I want to configure xCAT management node HA rapidly.
 
 ## Pre-requirements for User: 
