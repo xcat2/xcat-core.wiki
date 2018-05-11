@@ -17,7 +17,7 @@
       ```
       rpm -e xCAT-genesis-base-ppc64-xxx.noarch --nodeps
       ```
-    * To build a newer version of xCAT-genesis-base-ppc64, download xCAT-genesis-builder-2.13.11-snap201803200001.noarch.rpm from https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/, then rebuild and install it. 
+    * To build a newer version of xCAT-genesis-base-ppc64, download xCAT-genesis-builder-2.14-snap201805110001.noarch.rpm from https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/, then rebuild and install it. 
 
 
   **The main updating is including 'libnss_dns' into xCAT-genesis-base for hostname resolution.**
