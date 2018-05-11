@@ -1,35 +1,38 @@
 # General
 
-Use `config-hamn` and `failover-xcatmn` to automate most functions in user case.
+Use `xcatha-setup` and `xcatha-failover` to automate most functions in user case.
  
-**config-hamn**: 
-We have xcat-automation using ansible to install xCAT now.  In setup and configure HA mn part, add config-hamn script to fill in the gaps,  the config-hamn can run standalone, and xcat-automation can integrate it easily. In the future, we can use xcat-automation to setup and configure HA MN nodes.
+**xcatha-setup**: 
+We have xcat-automation using ansible to install xCAT now.  In setup and configure HA mn part, add xcatha-setup script to fill in the gaps,  the xcatha-setup can run standalone, and xcat-automation can integrate it easily. In the future, we can use xcat-automation to setup and configure HA MN nodes.
 
-**failover-xcatmn**: realize activate|deactivate HA MN.
+**xcatha-failover**: realize activate|deactivate HA MN.
 
 ## User interface:
-   1. `config-hamn -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>]`
+   1. `xcatha-setup -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>]`
   
    2. activate MN:
-      `failover-xcatmn -a|--activate -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>]` 
+      `xcatha-failover -a|--activate -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>]` 
 
    3. deactivate MN:
-      `failover-xcatmn -d|--deactivate -i <nic> -v <virtual ip>`
+      `xcatha-failover -d|--deactivate -i <nic> -v <virtual ip>`
 
 ## Workflow:
-1. `config-hamn` setup and configure HA mn work flow:  
-   1.  check virtual ip, make sure virtual ip is not used (ping), or else, exit with error message
+1. `xcatha-setup` setup and configure HA mn work flow:  
+   1. check virtual ip, make sure virtual ip is not used (ping), or else, exit with error message
    2. add virtual ip into its nic
    3. set hostname for virtual ip
-   4. check share data directory : size, pemission
-   5. create symbolic link to share data directories
-   6. install xCAT  
-   7. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
-   8. switch DB to target type if needed
-   9. add the mn into policy table
-   10. failover-xcatmn deactivate this MN node
+   4. check xCAT installed or not:
+      1. if xcat is not installed, install xCAT; 
+      2. if xcat is installed, skip this step  
+   5. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
+   6. switch DB to target type if current DB type is different from target type
+   7. check if there is xcat data in shared data directories:
+      1. if no xcat data in shared data, and shared data directory permission and size are proper, copy xcat data into shared data directories 
+      2. create symbolic link to share data directories
+   8. add the mn into policy table
+   9. xcatha-failover deactivate this MN node
 
-2. failover-xcatmn -a|--activate
+2. xcatha-failover -a|--activate
    1. check virtual ip, make sure virtual ip is not used (ping), or else, exit
    2. add virtual ip into its nic
    3. set hostname to virtual ip 
@@ -50,7 +53,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
       e. Console Server
       f. ... ...
 
-3. failover-xcatmn -d|--deactivate
+3. xcatha-failover -d|--deactivate
    1. make sure all related services as followings are down, make sure all related services are configured stop from starting on reboot
       a. console service
       b. DHCP service
@@ -86,7 +89,8 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
      if not:
         1. check shared data directory permission
         2. check shared data size
-        3. create xcat data structure in shared data directory                                      
+        3. create xcat data structure in shared data directory 
+        4. copy xcat data into shared data directories                                     
   2. create symbolic link to share data directories
                                                      
 **unconfig_shared_data**: unlink shared data directories
