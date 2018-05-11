@@ -21,18 +21,24 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
    1. check virtual ip, make sure virtual ip is not used (ping), or else, exit with error message
    2. add virtual ip into its nic
    3. set hostname for virtual ip
-   4. check xCAT installed or not:
+   4. check if there is xcat data in shared data directories, and check if DB type in shared data directory is different from target type from input <database type>, if they are different, exit and print error 
+   5. check xCAT installed or not:
       1. if xcat is not installed, install xCAT; 
-      2. if xcat is installed, skip this step  
-   5. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
-   6. check if there is xcat data in shared data directories:
-      1. if no xcat data in shared data, and shared data directory permission and size are proper, copy xcat data into shared data directories 
+      2. if xcat is installed, skip this step 
+   6. if current xcat DB type (lsxcatd -d) is different from target type, switch DB to target type 
+   7. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
+   8. check if there is xcat data in shared data directories:
+      1. if no xcat data in shared data, and shared data directory permission and size are proper, create xcat data structure under shared data directory, copy xcat data into shared data directories, take `/install` directory as an example:
+         ```
+         mkdir /HA-data/install
+         cp -r /install /HA-data/install
+         ``` 
       2. create symbolic link to share data directories
-   7. check xcat service work well, if not, exit and print error
-   8. if current DB type is different from target type, switch DB to target type
    9. check xcat service work well, if not, exit and print error
-   10. add the mn into policy table
-   11. xcatha-failover deactivate this MN node
+   10. if current DB type is different from target type, switch DB to target type
+   11. check xcat service work well, if not, exit and print error
+   12. add the MN including VIP hostname and local IP hostname into policy table
+   13. xcatha-failover deactivate this MN node
 
 2. xcatha-failover -a|--activate
    1. check virtual ip, make sure virtual ip is not used (ping), or else, exit
@@ -48,20 +54,20 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
       /tftpboot -> /HA-data/tftpboot
       ```
    6. start/re-configure all related services as followings:
-      a. database (mysql/postgresql/sqlite type)
-      b. xcatd
-      c. named service (makedns -n)
-      d. DHCP service (makedhcp -n, makedhcp -a)
-      e. Console Server
-      f. ... ...
+      1. database (mysql/postgresql/sqlite type)
+      2. xcatd
+      3. named service (makedns -n)
+      4. DHCP service (makedhcp -n, makedhcp -a)
+      5. Console Server
+      6. ... ...
 
 3. xcatha-failover -d|--deactivate
    1. make sure all related services as followings are down, make sure all related services are configured stop from starting on reboot
-      a. console service
-      b. DHCP service
-      c. named service
-      d. xcatd
-      e. database (mysql/postgresql/sqlite type)
+      1. console service
+      2. DHCP service
+      3. named service
+      4. xcatd
+      5. database (mysql/postgresql/sqlite type)
    2. umount/un-link shared data directories on host1
    3. change hostname if needed
    4. remove virtual IP
