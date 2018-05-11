@@ -8,10 +8,10 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 **xcatha-failover**: realize activate|deactivate HA MN.
 
 ## User interface:
-   1. `xcatha-setup -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>]`
+   1. `xcatha-setup -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>] [-t <database type>]`
   
    2. activate MN:
-      `xcatha-failover -a|--activate -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>]` 
+      `xcatha-failover -a|--activate -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>] [-t <database type>]` 
 
    3. deactivate MN:
       `xcatha-failover -d|--deactivate -i <nic> -v <virtual ip>`
