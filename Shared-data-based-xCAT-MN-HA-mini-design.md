@@ -25,12 +25,14 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
       1. if xcat is not installed, install xCAT; 
       2. if xcat is installed, skip this step  
    5. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
-   6. switch DB to target type if current DB type is different from target type
-   7. check if there is xcat data in shared data directories:
+   6. check if there is xcat data in shared data directories:
       1. if no xcat data in shared data, and shared data directory permission and size are proper, copy xcat data into shared data directories 
       2. create symbolic link to share data directories
-   8. add the mn into policy table
-   9. xcatha-failover deactivate this MN node
+   7. check xcat service work well, if not, exit and print error
+   8. if current DB type is different from target type, switch DB to target type
+   9. check xcat service work well, if not, exit and print error
+   10. add the mn into policy table
+   11. xcatha-failover deactivate this MN node
 
 2. xcatha-failover -a|--activate
    1. check virtual ip, make sure virtual ip is not used (ping), or else, exit
