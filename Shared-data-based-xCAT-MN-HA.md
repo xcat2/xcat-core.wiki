@@ -1,3 +1,6 @@
+
+  * [shared data based xCAT MN HA user case ](Shared-data-based-xCAT-MN-HA-user-case) (Bai yuan)
+
 # The shared data based xCAT MN HA user case
 As a xCAT user, I have host1 and host2 with the same shared data directory, I want to configure xCAT management node HA rapidly.
 
