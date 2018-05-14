@@ -72,7 +72,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
    3. change hostname if needed
    4. remove virtual IP
 
-## Function modules
+## Function modules (this is only reference for functions)
 
 **config_vip**:
 
