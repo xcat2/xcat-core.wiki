@@ -51,7 +51,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
       /var/lib/pgsql -> /HA-data/var/lib/pgsql
       /tftpboot -> /HA-data/tftpboot
       ```
-   6. start/re-configure all related services as followings:
+   6. start/re-configure all related services as followings, make sure all related services are configured stop from starting on reboot :
       1. database (mysql/postgresql/sqlite type)
       2. xcatd
       3. named service (makedns -n)
