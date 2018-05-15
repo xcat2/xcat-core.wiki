@@ -35,7 +35,6 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
          ``` 
       2. create symbolic link to share data directories
    9. check xcat service work well, if not, exit and print error
-   10. check xcat service work well, if not, exit and print error
    11. add the MN including VIP hostname and local IP hostname into policy table
    12. xcatha-failover deactivate this MN node
 
