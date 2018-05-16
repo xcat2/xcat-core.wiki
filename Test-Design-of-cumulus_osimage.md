@@ -136,3 +136,12 @@ mm		    tmpPO7CaG
 nsswitch.conf	    wget.log
 post1
 ```
+## Reference for the autotest configuration. 
+We have a test case named nodeset_switch_osimage for this regression under /opt/xcat/share/xcat/tools/autotest/testcase/nodeset. To run this test case, we need a parameter named CUMULUSOS in configuration file.
+```
+[System]
+MN=mid05tor12cn05
+CN=mid05tor26            #It can be used in flat environment
+CUMULUSOS=/cumulus-linux-3.5.2-bcm-armel.bin
+
+```
