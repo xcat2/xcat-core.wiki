@@ -72,11 +72,13 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 
 ## Function modules (this is only reference for functions)
 
+**vip_check**:
+  1. check if vip is used or not, (can use ping), if it is used, print error and exit 1.
+
 **config_vip**:
 
-  1. check if vip is used or not, (can use ping), if it is used, print error and exit 1.
-  2. configure virtual ip as non-persistent alias IP address, it is no need to write ifcfg_* files.
-  3. add the alias ip address into the /etc/resolv.conf as the nameserver
+  1. configure virtual ip as non-persistent alias IP address, it is no need to write ifcfg_* files.
+  2. add the alias ip address into the /etc/resolv.conf as the nameserver
 
 
 **change_hostname**: 
