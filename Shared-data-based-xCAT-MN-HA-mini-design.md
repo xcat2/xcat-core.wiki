@@ -8,7 +8,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 **xcatha-failover**: realize activate|deactivate HA MN.
 
 ## User interface:
-   1. `xcatha-setup -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>] [-t <database type>]`
+   1. `xcatha-setup -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>] [-n <hostname>] [-t <database type>]`
   
    2. activate MN:
       `xcatha-failover -a|--activate -p <shared-data directory path> -i <nic> -v <virtual ip> [-m <netmask>] [-t <database type>]` 
@@ -28,7 +28,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
    6. if current xcat DB type (lsxcatd -d) is different from target type, switch DB to target type 
    7. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
    8. check if there is xcat data in shared data directories:
-      1. if no xcat data in shared data, and shared data directory permission and size are proper, create xcat data structure under shared data directory, copy xcat data into shared data directories, take `/install` directory as an example:
+      1. if no xcat data in shared data, and shared data directory permission is proper, create xcat data structure under shared data directory, copy xcat data into shared data directories, take `/install` directory as an example:
          ```
          mkdir /HA-data/install
          cp -r /install /HA-data/install
