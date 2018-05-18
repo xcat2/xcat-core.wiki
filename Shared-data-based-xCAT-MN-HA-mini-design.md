@@ -75,7 +75,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 **vip_check**:
   1. check if vip is used or not, (can use ping), if it is used, print error and exit 1.
 
-**config_vip**:
+**configure_vip**:
 
   1. configure virtual ip as non-persistent alias IP address, it is no need to write ifcfg_* files.
   2. add the alias ip address into the /etc/resolv.conf as the nameserver
@@ -86,22 +86,21 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
   2. change hostname to the hostname that resolves to the specific ip address
   3. add the specific ip address and its hostname into /etc/hosts
 
-**unconfig_vip**: remove virtual ip, call change_hostname to original hostname
+**unconfigure_vip**: remove virtual ip, call change_hostname to original hostname
 
 **check_xcat_attribute**: check attribute value is the virtual ip (master and nameservers in site table, tftpserver in networks table)
 
 **run_service**: start|stop service, if success, return [Passed], or else , retry,  after retry 5 times and get failed , return [Failed] 
 
-**config_shared_data**: 
+**configure_shared_data**: 
   1. check if xcat data is in shared data directory or not,
      if not:
         1. check shared data directory permission
-        2. check shared data size
-        3. create xcat data structure in shared data directory 
-        4. copy xcat data into shared data directories                                     
+        2. create xcat data structure in shared data directory 
+        3. copy xcat data into shared data directories                                     
   2. create symbolic link to share data directories
                                                      
-**unconfig_shared_data**: unlink shared data directories
+**unconfigure_shared_data**: unlink shared data directories
 
 **clean_up_env**: if some service is failed, call unconfig_vip, call change_hostname, to restore original hostname
 
