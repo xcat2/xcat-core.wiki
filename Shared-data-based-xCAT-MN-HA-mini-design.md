@@ -90,7 +90,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 
 **check_xcat_attribute**: check attribute value is the virtual ip (master and nameservers in site table, tftpserver in networks table)
 
-**run_service**: start|stop service, if success, return [Passed], or else , retry,  after retry 5 times and get failed , return [Failed] 
+**execute_service**: start|stop service, if success, return [Passed], or else , retry,  after retry 5 times and get failed , return [Failed] 
 
 **configure_shared_data**: 
   1. check if xcat data is in shared data directory or not,
