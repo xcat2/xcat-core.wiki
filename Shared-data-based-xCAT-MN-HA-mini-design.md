@@ -83,8 +83,8 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 
 **change_hostname**: 
   1. change the hostname resolution order to be using /etc/hosts before using name server
-  2. change hostname to the hostname that resolves to the specific ip address
-  3. add the specific ip address and its hostname into /etc/hosts
+  2. add the specific ip address and its hostname into /etc/hosts
+  3. change hostname to the hostname that resolves to the specific ip address
 
 **unconfigure_vip**: remove virtual ip, call change_hostname to original hostname
 
