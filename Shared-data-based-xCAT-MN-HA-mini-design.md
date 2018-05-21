@@ -19,14 +19,14 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 ## Workflow:
 1. `xcatha-setup` setup and configure HA mn work flow:  
    1. check virtual ip, make sure virtual ip is not used (ping), or else, exit with error message
-   2. add virtual ip into its nic
-   3. set hostname for virtual ip
-   4. check if there is xcat data in shared data directories, and check if DB type in shared data directory is different from target type from input <database type>, if they are different, exit and print error 
+   2. check if there is xcat data in shared data directories, and check if DB type in shared data directory is different from target type from input <database type>, if they are different, exit and print error 
+   3. add virtual ip into its nic
+   4. set hostname for virtual ip
    5. check xCAT installed or not:
       1. if xcat is not installed, install xCAT; 
       2. if xcat is installed, skip this step 
    6. if current xcat DB type (lsxcatd -d) is different from target type, switch DB to target type 
-   7. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them 
+   7. check if the site table master and nameservers and network tftpserver attribute are the Virtual ip, if not, correct them -----This is another story refer to doc [Changing the hostname/IP address](http://xcat-docs.readthedocs.io/en/latest/advanced/cluster_maintenance/mgmt_node/changing_hostname_ip.html)
    8. check if there is xcat data in shared data directories:
       1. if no xcat data in shared data, and shared data directory permission is proper, create xcat data structure under shared data directory, copy xcat data into shared data directories, take `/install` directory as an example:
          ```
