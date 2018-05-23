@@ -90,7 +90,7 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 
 **check_xcat_attribute**: check attribute value is the virtual ip (master and nameservers in site table, tftpserver in networks table)
 
-**execute_service**: start|stop service, if success, return [Passed], or else , retry,  after retry 5 times and get failed , return [Failed] 
+**execute_command**: start|stop service, if success, return [Passed], or else , retry,  after retry 3 times and get failed , return [Failed] 
 
 **configure_shared_data**: 
   1. check if xcat data is in shared data directory or not,
@@ -104,6 +104,28 @@ We have xcat-automation using ansible to install xCAT now.  In setup and configu
 
 **clean_up_env**: if some service is failed, call unconfig_vip, call change_hostname, to restore original hostname
 
-
+**log_info(self, message)**
+**runcmd(self, cmd)**
+**configure_xcat_attribute(self, host, ip)**
+**current_database_type(self, path)**
+**get_physical_ip(self, nic)**
+**check_database_type(self, dbtype, vip, nic)**
+**check_xcat_exist_in_shared_data(self, path)**
+**check_shared_data_db_type(self, tdbtype, path)**
+**switch_database(self, dbtype, vip, physical_ip)**
+**install_db_package(self, dbtype)**
+**install_xcat(self, url)**
+**find_line(self, filename, keyword)**
+**change_hostname(self, host, ip)**
+**unconfigure_vip(self, vip, nic)**
+**check_service_status(self, service_name)**
+**finditem(self, n, server)**
+**change_xcat_policy_attribute(self, nic, vip)**
+**copy_files(self, sourceDir, targetDir)**
+**configure_shared_data(self, path, sharedfs)**
+**clean_env(self, vip, nic, host)**
+**deactivate_management_node(self, nic, vip, dbtype)**
+**xcatha_setup_mn(self, args)**
+**parser_arguments()**
                            
                            
