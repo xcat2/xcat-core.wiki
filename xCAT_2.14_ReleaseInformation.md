@@ -3,12 +3,11 @@
 High Level summary of completed and upcoming functions for xCAT 2.14.x.  See individual release notes for more details. 
 
 ### In Plan
-
 * Redfish 1.0 support
-* RH7.5(GA: Apr 3) 
-* RHV4.2(GA: Arp 17)
+* RHV4.2(2.14.1)
+* ubuntu18.04(2.14.2)
 ### Completed 
-
+* RH7.5(2.14)
 
 ## Release Schedule 
 
