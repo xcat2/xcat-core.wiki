@@ -1,5 +1,9 @@
 # The Designs of Test Cases
 
+## xCAT 2.14.2 sprint1
+* [Test Design of HA](Test-Design-of-HA)
+* [Test Design of xcat-inventory osimage phase2 ](Test-Design-of-xcat-inventory-osimage-phase2)
+
 ## xCAT 2.14.1 Sprint2
 * [Test Design of syncfiles](Test-Design-of-syncfiles)
 * [Test Design of CumulusLinux osimage support](Test-Design-of-cumulus-osimage)
