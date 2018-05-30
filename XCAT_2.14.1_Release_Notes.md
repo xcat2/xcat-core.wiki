@@ -6,7 +6,7 @@
 
 #### Operating System Support 
 
-* RHEV 4.2 based on RHEL 7.5 Diskful on POWER8 ppc64le bare-metal server
+* RHV 4.2 based on RHEL 7.5 Diskful on POWER8 ppc64le bare-metal server
 
 #### Highlighted Functions
 
