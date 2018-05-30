@@ -31,8 +31,8 @@
      * `-d <directory>` supporting import/export inventory data from/to a directory
 
 * **`xcatprobe`**
-  * `xcatmn` - added checks for resources [[PR #5202](https://github.com/xcat2/xcat-core/pull/5202)]
-  * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
+  * `xcatmn` - added check for resources [[PR #5202](https://github.com/xcat2/xcat-core/pull/5202)]
+  * `xcatmn` - added check for rsyslog configuration on MN [[Issue #5131](https://github.com/xcat2/xcat-core/issues/5131)]
 
 * **`goconserver`**
   * New release of goconserver, [goconserver-0.2.2]](https://github.com/xcat2/goconserver/releases/tag/v0.2.2)
@@ -77,10 +77,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
-[Issue #5121](https://github.com/xcat2/xcat-core/issues/5121) rspconfig failed to set bmc ip etc in some specific condition
+[Issue #5121](https://github.com/xcat2/xcat-core/issues/5121): rspconfig failed to set bmc ip etc in some specific condition
  
-[Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
+[Issue #3513](https://github.com/xcat2/xcat-core/issues/3513): For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
-[Issue #5057](https://github.com/xcat2/xcat-core/issues/5057) This issue cannot be reproduced, and the work around is : check the bmc state use `rflash <node> -l`, if the target firmware state is `Active(+)`, execute `rpower <node> boot` to reboot the host and let new firmware take effect.
+[Issue #5057](https://github.com/xcat2/xcat-core/issues/5057): This issue cannot be reproduced, and the work around is : check the bmc state use `rflash <node> -l`, if the target firmware state is `Active(+)`, execute `rpower <node> boot` to reboot the host and let new firmware take effect.
 
-[Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
+[Issue #3284](https://github.com/xcat2/xcat-core/issues/3284): While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
