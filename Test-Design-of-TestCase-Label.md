@@ -24,8 +24,7 @@ Suppose in future developer/FVT can filter expected case list by below way:
 
 ## Label Mechanism
 
-There are two primary dimensions of labels, ones are  ones are horizontal dimension labels that decides the category of cases.
-
+There are two primary dimensions of labels, vertical and horizontal Dimension.
 
 ### Vertical Dimension Labels
 
@@ -64,14 +63,15 @@ There are some rules for vertical dimension labels
 
 ### Horizontal Dimension Labels
 
-``db``,``xcatd``,
-``hctrl_gen``,``hctrl_hmc``,``hctrl_fsp``,``hctrl_ipmi``,``hctrl_openbmc``
-``provision``,``go-xcat``,``statelite``
-``invoke_provison`` 
+Horizontal dimension labels that decides the category of cases.
 
-``console``,   ``discovery``  ``docker`` ``GPU``  ``KIT``  ``migration``
-``network``   ``postscripts``  ``restapi``   ``Switch``  ``PDU``  ``HA``
+``db``,``xcatd``,``provision``,``invoke_provison``,``statelite``
+``hctrl_gen``,``hctrl_hmc``,``hctrl_fsp``,``hctrl_ipmi``,``hctrl_openbmc``,
+``dhcp``,``dns``,``parallel_cmds``,``postscripts``,``network``,``packaging``,``updatenode``,``file-sync``   
+``go-xcat``,``console``,``discovery``,``migration``,``go-coserver``,``scaling``,``security``,``virtualization``      
+``GPU``,``PDU``,``IB``,``Switch``,``cumulus``,``firmware``
+``HA``,``xcatprobe``,``performance``,``docker```,``restapi``,``KIT`
+     
 
- ``go-coserver``  ``dhcp``  ``dns``   ``IB``       ``packaging``   ``parallel_cmds``
-   ``scaling``  ``security``   ``updatenode``  ``file-sync``    ``xcatprobe``  ``cumulus``   ``virtualization``   ``firmware``   ``performance``  
-
+       
+   
