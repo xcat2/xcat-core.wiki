@@ -32,11 +32,20 @@ There are two primary dimensions of labels, ones are vertical dimension labels t
 | level | Label name|
 |-------|-----------|
 |1|xcat_install|
+|-------|-----------|
 |2|mn_only|
+|-------|-----------|
 |3|sn_diskful|
 | |sn_diskless|
-|4|flat_cn_diskful/flat_cn_diskless/hierarchy_cn_diskful/hierarchy_cn_diskless|
-|5|cn_bmc_ready/cn_os_ready|
+|-------|-----------|
+|4|flat_cn_diskful|
+| |flat_cn_diskless|
+| |hierarchy_cn_diskful|
+| |hierarchy_cn_diskless|
+|-------|-----------|
+|5|cn_bmc_ready|
+| |cn_os_ready|
+|-------|-----------|
 |6|others|
 
 
