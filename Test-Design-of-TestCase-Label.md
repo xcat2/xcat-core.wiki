@@ -52,7 +52,7 @@ There are some rules for vertical dimension labels
   For example:
 
   * If you have set up a MN with expected xcat installed and want to do smoking test, just need to run all cases with ``mn_only`` label.
-  * If you have a MN with brand new os and connected to a CN, want to test hardware control against CN, just need to filter cases from level 1 and level 5, skip level 2-4. 
+  * If you have a MN with brand new os and be connected to a CN, want to test hardware control against CN, just need to filter cases from level 1 and level 5, skip level 2-4. 
 
 * There are more than one labels in level 3/4/5, these labels in the same level are mutually exclusive. That means when create a kind of whole test against xCAT, only one label in these levels can be chosen. 
 
