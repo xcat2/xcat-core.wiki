@@ -44,20 +44,20 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.14.0-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.0-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.14.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.0-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.14.2-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.2-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.14.2-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.2-ubuntu.tar.bz2)
 
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.14.0-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.0-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.14.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.0-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.14.2-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.2-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.14.2-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.2-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
-| IBM Power System AC922    |   [RHEL 7.5 for Power Little Endian (POWER9)](https://www.redhat.com/en/blog/red-hat-launches-support-latest-ibm-hardware-red-hat-enterprise-linux) |
+| IBM Power System AC922      |   RHEL-Alt 7.5         |
 | IBM Power S822LC for HPC    |   RHEL 7.5             |  
 | IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
