@@ -3,6 +3,7 @@
 ## xCAT 2.14.2 sprint1
 * [Test Design of HA](Test-Design-of-HA)
 * [Test Design of xcat-inventory osimage phase2 ](Test-Design-of-xcat-inventory-osimage-phase2)
+* [Test Design of Test case label system](Test-Design-of-TestCase-Label)
 
 ## xCAT 2.14.1 Sprint2
 * [Test Design of syncfiles](Test-Design-of-syncfiles)
