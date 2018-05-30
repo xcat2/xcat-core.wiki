@@ -60,4 +60,4 @@ The main code logic:
 * Do real work of send request and receive response by requests method
 * Deal with response, check error and raise error
 
->  _[1]RedfishPowerTask is sub class of ParallelNodesCommand, call gevent to deal with command for each node at the same time._
+>  _RedfishPowerTask is sub class of ParallelNodesCommand, call gevent to deal with command for each node at the same time._
