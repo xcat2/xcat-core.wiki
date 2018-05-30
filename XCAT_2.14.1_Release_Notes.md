@@ -4,13 +4,16 @@
 
 ### Features
 
+#### Operating System Support 
+
+* RHEV 4.2 based on RHEL 7.5 Diskful on POWER8 ppc64le bare-metal server
+
 #### Highlighted Functions
 
-* [xcat-inventory osimage support](https://github.com/xcat2/xcat2-task-management/issues/48):
-  * [the user case:](https://github.com/xcat2/xcat2-task-management/issues/50)
-  * the design and implementation
-
-* [shared-data based xCAT MN HA](https://github.com/xcat2/xcat-core/issues/5170)
+* [xcat-inventory osimage enhance](https://github.com/xcat2/xcat-inventory/pull/28):
+  * Option `-t|--type <type1,type2...>` supporting comma delimited types
+  * Option `-f <file_name>` supporting dump inventory data to a file
+  * Option '-d <directory>' supporting import/export inventory data from/to a directory
 
 * [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
 
@@ -26,9 +29,7 @@
   * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
   * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
 
-* [etcd investigate and integrate with gocons](https://github.com/xcat2/xcat2-task-management/issues/51)
-
-* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)
+* [etcd investigate and integrate with gocons](TODO ==> Need to link to gocons release page)
 
 ## xCAT Documentation
 
@@ -38,20 +39,20 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.14.0-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.0-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.14.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.0-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.14.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.1-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.14.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.1-ubuntu.tar.bz2)
 
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.14.0-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.0-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.14.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.0-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.14.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.1-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.14.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.1-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
-| IBM Power System AC922    |   [RHEL 7.5 for Power Little Endian (POWER9)](https://www.redhat.com/en/blog/red-hat-launches-support-latest-ibm-hardware-red-hat-enterprise-linux) |
+| IBM Power System AC922    |   [RHEL-Alt 7.5](https://www.redhat.com/en/blog/red-hat-launches-support-latest-ibm-hardware-red-hat-enterprise-linux) |
 | IBM Power S822LC for HPC    |   RHEL 7.5             |  
 | IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
