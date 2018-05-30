@@ -1,7 +1,10 @@
 # The Design of Label Mechanism of Test Case
 
+The Label of test case is used to filter case conveniently. 
+
 ## The Usage
-The Label of test case is used to filter case conveniently. The labels can be added into test case by below way:
+
+The labels can be added into test case by below way:
 
 ```
 start:test_case_name
@@ -19,5 +22,7 @@ Suppose in future developer/FVT can filter expected case list by below way:
 # xcattst -s (label1 and label2) or (label3 and label4) or (! label5)
 ```
 
-## Label 
+## Label Mechanism
+
+There are two primary dimensions of label, one is 
 
