@@ -1,35 +1,40 @@
-# 2.14.1 Pre Release Notes (GA Target: 6/1/18)
+# 2.14.2 Pre Release Notes (GA Target: 7/13/18)
 
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
 
+#### Operating System Support
+
+* ubuntu 18.04
+* RHEL 6.10 (GA: 2018-06-19)
+
 #### Highlighted Functions
 
-* [xcat-inventory osimage enhance](https://github.com/xcat2/xcat-inventory/pull/28):
-  * Option `-t|--type <type1,type2...>` supporting comma delimited types
-  * Option `-f <file_name>` supporting dump inventory data to a file
-  * Option '-d <directory>' supporting import/export inventory data from/to a directory
+* [xcat-inventory osimage enhance phase3](https://github.com/xcat2/xcat-inventory/pull/28):
+  * [support #INCLUDE in pkglist, otherpkglist... ](https://github.com/xcat2/xcat-inventory/issues/32)
+  * [handle shared directory and file](https://github.com/xcat2/xcat-inventory/issues/41)
+  * leverage [xcat-cluster](https://github.ibm.com/vhu/xcat_clusters/) and [xcat-gitops/osimage](https://github.ibm.com/xcat-gitops/osimages/)
 
-* [shared-data based xCAT MN HA](https://github.com/xcat2/xcat-core/issues/5170)
+* shared-data based xCAT MN HA
+  * [document](https://github.com/xcat2/xcat2-task-management/issues/125)
+  * scenario 1: [activate/deactivate](https://github.com/xcat2/xcat2-task-management/issues/126), [xcatha-setup](https://github.com/xcat2/xcat2-task-management/issues/137)
+  * [scripts enhance](https://github.com/xcat2/xcat2-task-management/issues/161)
+  * scenario 2: [setup HA cluster if a MN is using](https://github.com/xcat2/xcat2-task-management/issues/160)
 
-* [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
+* redfish support framework:
+  [xcatcmd] --> [perl plugin](https://github.com/xcat2/xcat2-task-management/issues/157) --> [python plugin](https://github.com/xcat2/xcat2-task-management/issues/158)
 
-* openbmc support enhancement:
-  * [rinv enhancement for specified options](https://github.com/xcat2/xcat-core/issues/5158)
-  * [rflash operation cause 100% CPU used](https://github.com/xcat2/xcat-core/issues/5176)
+* gocons:
+  * [Verification for: etcd investigate and integrate with gocons](https://github.com/xcat2/xcat2-task-management/issues/51)
+  * [Investigate console broadcast mode](https://github.com/xcat2/xcat2-task-management/issues/159)
 
-* hardware discovery enhancement:
-  * [node discovery failed due to large findme request package](https://github.com/xcat2/xcat-core/issues/5177)
-  * [ondiscover loop and error log in cluster.log](https://github.com/xcat2/xcat-core/issues/5098)
+* xcat cluster setup:
+  * image copy, mv, delete???
 
-* xcatprobe enhancement:
-  * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
-  * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
+* [xcat-test cases label prototype](https://github.com/xcat2/xcat2-task-management/issues/169)
 
-* [etcd investigate and integrate with gocons](https://github.com/xcat2/xcat2-task-management/issues/51)
-
-* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)
+~~* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)~~
 
 ## xCAT Documentation
 
