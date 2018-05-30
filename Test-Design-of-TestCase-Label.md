@@ -34,24 +34,26 @@ Vertical dimension labels that decides the running order of cases. As long as fo
 | level | Label name|case example|
 |-------|-----------|
 |1|xcat_install|install_xCAT_on_rhels_sles|
-|2|mn_only|db,xcatd|
-|3|sn_diskful| |
-| |sn_diskless|
-|4|flat_cn_diskful|
-| |flat_cn_diskless|
-| |hierarchy_cn_diskful|
-| |hierarchy_cn_diskless|
-|5|cn_bmc_ready|
-| |cn_os_ready|
-|6|others|
+|2|mn_only|lsdef_*,xcatd_restart|
+|3|sn_diskful|SN_setup_case|
+| |sn_diskless|SN_diskless_setup_case|
+|4|flat_cn_diskful|reg_linux_diskfull_installation_flat|
+| |flat_cn_diskless|reg_linux_diskless_installation_flat|
+| |hierarchy_cn_diskful|reg_linux_diskfull_installation_hierarchy|
+| |hierarchy_cn_diskless|reg_linux_diskless_installation_hierarchy|
+|5|cn_bmc_ready|rpower_*|
+| |cn_os_ready|xdcp_*|
+|6|others|nodeset_cmd|
 
 There are some rules for vertical dimension labels
 * It is mandatory label. That means one cases must have **ONE** label in above table and belong to one specific level.
 
 * Level 1,3,4 can be treated as part of test environment setup. That means if need not to setup environment in your case, you can skip some levels.
+
   For example:
-  If you have set up a MN with expected xcat installed and want to do smoking test, just need to run all cases with ``mn_only`` label.
-  If you have a MN with brand new os and connected to a CN, want to test hardware control against CN, just need to filter cases from level 1 and level 5, skip level 2-4. 
+
+  * If you have set up a MN with expected xcat installed and want to do smoking test, just need to run all cases with ``mn_only`` label.
+  * If you have a MN with brand new os and connected to a CN, want to test hardware control against CN, just need to filter cases from level 1 and level 5, skip level 2-4. 
 
 * There are more than one labels in level 3/4/5, when create a kind of whole test against xCAT, only one label in these levels can be chosen. 
 
