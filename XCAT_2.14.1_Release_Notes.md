@@ -10,26 +10,32 @@
 
 #### Highlighted Functions
 
-* [xcat-inventory osimage enhance](https://github.com/xcat2/xcat-inventory/pull/28):
-  * Option `-t|--type <type1,type2...>` supporting comma delimited types
-  * Option `-f <file_name>` supporting dump inventory data to a file
-  * Option `-d <directory>` supporting import/export inventory data from/to a directory
+* **Cumulus Linux Switch OS**
+  * Allow `syncfile` to be used to distribute files to Cumulus Linux switches managed by xCAT.  This is made possible by supporting `osimage` management on Cumulus Linux ISOs in xCAT. [[mini-design](https://github.com/xcat2/xcat-core/wiki/The-mini-design-of-syncfiles-for-cumulus)]
 
-* [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
+* **OpenBMC**
+  * `rinv` performance enhancements on subcommands.  When calling sub options in `rinv`, xCAT will query only those data sets from the BMC instead of getting the complete inventory set. [[Issue #5158](https://github.com/xcat2/xcat-core/issues/5158)]
+  * Resolved an issue that causes 100% CPU utilization when `rflash` is called. [[Issue #5176](https://github.com/xcat2/xcat-core/issues/5176)]
 
-* openbmc support enhancement:
-  * [rinv enhancement for specified options](https://github.com/xcat2/xcat-core/issues/5158)
-  * [rflash operation cause 100% CPU used](https://github.com/xcat2/xcat-core/issues/5176)
+* **Hardware Discovery**
+  * Increased the size of the `findme` packet to allow for successful discovery of servers that contain large dataset of inventory. [[Issue #5117](https://github.com/xcat2/xcat-core/issues/5177)]
+  * Improved the discovery process by going to standby if nothing is specified in `nextdestiny`.  [[Issue #5098](https://github.com/xcat2/xcat-core/issues/5098)]
 
-* hardware discovery enhancement:
-  * [node discovery failed due to large findme request package](https://github.com/xcat2/xcat-core/issues/5177)
-  * [ondiscover loop and error log in cluster.log](https://github.com/xcat2/xcat-core/issues/5098)
+* **`xcat-inventory`** [beta] 
 
-* xcatprobe enhancement:
-  * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
+  `xcat-inventory` is a new command that xCAT team is working on to help System Administrators more easily managed xCAT configuration data into source control by import/exporting configuration to flat files. 
+
+  * New options added: 
+     * `-t|--type <type1,type2...>` supporting comma delimited types
+     * `-f <file_name>` supporting dump inventory data to a file
+     * `-d <directory>` supporting import/export inventory data from/to a directory
+
+* **`xcatprobe`**
+  * `xcatmn` - added checks for resources [[PR #5202](https://github.com/xcat2/xcat-core/pull/5202)]
   * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
 
-* [etcd investigate and integrate with gocons](https://github.com/xcat2/goconserver/releases)
+* **`goconserver`**
+  * New release of goconserver, [goconserver-0.2.2]](https://github.com/xcat2/goconserver/releases/tag/v0.2.2)
 
 ## xCAT Documentation
 
