@@ -2,7 +2,7 @@
 
 ## Background
 
-To support OpenBMC management. Interface is redfish.
+To support OpenBMC management. Interface is openbmc.
 
 # Node definition
 
