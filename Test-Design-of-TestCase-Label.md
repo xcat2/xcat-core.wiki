@@ -24,16 +24,18 @@ Suppose in future developer/FVT can filter expected case list by below way:
 
 ## Label Mechanism
 
-There are two primary dimensions of labels, ones are vertical dimension labels that decides the running order of cases, ones are horizontal dimension labels that decides the category of cases.
+There are two primary dimensions of labels, ones are  ones are horizontal dimension labels that decides the category of cases.
 
 
 ### Vertical Dimension Labels
 
-| level | Label name|
+Vertical dimension labels that decides the running order of cases. As long as follow below order, anyone can finish a whole test against xCAT based on a brand new environment. 
+
+| level | Label name|case example|
 |-------|-----------|
-|1|xcat_install|
-|2|mn_only|
-|3|sn_diskful|
+|1|xcat_install|install_xCAT_on_rhels_sles|
+|2|mn_only|db,xcatd|
+|3|sn_diskful| |
 | |sn_diskless|
 |4|flat_cn_diskful|
 | |flat_cn_diskless|
@@ -43,6 +45,15 @@ There are two primary dimensions of labels, ones are vertical dimension labels t
 | |cn_os_ready|
 |6|others|
 
+There are some rules for vertical dimension labels
+* It is mandatory label. That means one cases must have **ONE** label in above table and belong to one specific level.
+
+* Level 1,3,4 can be treated as part of test environment setup. That means if need not to setup environment in your case, you can skip some levels.
+  For example:
+  If you have set up a MN with expected xcat installed and want to do smoking test, just need to run all cases with ``mn_only`` label.
+  If you have a MN with brand new os and connected to a CN, want to test hardware control against CN, just need to filter cases from level 1 and level 5, skip level 2-4. 
+
+* There are more than one labels in level 3/4/5, when create a kind of whole test against xCAT, only one label in these levels can be chosen. 
 
 ### Horizontal Dimension Labels
 
