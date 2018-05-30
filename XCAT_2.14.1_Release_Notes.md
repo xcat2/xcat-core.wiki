@@ -13,7 +13,7 @@
 * [xcat-inventory osimage enhance](https://github.com/xcat2/xcat-inventory/pull/28):
   * Option `-t|--type <type1,type2...>` supporting comma delimited types
   * Option `-f <file_name>` supporting dump inventory data to a file
-  * Option '-d <directory>' supporting import/export inventory data from/to a directory
+  * Option `-d <directory>` supporting import/export inventory data from/to a directory
 
 * [osimage and "syncfiles" support for cumulus switch](https://github.com/xcat2/xcat2-task-management/issues/59)
 
