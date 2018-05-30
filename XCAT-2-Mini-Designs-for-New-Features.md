@@ -23,6 +23,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.14 Mini-Designs
+  * [Redfish Support](Redfish_support)(Xu Wei)
   * [shared data based xCAT MN HA](Shared-data-based-xCAT-MN-HA) (Bai yuan)
   * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song/Bin Xu)
   * [using xcat-inventory templates to setup a xcat cluster with ansible](The-mini-design-of-using-xcat-inventory-templates-to-setup-xCAT-cluster-with-ansible) (Bai yuan)
