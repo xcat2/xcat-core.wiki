@@ -29,7 +29,7 @@
   * [xcatmn to check tuning parameters](https://github.com/xcat2/xcat2-task-management/issues/62)
   * [xcat log configuration checking](https://github.com/xcat2/xcat-core/issues/5131)
 
-* [etcd investigate and integrate with gocons](TODO ==> Need to link to gocons release page)
+* [etcd investigate and integrate with gocons](https://github.com/xcat2/goconserver/releases)
 
 ## xCAT Documentation
 
