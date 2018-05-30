@@ -70,7 +70,7 @@ Horizontal dimension labels decides the category of cases. User can filter some 
 ``dhcp``,``dns``,``parallel_cmds``,``postscripts``,``network``,``packaging``,``updatenode``,``file-sync``   
 ``go-xcat``,``console``,``discovery``,``migration``,``go-coserver``,``scaling``,``security``,``virtualization``      
 ``GPU``,``PDU``,``IB``,``Switch``,``cumulus``,``firmware``
-``HA``,``xcatprobe``,``performance``,``docker``,``restapi``,``KIT`
+``HA``,``xcatprobe``,``performance``,``docker``,``restapi``,``KIT``
 
 For example:
      
