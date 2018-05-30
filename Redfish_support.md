@@ -10,7 +10,7 @@ Add new mgt type ‘redfish’. Definition: mgt=redfish
 
 ## Redfish Table
 
-Create a new table ‘redfish’, “#node,bmc,username,password,comments,disable”. 
+Create a new table ‘redfish’, “#node,bmc,consport,taggedvlan,username,password,comments,disable". 
 
 ## Plugin file
 
