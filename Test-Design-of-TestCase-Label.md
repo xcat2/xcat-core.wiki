@@ -32,7 +32,7 @@ There are two primary dimensions of labels, ones are  ones are horizontal dimens
 Vertical dimension labels that decides the running order of cases. As long as follow below order, anyone can finish a whole test against xCAT based on a brand new environment. 
 
 | level | Label name|case example|
-|-------|-----------|
+|-------|-----------|------------|
 |1|xcat_install|install_xCAT_on_rhels_sles|
 |2|mn_only|lsdef_*,xcatd_restart|
 |3|sn_diskful|SN_setup_case|
