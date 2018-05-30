@@ -33,7 +33,8 @@ There are two primary dimensions of labels, ones are vertical dimension labels t
 |-------|-----------|
 |1|xcat_install|
 |2|mn_only|
-|3|sn_diskful/sn_diskless|
+|3|sn_diskful|
+| |sn_diskless|
 |4|flat_cn_diskful/flat_cn_diskless/hierarchy_cn_diskful/hierarchy_cn_diskless|
 |5|cn_bmc_ready/cn_os_ready|
 |6|others|
@@ -41,5 +42,14 @@ There are two primary dimensions of labels, ones are vertical dimension labels t
 
 ### Horizontal Dimension Labels
 
-``db``,``xcatd`` 
+``db``,``xcatd``,``
+``hctrl_gen``,``hctrl_hmc``,``hctrl_fsp``,``hctrl_ipmi``,``hctrl_openbmc``
+``provision``,``go-xcat``,``statelite``
+``invoke_provison`` 
+
+``console``,   ``discovery``  ``docker`` ``GPU``  ``KIT``  ``migration``
+``network``   ``postscripts``  ``restapi``   ``Switch``  ``PDU``  ``HA``
+
+ ``go-coserver``  ``dhcp``  ``dns``   ``IB``       ``packaging``   ``parallel_cmds``
+   ``scaling``  ``security``   ``updatenode``  ``file-sync``    ``xcatprobe``  ``cumulus``   ``virtualization``   ``firmware``   ``performance``  
 
