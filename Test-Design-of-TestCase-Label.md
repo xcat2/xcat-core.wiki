@@ -46,7 +46,7 @@ Vertical dimension labels that decides the running order of cases. As long as fo
 |6|others|nodeset_cmd|
 
 There are some rules for vertical dimension labels
-* It is mandatory label. That means one cases must have **ONE** label in above table and belong to one specific level.
+* It is mandatory label. That means one cases must have **ONE and ONLY ONE** label in above table and belong to one specific level.
 
 * Level 1,3,4 can be treated as part of test environment setup. That means if need not to setup environment in your case, you can skip some levels.
 
