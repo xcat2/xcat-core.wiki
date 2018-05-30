@@ -24,5 +24,22 @@ Suppose in future developer/FVT can filter expected case list by below way:
 
 ## Label Mechanism
 
-There are two primary dimensions of label, one is 
+There are two primary dimensions of labels, ones are vertical dimension labels that decides the running order of cases, ones are horizontal dimension labels that decides the category of cases.
+
+
+### Vertical Dimension Labels
+
+| level | Label name|
+|-------|-----------|
+|1|xcat_install|
+|2|mn_only|
+|3|sn_diskful/sn_diskless|
+|4|flat_cn_diskful/flat_cn_diskless/hierarchy_cn_diskful/hierarchy_cn_diskless|
+|5|cn_bmc_ready/cn_os_ready|
+|6|others|
+
+
+### Horizontal Dimension Labels
+
+``db``,``xcatd`` 
 
