@@ -28,7 +28,7 @@ There are two primary dimensions of labels, vertical and horizontal Dimension.
 
 ### Vertical Dimension Labels
 
-Vertical dimension labels that decides the running order of cases. As long as follow below order, anyone can finish a whole test against xCAT based on a brand new environment. 
+Vertical dimension labels decides the running order of cases. As long as follow below order, anyone can finish a whole test against xCAT based on a brand new environment. 
 
 | level | Label name|case example|
 |-------|-----------|------------|
@@ -63,15 +63,19 @@ There are some rules for vertical dimension labels
 
 ### Horizontal Dimension Labels
 
-Horizontal dimension labels that decides the category of cases.
+Horizontal dimension labels decides the category of cases. User can filter some test case against one component out by these labels. 
 
 ``db``,``xcatd``,``provision``,``invoke_provison``,``statelite``
 ``hctrl_gen``,``hctrl_hmc``,``hctrl_fsp``,``hctrl_ipmi``,``hctrl_openbmc``,
 ``dhcp``,``dns``,``parallel_cmds``,``postscripts``,``network``,``packaging``,``updatenode``,``file-sync``   
 ``go-xcat``,``console``,``discovery``,``migration``,``go-coserver``,``scaling``,``security``,``virtualization``      
 ``GPU``,``PDU``,``IB``,``Switch``,``cumulus``,``firmware``
-``HA``,``xcatprobe``,``performance``,``docker```,``restapi``,``KIT`
-     
+``HA``,``xcatprobe``,``performance``,``docker``,``restapi``,``KIT`
 
+For example:
+     
+* If need to test hardware control for p9 physical machine and the test environment has been set up by yourself, filter all related cases out by ``hctrl_gen`` and ``hctrl_openbmc``.
+
+* If need to test hardware control for p9 physical machine and the test environment is brand new, it need leverage test case to set up environment, so labels ``xcat_install``, ``hctrl_gen`` and ``hctrl_openbmc`` will be involved.
        
    
