@@ -35,7 +35,13 @@
   * `xcatmn` - added check for rsyslog configuration on MN [[Issue #5131](https://github.com/xcat2/xcat-core/issues/5131)]
 
 * **`goconserver`**
-  * New release of goconserver, [goconserver-0.2.2]](https://github.com/xcat2/goconserver/releases/tag/v0.2.2)
+  * New release of goconserver, [goconserver-0.2.2](https://github.com/xcat2/goconserver/releases/tag/v0.2.2)
+
+* **RESTAPI enhance**
+  * openbmc nodes support [[Issue #5127](https://github.com/xcat2/xcat-core/issues/5127)]
+  * token expiration [[Issue #5082](https://github.com/xcat2/xcat-core/issues/5082)]
+  * [nodels interface](https://github.com/xcat2/xcat-core/issues/5031), [rbeacon status](https://github.com/xcat2/xcat-core/issues/5145)
+  * client hostname checking in policy table [[Issue #5111](https://github.com/xcat2/xcat-core/issues/5111)]
 
 ## xCAT Documentation
 
@@ -74,6 +80,18 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
+
+[Issue #4248](https://github.com/xcat2/xcat-core/issues/4248) When booting into xCAT genesis shell, the status should be updated to be consistent
+
+[Issue #4855](https://github.com/xcat2/xcat-core/issues/4855) Python error message for bmcstate needs to match Perl - blocker
+
+[Issue #5006](https://github.com/xcat2/xcat-core/issues/5006) Check DD versions before attempting rflash 
+
+[Issue #5021](https://github.com/xcat2/xcat-core/issues/5021) remoteshell postscript: sshd_config KeyRegenerationInterval option deprecated as of OpenSSH 7.4
+
+[Issue #5142](https://github.com/xcat2/xcat-core/issues/5142) updatenode without options causes command to crash
+
+[Issue #5257](https://github.com/xcat2/xcat-core/issues/5257) openbmc python agent exited unexpectedly
 
 ## Restrictions and Known Issues
 
