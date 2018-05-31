@@ -21,7 +21,7 @@
   * Increased the size of the `findme` packet to allow for successful discovery of servers that contain large dataset of inventory. [[Issue #5117](https://github.com/xcat2/xcat-core/issues/5177)]
   * Improved the discovery process by going to standby if nothing is specified in `nextdestiny`.  [[Issue #5098](https://github.com/xcat2/xcat-core/issues/5098)]
 
-* **`xcat-inventory`** [beta] 
+* **`[xcat-inventory v0.1.3](https://github.com/xcat2/xcat-inventory/tree/v0.1.3)`** [beta] 
 
   `xcat-inventory` is a new command that xCAT team is working on to help System Administrators more easily managed xCAT configuration data into source control by import/exporting configuration to flat files. 
 
