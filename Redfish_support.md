@@ -16,7 +16,7 @@ Create a new table ‘redfish’, “#node,bmc,consport,taggedvlan,username,pass
 
 /opt/xcat/lib/perl/xCAT_plugin/redfish.pm
 
-/opt/xcat/lib/perl/xCAT/AGENT.pm
+/opt/xcat/lib/perl/xCAT/AGENT.pm (move agent related part from /opt/xcat/lib/perl/xCAT/OPENBMC.pm here)
 
 ## Python file (take rpower as example)
 
