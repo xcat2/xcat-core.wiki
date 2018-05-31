@@ -38,10 +38,8 @@
   * New release of goconserver, [goconserver-0.2.2](https://github.com/xcat2/goconserver/releases/tag/v0.2.2)
 
 * **RESTAPI enhance**
-  * openbmc nodes support [[Issue #5127](https://github.com/xcat2/xcat-core/issues/5127)]
-  * token expiration [[Issue #5082](https://github.com/xcat2/xcat-core/issues/5082)]
-  * [nodels interface](https://github.com/xcat2/xcat-core/issues/5031), [rbeacon status](https://github.com/xcat2/xcat-core/issues/5145)
-  * client hostname checking in policy table [[Issue #5111](https://github.com/xcat2/xcat-core/issues/5111)]
+  * support for OpenBMC nodes [[Issue #5127](https://github.com/xcat2/xcat-core/issues/5127)]
+  * authentication token management and usability [[Issue #5082](https://github.com/xcat2/xcat-core/issues/5082)]
 
 ## xCAT Documentation
 
