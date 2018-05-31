@@ -8,9 +8,9 @@ To support Redfish interface for hardware control.
 
 Add new mgt type ‘redfish’. Definition: mgt=redfish
 
-## Redfish Table
+## Table
 
-Create a new table ‘redfish’, “#node,bmc,consport,taggedvlan,username,password,comments,disable". 
+Use the same table with openbmc, “#node,bmc,consport,taggedvlan,username,password,comments,disable". 
 
 ## Plugin file
 
