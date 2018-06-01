@@ -11,8 +11,8 @@ A new facility of implement xCAT high availability is introduced.
 
 ## Function Verification Test
 
-# Scenario One
+### Scenario One
 *Build two xCAT management nodes to high availability from scratch*
 
-# Scenario Two
+### Scenario Two
 *Switch an existing xCAT management node to high availability*
