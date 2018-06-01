@@ -33,7 +33,7 @@
   * `xcatmn` - added check for rsyslog configuration on MN [[Issue #5131](https://github.com/xcat2/xcat-core/issues/5131)]
 
 * **`goconserver`**
-  * New release of goconserver, [goconserver-0.2.2](https://github.com/xcat2/goconserver/releases/tag/v0.2.2)
+  * New pre release of goconserver, [goconserver-0.3.0](https://github.com/xcat2/goconserver/releases/tag/v0.3.0)
 
 * **RESTAPI enhance**
   * support for OpenBMC nodes [[Issue #5127](https://github.com/xcat2/xcat-core/issues/5127)]
