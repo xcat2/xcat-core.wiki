@@ -35,7 +35,7 @@
 * **`goconserver`**
   * New pre release of goconserver, [goconserver-0.3.0](https://github.com/xcat2/goconserver/releases/tag/v0.3.0)
 
-* **RESTAPI enhance**
+* **REST API enhancements**
   * support for OpenBMC nodes [[Issue #5127](https://github.com/xcat2/xcat-core/issues/5127)]
   * authentication token management and usability [[Issue #5082](https://github.com/xcat2/xcat-core/issues/5082)]
 
