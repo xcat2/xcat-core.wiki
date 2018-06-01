@@ -1,5 +1,3 @@
-# 2.14.1 Pre Release Notes (GA Target: 6/1/18)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
