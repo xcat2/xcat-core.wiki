@@ -13,6 +13,32 @@ A new facility of implement xCAT high availability is introduced.
 
 ### Scenario One
 *Build two xCAT management nodes to high availability from scratch*
+```
+              .____.
+      __++----      `)
+     (                )) _
+    (                   ) `)
+  :(   Backbone network   ))
+   ((                     )))
+    `.                   ))
+     '--+              .:'----+    +----------+
+        |`------.____.:'      |    | compute  |
+      +-+        |            +----|node `baz'|
+      |          +----+            |          |
+      |               |            +----------+
++-----------+   +-----------+
+|   xCAT    |   |   xCAT    |
+|management |   |management |
+|node `foo' |   |node `bar' |
++-----------+   +-----------+
+      |               |
+      |   .-------.   |
+      |  (         )  |
+      |  |`-------'|  |
+      +--| Shared  |--+
+         : storage :
+          `-------'
+```
 
 ### Scenario Two
 *Switch an existing xCAT management node to high availability*
