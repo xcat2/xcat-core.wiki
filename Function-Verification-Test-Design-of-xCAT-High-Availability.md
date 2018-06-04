@@ -48,6 +48,7 @@ Make xCAT management node *foo* active and xCAT management node *bar* idle. Then
 * Test if TFTP service is switched to another active server.
 * Test if DHCP service is switched to another active server.
 * Test if all DHCP leases are switched to another active server.
+* Do an xCAT compute node operating system deployment
 
 ### Scenario Two
 *Switch an existing xCAT management node to high availability*
