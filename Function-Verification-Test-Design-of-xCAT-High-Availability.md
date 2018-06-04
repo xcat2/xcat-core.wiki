@@ -40,5 +40,14 @@ A new facility of implement xCAT high availability is introduced.
           `-------'
 ```
 
+Make xCAT management node *foo* active and xCAT management node *bar* idle. Then, make *foo* failure and fallback to *bar*.
+
+* Test if the public IP address is switched to another active server.
+* Test if DNS service is switched to another active server.
+* Test if HTTP service is switched to another active server.
+* Test if TFTP service is switched to another active server.
+* Test if DHCP service is switched to another active server.
+* Test if all DHCP leases are switched to another active server.
+
 ### Scenario Two
 *Switch an existing xCAT management node to high availability*
