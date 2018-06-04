@@ -49,6 +49,7 @@ Make xCAT management node *foo* active and xCAT management node *bar* idle. Then
 * Test if DHCP service is switched to another active server.
 * Test if all DHCP leases are switched to another active server.
 * Do an xCAT compute node operating system deployment
+* Recover the failed xCAT management node *foo*, and configure it as the idle xCAT management node
 
 ### Scenario Two
 *Switch an existing xCAT management node to high availability*
