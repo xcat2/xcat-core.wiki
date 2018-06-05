@@ -54,6 +54,12 @@ Note:  if you define `/etc/shadow` file in the synclist of the osimage, you must
 
 `getcredential` is the existing API for compute node to get sensitive information form MN, it is secure enough, we just need to extend it to return the password hash per requesting.
 
+## DB related
+Add a new site entry `secureroot` for this feature.
+```
+secureroot:  Using secure mode to transfer root password hash during the installation. (Only supports RHEL7.x)  Default is 0.
+```
+
 ## Platform
   * Support it for RHEL7 first
   * Other Platform will use the same design, but lower priority
@@ -71,6 +77,10 @@ Note:  if you define `/etc/shadow` file in the synclist of the osimage, you must
 ## Limitation
 In secure root mode, as no root password, the console cannot be login via the real password before `remoteshell` executed.
 And just mentioned in above, a workaround is to set `install` temporary password for it. This password is not work during the provisioning.
+
+## Document
+* man page for `site`
+* additional section for it in https://xcat-docs.readthedocs.io/en/stable/advanced/security/security.html#password-management
 
 ## Out of Scope
 Statelite provisioning
