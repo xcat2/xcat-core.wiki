@@ -28,7 +28,7 @@ If yes, then there are possible two option:
 When the node is in the end of provisioning and running xCAT default postscript,  `remoteshell` will do the following:
 * To check if `secure root` is enabled, if not, same as previous.
 ```
-If yes, then it send `getcredential xcat_secure_passwd [user]` to xCAT master, and update the `/etc/shadow` with the right hash 
+If yes, then it send `getcredential xcat_secure_passwd` to xCAT master, and update the `/etc/shadow` with the right hash 
 ```
 
 ### stateless provision
@@ -47,10 +47,12 @@ If yes, then there are possible two option:
 When the node is in the end of provisioning and running xCAT default postscript,  `remoteshell` will do the following:
 * To check if `secure root` is enabled, if not, same as previous.
 ```
-If yes, then it send `getcredential xcat_secure_passwd [user]` to xCAT master, and update the `/etc/shadow` with the right hash 
+If yes, then it send `getcredential xcat_secure_passwd` to xCAT master, and update the `/etc/shadow` with the right hash 
 ```
 
 Note:  if you define `/etc/shadow` file in the synclist of the osimage, you must use `packiamge --nosyncfiles xxx `
+
+`getcredential` is the existing API for compute node to get sensitive information form MN, it is secure enough, we just need to extend it to return the password hash per requesting.
 
 ## Platform
   * Support it for RHEL7 first
@@ -58,7 +60,7 @@ Note:  if you define `/etc/shadow` file in the synclist of the osimage, you must
 
 ## Other Design Considerations
 
-  * The interface to get the password hash must be secure enough
+  * The interface to get the password hash must be secure enough 
     - The client had to be verified to make sure it is from a managed compute node and with the privilege.
   * The interface must be extensible to support other user
 
