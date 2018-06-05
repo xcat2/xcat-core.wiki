@@ -66,6 +66,8 @@ Note:  if you define `/etc/shadow` file in the synclist of the osimage, you must
 
   * To keep compatible, secure root capability is not enabled by default.
 
+  * For some of the case, user might define `shadow` file into synclist. In such case, `syncfiles` will be run after `remoteshell` and override the `/etc/shadow`
+
 ## Out of Scope
 Statelite provisioning
 other user password - Not support it now, just leave the API compatible.
