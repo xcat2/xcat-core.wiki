@@ -53,3 +53,5 @@ Make xCAT management node *foo* active and xCAT management node *bar* idle. Then
 
 ### Scenario Two
 *Switch an existing xCAT management node to high availability*
+
+There is an xCAT management node *foo* in the existing environment. Set up another xCAT management node *bar* to match it, and make them a working xCAT high availability setup.
