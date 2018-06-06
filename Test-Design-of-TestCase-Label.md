@@ -23,9 +23,10 @@ Suppose in future developer/FVT can filter expected case list by below way:
 # xcattst -s label1+label2|label3+label4|label5-label6
 ```
 For reducing complexity, the filter expression just support below kinds of searching.
-``|`` : highest priority. Union filter. ``expression1|expression2`` means the case either satisfies expression1 or satisfies expression2. One expression looks like ``label1+label2-label3``.
-``+`` : low priority.  ``label1+label2`` means the case need include label1 and label2 at same time.
-``-`` : low priority.  ``label1-label2`` means the case need include label1 but not include label2.
+
+* ``|`` : highest priority. Union filter. ``expression1|expression2`` means the case either satisfies expression1 or satisfies expression2. One expression looks like ``label1+label2-label3``.
+* ``+`` : low priority.  ``label1+label2`` means the case need include label1 and label2 at same time.
+* ``-`` : low priority.  ``label1-label2`` means the case need include label1 but not include label2.
 
 ## Label Mechanism
 
