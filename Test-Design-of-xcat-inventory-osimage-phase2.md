@@ -48,24 +48,22 @@ The test case will cover following test scenarios for ##INCLUDE## usage in files
 ### customized osimage definition
 For test case usage, We save an osimage definition stanza file under /opt/xcat/share/xcat/tools/autotest/testcase/xcat-inventory/templates. The details are as follows.
 ```
-
-```
-
-
-```
+[root@boston02 test_osimage]# pwd
+/opt/xcat/share/xcat/tools/autotest/testcase/xcat-inventory/templates/imagedata/test_osimage
+[root@boston02 test_osimage]# cat test_osimage.stanza
 # <xCAT data object stanza file>
 
 test_osimage:
     objtype=osimage
-    exlist=/tmp/test_myimage/exlist
+    exlist=/tmp/imagedata/test_osimage/exlist
     imagetype=linux
-    otherpkglist=/tmp/test_myimage/otherpkglist
-    partitionfile=/tmp/test_myimage/partitionfile
-    pkglist=/opt/xcat/share/xcat/install/rh/compute.rhels7.pkglist
-    postinstall=/tmp/test_myimage/postinstall
+    otherpkglist=/tmp/imagedata/test_osimage/otherpkglist
+    partitionfile=/tmp/imagedata/test_osimage/partitionfile
+    pkglist=/tmp/imagedata/test_osimage/pkglist
+    postinstall=/tmp/imagedata/test_osimage/postinstall
     provmethod=install
-    synclists=/tmp/test_myimage/synclists
-    template=/opt/xcat/share/xcat/install/rh/compute.rhels7.tmpl
+    synclists=/tmp/imagedata/test_osimage/synclists
+    template=/tmp/imagedata/test_osimage/template.tmpl
 ```
 
 
