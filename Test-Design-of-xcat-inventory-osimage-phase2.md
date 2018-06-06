@@ -6,7 +6,7 @@ The test is against xCAT version 2.14.2. The build of xCAT will be picked up fro
 
 The xcat inventory osimage design is under https://github.com/xcat2/xcat-core/wiki/the-mini-design-of-xcat-inventory-export-and-import-for-osimage
 
-###The attributes in osimage which might include files.
+### Affected attributes
 The follow attributes in xcat osimage inventory file might include other files by #INCLUDE:xxxxx# :
 
     package_selection. pkglist
@@ -17,15 +17,21 @@ The follow attributes in xcat osimage inventory file might include other files b
     genimgoptions.postinstall
     genimgoptions. exlist
 
+### Test scenarios
 The test case will cover following test scenarios for ##INCLUDE## usage in files
-####1. A normal file which has one #INCLUDE in the file, the included file is a normal file which has no INCLUDE in the file.
-####2. A normal file which has several #INCLUDE in the file, the included files are normal file which has no INCLUDE in the files.
-####3. A normal file which has one #INCLUDE in the file, the included file is a normal file which has one INCLUDE in the file, the second included file has one INCLUDE in the file. The last file has no INCLUDE in the file.
-####4. A normal file which has one #INCLUDE in the file, the included file is a normal file which has one INCLUDE in the file, the second included file has one INCLUDE in the file. The last INCLUDE includes the first file.
-####5. A normal file which has one INCLUDE in the file. The included file is specified by absolute path.
-####6. A normal file which has one INCLUDE in the file. The included file is specified by relative path.
-####7. A normal file which has one INCLUDE int the file. The included file is under /opt/xcat/share/xcat/install.
+1. A normal file which has one #INCLUDE in the file, the included file is a normal file which has no INCLUDE in the file.
 
+2. A normal file which has several #INCLUDE in the file, the included files are normal file which has no INCLUDE in the files.
+
+3. A normal file which has one #INCLUDE in the file, the included file is a normal file which has one INCLUDE in the file, the second included file has one INCLUDE in the file. The last file has no INCLUDE in the file.
+
+4. A normal file which has one #INCLUDE in the file, the included file is a normal file which has one INCLUDE in the file, the second included file has one INCLUDE in the file. The last INCLUDE includes the first file.
+
+5. A normal file which has one INCLUDE in the file. The included file is specified by absolute path.
+
+6. A normal file which has one INCLUDE in the file. The included file is specified by relative path.
+
+7. A normal file which has one INCLUDE int the file. The included file is under /opt/xcat/share/xcat/install.
 
 ## Test Cases 
 
