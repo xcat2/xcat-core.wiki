@@ -23,7 +23,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.14 Mini-Designs
-  * [Secure root support](Secure_root_support)(Bin XU)
+  * [Secure root support](Secure-root-support)(Bin XU)
   * [Redfish Support](Redfish_support)(Xu Wei)
   * [shared data based xCAT MN HA](Shared-data-based-xCAT-MN-HA) (Bai yuan)
   * [syncfiles for cumulus](The-mini-design-of-syncfiles-for-cumulus) (yang song/Bin Xu)
