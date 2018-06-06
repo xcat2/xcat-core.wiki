@@ -58,14 +58,32 @@ There are some rules for vertical dimension labels
   For example:
 
   * If you have set up a MN with expected xcat installed and want to do smoking test, just need to run all cases with ``mn_only`` label.
+
+   ```
+       # xcattst -s "mn_only"
+   ```
+
   * If you have a MN with brand new os and be connected to a CN, want to test hardware control against CN, just need to filter cases from level 1 and level 5, skip level 2-4. 
 
-* There are more than one labels in level 3/4/5, these labels in the same level are mutually exclusive. That means when create a kind of whole test against xCAT, only one label in these levels can be chosen. 
+   ```
+       # xcattest -s "xcat_install+os=ubuntu|hctrl_gen+hctrl_openbmc"
+   ```
 
+
+* There are more than one labels in level 3/4/5, these labels in the same level are mutually exclusive. That means when create a kind of whole test against xCAT, only one label in these levels can be chosen. 
+ 
    For example:
 
   * If integrate ``sn_diskful``, ``hierarchy_cn_diskful`` and ``cn_os_ready`` together, that means all cases needed a alive CN are run on hierarchy structure and CN is provisioned in diskful mode.
+
+   ```
+       # xcattest -s "sn_diskful|hierarchy_cn_diskful|cn_os_ready"
+   ```   
   * If integrate ``flat_cn_diskless`` and ``cn_os_ready`` together,that means all cases needed a alive CN are run on flat structure and CN is provisioned in diskless mode.
+
+   ```
+       # xcattest -s "flat_cn_diskless|cn_os_ready"
+   ```  
 
 ### Horizontal Dimension Labels
 
@@ -82,6 +100,13 @@ For example:
      
 * If need to test hardware control for p9 physical machine and the test environment has been set up by yourself, filter all related cases out by ``hctrl_gen`` and ``hctrl_openbmc``.
 
+   ```
+       # xcattest -s "hctrl_gen|hctrl_openbmc"
+   ```  
+
 * If need to test hardware control for p9 physical machine and the test environment is brand new, it need leverage test case to set up environment, so labels ``xcat_install``, ``hctrl_gen`` and ``hctrl_openbmc`` will be involved.
-       
+   
+    ```
+       # xcattest -s "xcat_install|hctrl_gen|hctrl_openbmc"
+    ```
    
