@@ -26,7 +26,7 @@ If yes, then there are possible two option:
 2, No `install` temporary password defined, no root password hash into kickstart file.
 ```
 When the node is in the end of provisioning and running xCAT default postscript,  `remoteshell` will do the following:
-* To check if `secure root` is enabled, if not, same as previous.
+* To check if Secure root is enabled (define `secureroot=1` in table `site`), if not, same as previous.
 ```
 If yes, then it send `getcredential xcat_secure_pw:root` to xCAT master, and update the `/etc/shadow` with the right hash 
 ```
@@ -45,7 +45,7 @@ If yes, then there are possible two option:
  2, No `install` temporary password defined, no root password hash into `/etc/shadow` file.
 ```
 When the node is in the end of provisioning and running xCAT default postscript,  `remoteshell` will do the following:
-* To check if `secure root` is enabled, if not, same as previous.
+* To check if Secure root is enabled (define `secureroot=1` in table `site`), if not, same as previous.
 ```
 If yes, then it send `getcredential xcat_secure_pw:root` to xCAT master, and update the `/etc/shadow` with the right hash 
 ```
