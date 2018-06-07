@@ -18,7 +18,7 @@ During the provisioning, `anaconda` will get the kickstart file and generate the
 
 And with the 'secure root support' enhancement, `nodeset` will do the following:
 
-* To check if `secure root` is enabled, if not, same as previous.
+* To check if Secure root is enabled (define `secureroot=1` in table `site`), if not, same as previous.
 ```
 If yes, then there are possible two option:
  1, User define `install` temporary password in `passwd` table, `nodeset` write temporary hash into kickstart file. 
@@ -28,7 +28,7 @@ If yes, then there are possible two option:
 When the node is in the end of provisioning and running xCAT default postscript,  `remoteshell` will do the following:
 * To check if `secure root` is enabled, if not, same as previous.
 ```
-If yes, then it send `getcredential xcat_secure_passwd` to xCAT master, and update the `/etc/shadow` with the right hash 
+If yes, then it send `getcredential xcat_secure_pw:root` to xCAT master, and update the `/etc/shadow` with the right hash 
 ```
 
 ### stateless provision
@@ -37,7 +37,7 @@ when run `packimage xxx`, xCAT will update the `<rootimagedir>/etc/shadow` with 
 
 And with the 'secure root support' enhancement, `packimage` will do the following:
 
-* To check if `secure root` is enabled, if not, same as previous.
+* To check if Secure root is enabled (define `secureroot=1` in table `site`), if not, same as previous.
 ```
 If yes, then there are possible two option:
  1, User define `install` temporary password in `passwd` table, `packimage` write temporary hash into `/etc/shadow`. 
@@ -47,7 +47,7 @@ If yes, then there are possible two option:
 When the node is in the end of provisioning and running xCAT default postscript,  `remoteshell` will do the following:
 * To check if `secure root` is enabled, if not, same as previous.
 ```
-If yes, then it send `getcredential xcat_secure_passwd` to xCAT master, and update the `/etc/shadow` with the right hash 
+If yes, then it send `getcredential xcat_secure_pw:root` to xCAT master, and update the `/etc/shadow` with the right hash 
 ```
 
 Note:  if you define `/etc/shadow` file in the synclist of the osimage, you must use `packiamge --nosyncfiles xxx `
