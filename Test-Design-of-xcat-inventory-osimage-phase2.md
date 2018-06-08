@@ -71,12 +71,24 @@ test_osimage:
 Test steps: 
 1. Define a customized osimage defintion.
 ```
-
+[root@boston02 test_osimage]# lsdef -t osimage -o test_osimage
+Object name: test_osimage
+    exlist=/tmp/imagedata/test_osimage/exlist
+    imagetype=linux
+    otherpkglist=/tmp/imagedata/test_osimage/otherpkglist
+    partitionfile=/tmp/imagedata/test_osimage/partitionfile
+    pkglist=/tmp/imagedata/test_osimage/pkglist
+    postinstall=/tmp/imagedata/test_osimage/postinstall
+    provmethod=install
+    synclists=/tmp/imagedata/test_osimage/synclists
+    template=/tmp/imagedata/test_osimage/template.tmpl
 ```
+2. Run "xcat-inventory export -t osimage -o  test_osimage -d /opt/inventory/site/"
 
+3. Check if the exported files and included files are exported.
 
-2. Run "xcat-inventory export -t osimage -o rhels7.4sp1-x86_64-netboot-compute --format yaml --path //opt/inventory/site/osimage/"
-3. Check if the yaml file and the files directory tree is created.
-```
-[root@c910f03c05k21 osimage]# xcat-inventory export -t osimage -o rhels7.4sp1-x86_64-netboot-compute --format yaml --path //opt/inventory/site/osimage/
-[root@c910f03c05k21 osimage]# cat /opt/inventory/site/osimage/rhels7.4sp1-x86_64-netboot-compute/definition.yaml
+4. Run "rmdef -t osimage -o test_osimage"
+
+5. Run "xcat-inventory import -t osimage -o  test_osimage -d /opt/inventory/site/"
+
+6. Check if the files are imported.
