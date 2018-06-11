@@ -74,6 +74,8 @@ secureroot:  Using secure mode to transfer root password hash during the install
 
   * For some of the case, user might define `shadow` file into synclist. In such case, `syncfiles` will be run after `remoteshell` and override the `/etc/shadow`
 
+  * As we may need to support user change password after installation for stateful, so not to change password when `run updatenode`.
+
 ## Limitation
 In secure root mode, as no root password, the console cannot be login via the real password before `remoteshell` executed.
 And just mentioned in above, a workaround is to set `install` temporary password for it. This password is not work during the provisioning.
