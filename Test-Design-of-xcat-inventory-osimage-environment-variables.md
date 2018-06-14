@@ -114,3 +114,5 @@ total 0
 7. run provision against the imported osimage
 
 8. Check if the provision succeeded.
+
+9. Check if all the packages are installed and postinstall script is run.
