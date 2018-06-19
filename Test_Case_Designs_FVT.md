@@ -1,5 +1,8 @@
 # The Designs of Test Cases
 
+## xCAT 2.14.2 sprint2
+* [Test Design of xcat-inventory osimage support environment variables](Test-Design-of-xcat-inventory-osimage-environment-variables-export-part)
+
 ## xCAT 2.14.2 sprint1
 * [Test Design of xCAT High Availability](Function-Verification-Test-Design-of-xCAT-High-Availability)
 * [Test Design of xcat-inventory osimage phase2 ](Test-Design-of-xcat-inventory-osimage-phase2)
