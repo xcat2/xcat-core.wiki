@@ -90,7 +90,7 @@ There are some rules for vertical dimension labels
 Horizontal dimension labels decides the category of cases. User can filter some test case against one component out by these labels. 
 
 ``db``,``xcatd``,``provision``,``invoke_provison``,``statelite``
-``hctrl_gen``,``hctrl_hmc``,``hctrl_fsp``,``hctrl_ipmi``,``hctrl_openbmc``,
+``hctrl_gen``,``hctrl_hmc``,``hctrl_fsp``,``hctrl_bmc_ipmi``,``hctrl_openpower_ipmi``, ``hctrl_openbmc``,
 ``dhcp``,``dns``,``parallel_cmds``,``postscripts``,``network``,``packaging``,``updatenode``,``file-sync``   
 ``go-xcat``,``console``,``discovery``,``migration``,``go-coserver``,``scaling``,``security``,``virtualization``      
 ``GPU``,``PDU``,``IB``,``Switch``,``cumulus``,``firmware``
