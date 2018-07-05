@@ -25,9 +25,9 @@ According to the attributes in osimage inventory file. The attributes in osimage
 ### Test steps
 1. create a yaml file
 ```
-cat test.osimage.yaml
+cat test.osimage.environments.yaml
 osimage:
-  test.environments.osimage:
+  test.osimage.environments.osimage:
     basic_attributes:
       arch: ppc64le
       distribution: rhels7.5-alternate
