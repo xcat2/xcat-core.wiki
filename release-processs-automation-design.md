@@ -219,7 +219,7 @@ Latest xCAT documentation is available at: http://xcat-docs.readthedocs.io/en/la
     #git ls-remote --tags           # list tags in remote repo
  ```
 
-# 8 Precheck for all release process
+# 8 Precheck for all release process (Already done)
 
 * To check ``Release Page`` in [xCAT github](https://github.com/xcat2/xcat-core/releases) 
 
@@ -246,7 +246,7 @@ Latest xCAT documentation is available at: http://xcat-docs.readthedocs.io/en/la
 
 * To check the xCAT installation packages download links in xCAT release Notes is correct.
 
-# 9 Send Email to Announce Release
+# 9 Send Email to Announce Release (Manually)
 
 There are 2 mails need to send to announce release, one for ``xCAT Users Mailing list`` and one for some important people.
 
