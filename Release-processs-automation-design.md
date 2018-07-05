@@ -1,7 +1,7 @@
-#Introduction
+# Introduction
 This documentation describes to automate some of the release process steps to reduce the manual work when xCAT is released. 
 
-#Thoughts to automate
+# Thoughts to automate
 
 When we release candidate build,  generally we do preparation work, then run the test, if the test passes, we update some documentation to finish the release process. The automation process will have 2 parts. One is before the test, the other one is after the test. So, the new release process have following steps.
 
