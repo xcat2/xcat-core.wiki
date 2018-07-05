@@ -193,7 +193,7 @@ Latest xCAT documentation is available at: http://xcat-docs.readthedocs.io/en/la
 
 # 7 Tag for release 
 
-## 7.1 Tag the Release on GitHub Web Page 
+## 7.1 Tag the Release on GitHub Web Page（discuss??）
 
 * open page https://github.com/xcat2/xcat-core/releases/new
 
@@ -204,7 +204,7 @@ Latest xCAT documentation is available at: http://xcat-docs.readthedocs.io/en/la
    * Enter **2.13.8** to ``release title`` input box
    * Enter some description in ``Describe this release`` input box. please refer to [2.13.8 release page](https://github.com/xcat2/xcat-core/releases)
    
- ## 7.2 Tag Code on the Release Branch 
+ ## 7.2 Tag Code on the Release Branch  (Automatically)
  
  Take 2.14.x for example:
  
