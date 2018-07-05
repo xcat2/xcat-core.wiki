@@ -1,3 +1,96 @@
+#Introduction
+This documentation describes to automate some of the release process steps to reduce the manual work when xCAT is released. 
+
+#Thoughts to automate
+
+When we release candidate build,  generally we do preparation work, then run the test, if the test passes, we update some documentation to finish the release process. The automation process will have 2 parts. One is before the test, the other one is after the test. So, the new release process have following steps.
+
+## 1. Review issue list (Manually)
+## 2. Prepare release note (Manually)
+## 3. Update xCAT2 Release Information (Automatically)
+```
+[root@nn release]# cat prebuild
+#Before do candidate build, update xCAT release information.
+
+#git checkout <new_branch>
+#sed -i s/$new_release/$old_release/g docs/source/conf.py
+#git add docs/source/conf.py
+
+#add new lines to docs/source/overview/xcat2_release.rst
+#git add docs/source/overview/xcat2_release.rst
+
+#git commit docs/source/conf.py docs/source/overview/xcat2_release.rst -m "update for xCAT 2.x.x release "
+```
+##4 merge master branch to xCAT 2.X branch (Manually)
+##5 Build xCAT RPM and DEB Package (Manually)
+##6 Overall Test against Relase build (Manually)
+##7 Update xcat.org and all documentation (Automatically)
+```
+[root@nn release]# cat afterbuild
+#Section 1
+#To update index and download page in xcat.org
+
+# git checkout <new_branch>
+# sed -i s/$current_release/$new_release/g download.html
+# sed -i s/$old_release/$current_release/g download.html
+
+# add one line for the next release in about line 43 in index.html
+# git add download.html index.html
+# git commit download.html index.html -m "update for xCAT 2.x release "
+
+#Section 2
+#To promote xCAT GA code to xcat.org
+
+#ssh xcat.org -l xcat
+#cd /var/www/xcat.org
+
+//Note: 2.x is current release version
+#promote_build.py --type=snap $current_build --link_latest --force
+
+# cd /var/www/xcat.org/files/xcat/xcat-dep/2.x_Linux/
+
+#find the latest xcat-dep package which has been verified
+# ln -s xcat-dep-201707281008.tar.bz2 xcat-dep-$current_release-linux.tar.bz2
+
+#cd /var/www/xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/
+#ln -s  xcat-dep-ubuntu-201707281008.tar.bz2 xcat-dep-2.13.8-ubuntu.tar.bz2
+
+## Bump version
+#git checkout <new branch>
+#edit version
+#Edit README.rst
+#git add Version README.rst -m "update for xCAT XXX release"
+#git commit
+
+
+##tag 
+#git checkout 2.14
+   #git pull upstream 2.14
+   #git push origin 2.14 
+   #git tag -a 2.14.<x> -m 'xCAT 2.14.<x> release' -f
+   #git push --tags origin 2.14 -f
+   #git push --tags upstream 2.14 -f
+   #git ls-remote --tags ./.       # list tags in current repo
+   #git ls-remote --tags           # list tags in remote repo
+ 
+``
+
+# 8.Sync xcat.org from master branch to stable branch of xcat.org repository (Manually)
+# 9.Update xCAT Offical Portal server to obtain the latest pages. (Manually)
+```
+[root@server]#ssh 10.3.5.10 -l root
+[root@ 10.3.5.10]#ssh xcat.org -l xcat
+xcat@sense: cd /var/www/xcat.org
+xcat@sense: git checkout stable 
+xcat@sense: git pull
+```
+
+# 10.Edit the sidebar News in the Wiki on xCAT github, to add a new entry for current release.
+# 11. Run process on https://github.com/xcat2/xcat-core/releases/new
+
+
+This is the release process which can be referenced. 
+
 # Release Process
 
 Below are the step by step of release process. For all the automatical process, the parameter is the release number.
