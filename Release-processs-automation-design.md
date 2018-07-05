@@ -16,6 +16,7 @@ When we release candidate build,  generally we do preparation work, then run the
 #sed -i s/$new_release/$old_release/g docs/source/conf.py
 #git add docs/source/conf.py
 
+（rewrite once）
 #add new lines to docs/source/overview/xcat2_release.rst
 #git add docs/source/overview/xcat2_release.rst
 
