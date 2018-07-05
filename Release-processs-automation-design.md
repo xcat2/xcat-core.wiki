@@ -21,10 +21,10 @@ When we release candidate build,  generally we do preparation work, then run the
 
 #git commit docs/source/conf.py docs/source/overview/xcat2_release.rst -m "update for xCAT 2.x.x release "
 ```
-##4 merge master branch to xCAT 2.X branch (Manually)
-##5 Build xCAT RPM and DEB Package (Manually)
-##6 Overall Test against Relase build (Manually)
-##7 Update xcat.org and all documentation (Automatically)
+## 4 merge master branch to xCAT 2.X branch (Manually)
+## 5 Build xCAT RPM and DEB Package (Manually)
+## 6 Overall Test against Relase build (Manually)
+## 7 Update xcat.org and all documentation (Automatically)
 ```
 [root@nn release]# cat afterbuild
 #Section 1
@@ -75,8 +75,8 @@ When we release candidate build,  generally we do preparation work, then run the
  
 ``
 
-# 8.Sync xcat.org from master branch to stable branch of xcat.org repository (Manually)
-# 9.Update xCAT Offical Portal server to obtain the latest pages. (Manually)
+# 8 Sync xcat.org from master branch to stable branch of xcat.org repository (Manually)
+# 9 Update xCAT Offical Portal server to obtain the latest pages. (Manually)
 ```
 [root@server]#ssh 10.3.5.10 -l root
 [root@ 10.3.5.10]#ssh xcat.org -l xcat
@@ -85,8 +85,8 @@ xcat@sense: git checkout stable
 xcat@sense: git pull
 ```
 
-# 10.Edit the sidebar News in the Wiki on xCAT github, to add a new entry for current release.
-# 11. Run process on https://github.com/xcat2/xcat-core/releases/new
+# 10 Edit the sidebar News in the Wiki on xCAT github, to add a new entry for current release.
+# 11 Run process on https://github.com/xcat2/xcat-core/releases/new
 
 
 This is the release process which can be referenced. 
