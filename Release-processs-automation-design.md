@@ -73,7 +73,7 @@ When we release candidate build,  generally we do preparation work, then run the
    #git ls-remote --tags ./.       # list tags in current repo
    #git ls-remote --tags           # list tags in remote repo
  
-``
+```
 
 # 8. Sync xcat.org from master branch to stable branch of xcat.org repository (Manually)
 # 9. Update xCAT Offical Portal server to obtain the latest pages. (Manually)
@@ -91,3 +91,4 @@ xcat@sense: git pull
 
 This is the release process which can be referenced. 
 
+https://github.ibm.com/xcat2/team_process/blob/master/FVT/docs/Release_process.md
