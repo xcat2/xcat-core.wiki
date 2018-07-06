@@ -81,6 +81,7 @@ When we release candidate build,  generally we do preparation work, then run the
 ```
 
 ### 8. Sync xcat.org from master branch to stable branch of xcat.org repository (Manually)
+
 ### 9. Update xCAT Offical Portal server to obtain the latest pages. (Manually)
 ```
 [root@server]#ssh 10.3.5.10 -l root
@@ -90,8 +91,19 @@ xcat@sense: git checkout stable
 xcat@sense: git pull
 ```
 
-### 10. Edit the sidebar News in the Wiki on xCAT github, to add a new entry for current release.
-### 11. Run process on https://github.com/xcat2/xcat-core/releases/new
+### 10. Run process on https://github.com/xcat2/xcat-core/releases/new
+
+
+    open page https://github.com/xcat2/xcat-core/releases/new
+
+    Edit the page. Taking 2.13.8 for example:
+        Enter 2.13.8 to Tag version input box
+        Choose 2.13 in @ target dorp-down box
+        Enter 2.13.8 to release title input box
+        Enter some description in Describe this release input box. please refer to 2.13.8 release page
+
+
+### 11. Edit the sidebar News in the Wiki on xCAT github, to add a new entry for current release.
 
 
 This is the release process which can be referenced. 
