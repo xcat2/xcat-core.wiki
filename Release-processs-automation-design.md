@@ -80,9 +80,9 @@ When we release candidate build,  generally we do preparation work, then run the
  
 ```
 
-### 8. Sync xcat.org from master branch to stable branch of xcat.org repository (Manually)
+### 8. Sync xcat.org from master branch to stable branch of xcat.org repository 
 
-### 9. Update xCAT Offical Portal server to obtain the latest pages. (Manually)
+### 9. Update xCAT Offical Portal server to obtain the latest pages. 
 ```
 [root@server]#ssh 10.3.5.10 -l root
 [root@ 10.3.5.10]#ssh xcat.org -l xcat
