@@ -59,7 +59,11 @@ When we release candidate build,  generally we do preparation work, then run the
 ## Bump version
 #git checkout <new branch>
 #edit version
-#Edit README.rst
+#Edit README.rst  （link to https://github.com/xcat2/xcat-core/blob/master/README.rst, modify README.rst : 
+1. latest
+2. stable
+3. refer to branch https://readthedocs.org/projects/xcat-docs/versions/ 
+）
 #git add Version README.rst -m "update for xCAT XXX release"
 #git commit
 
