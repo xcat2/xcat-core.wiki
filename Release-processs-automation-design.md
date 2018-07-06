@@ -16,11 +16,11 @@ When we release candidate build,  generally we do preparation work, then run the
 #sed -i s/$new_release/$old_release/g docs/source/conf.py
 #git add docs/source/conf.py
 
-（rewrite once）
+（rewrite once and git checkin once）
 #add new lines to docs/source/overview/xcat2_release.rst
 #git add docs/source/overview/xcat2_release.rst
 
-#git commit docs/source/conf.py docs/source/overview/xcat2_release.rst -m "update for xCAT 2.x.x release "
+#git commit docs/source/conf.py  -m "update for xCAT 2.x.x release "
 ```
 ### 4. merge master branch to xCAT 2.X branch (Manually)
 ### 5. Build xCAT RPM and DEB Package (Manually)
