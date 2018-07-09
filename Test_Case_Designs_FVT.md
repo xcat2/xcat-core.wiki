@@ -1,8 +1,12 @@
 # The Designs of Test Cases
 
+## xCAT 2.14.3 sprint1
+* [Design of the tool which is used to do release process automatically](design_of_release_process_automated_tool)
+
+
 ## xCAT 2.14.2 sprint2
 * [Test Design of xcat-inventory osimage support environment variables](Test-Design-of-xcat-inventory-osimage-environment-variables-export-part)
-* [The Design of Release Process Automation](release-processs-automation-design)
+* [The Investigation of Release Process Automation](release-processs-automation-design)
 
 ## xCAT 2.14.2 sprint1
 * [Test Design of xCAT High Availability](Function-Verification-Test-Design-of-xCAT-High-Availability)
