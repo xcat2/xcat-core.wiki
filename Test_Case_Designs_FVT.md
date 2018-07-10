@@ -1,7 +1,13 @@
 # The Designs of Test Cases
 
+## xCAT 2.14.3 sprint2
+* [Design of test case for xcat-inventory diff](Test-Design-of-xcat-inventory-diff)
+
 ## xCAT 2.14.3 sprint1
 * [Design of the tool which is used to do release process automatically](design_of_release_process_automated_tool)
+* [Design of test case for xcat-inventory option e](Test-Design-of-xcat-inventory-option-e)
+* [Design of test case for xcat-inventory sync version](Test-Design-of-xcat-inventory-sync-version)
+* [Design of test case for xcat-inventory save keys](Test-Design-of-xcat-inventory-save-keys)
 
 
 ## xCAT 2.14.2 sprint2
