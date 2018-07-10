@@ -6,7 +6,7 @@
 
 ## xCAT 2.14.2 sprint2
 * [Test Design of xcat-inventory osimage support environment variables](Test-Design-of-xcat-inventory-osimage-environment-variables-export-part)
-* [The Investigation of Release Process Automation](release-processs-automation-design)
+* [The Investigation of Release Process Automation](Release-processs-automation-investigation)
 
 ## xCAT 2.14.2 sprint1
 * [Test Design of xCAT High Availability](Function-Verification-Test-Design-of-xCAT-High-Availability)
