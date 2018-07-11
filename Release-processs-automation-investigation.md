@@ -39,11 +39,13 @@ Flow:
     N: not commit, go ahead
     E: exit
 7. Prompt to upload build to xcat.org (debug mode /upload mode/Exit)
-   debug mode: gives out debug information
-   upload mode: upload the build to xcat.org
+    Debug mode: gives out debug information
+    Upload mode: upload the build to xcat.org
+    Exit:exit 
 8. Go back to step 7?  Y/N ? 
    Y: got back to 7
    N:  go ahead
+   E: exit
 9. Prompt to link xcat-dep tar ball (Y/N/E)
    Y: find the link and gives out the message. Is this correct (Y/N)
        Y:confirm and go ahead.
@@ -51,22 +53,41 @@ Flow:
    N: go ahead 
    E: exit
 10. bump version in xcat-core  (Y/N/E)
-   Y: update xcat version
+   Y: update xcat version (git)
    N: go ahead
    E: exit
-11. 
+11. Edit README.rst (Y/N/E)
+   Y: update README.rst (git)
+   N: go ahead
+   E: exit
     
+12. tag branch (Y/N/E)
+   Y: tag (git)
+   N: go ahead
+   E: exit
+ 
+13. Sync xcat.org from master branch to stable branch
+     Y: sync (git)
+     N: go ahead
+     E: exit
 
+14. Update xCAT Offical Portal server to obtain the latest pages. 
+     Y: get stable branch (git)
+     N: go ahead
+     E: exit
 
+15. Run process on https://github.com/xcat2/xcat-core/releases/new
+     Y: run process on release page (restapi)
+     N: go ahead
+     E: exit
+
+16. Edit the sidebar News in the Wiki on xCAT github, to add a new entry for current release.
+     Y: edit page (restapi)
+     N: go ahead
+     E: exit
+
+17. end
 ```
-
-
-
-
-
-
-
-
 
 
 
