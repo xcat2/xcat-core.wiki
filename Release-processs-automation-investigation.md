@@ -26,9 +26,38 @@ Flow:
 1. Prompt to ask user to input the release number 
 2. Prompt to ask user to confirm Y/N?
 3. If no, exit, if yes, go ahead 
-4. Prompt to modify xcat.org download.html
-5. Prompt to modify xcat.org index.html
-6. 
+4. Prompt to modify xcat.org download.html (Y/N/E)
+    Y:  modify xcat.org, go ahead
+    N:  not modify xcat.org, go ahead
+    E: exit
+5. Prompt to modify xcat.org index.html (Y/N/E)
+    Y:  modify xcat.org, go ahead
+    N:  not modify xcat.org, go ahead
+    E: exit
+6. Display the change and prompt to confirm the commit Y/N/E?
+    Y: commit
+    N: not commit, go ahead
+    E: exit
+7. Prompt to upload build to xcat.org (debug mode /upload mode/Exit)
+   debug mode: gives out debug information
+   upload mode: upload the build to xcat.org
+8. Go back to step 7?  Y/N ? 
+   Y: got back to 7
+   N:  go ahead
+9. Prompt to link xcat-dep tar ball (Y/N/E)
+   Y: find the link and gives out the message. Is this correct (Y/N)
+       Y:confirm and go ahead.
+       N:go back to 9.
+   N: go ahead 
+   E: exit
+10. bump version in xcat-core  (Y/N/E)
+   Y: update xcat version
+   N: go ahead
+   E: exit
+11. 
+    
+
+
 ```
 
 
