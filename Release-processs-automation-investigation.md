@@ -5,7 +5,7 @@ This documentation describes to automate some of the release process steps to re
 
 When we release candidate build,  generally we do preparation work, then run the test, if the test passes, we update some documentation to finish the release process. The automation process will have 2 parts. One is before the test, the other one is after the test. So, the new release process have following steps.
 
-###1. Prepare RC.
+### 1. Prepare RC.
 ```
 Name: pre_release
 Usage: ./pre_release 
@@ -18,7 +18,7 @@ Flow:
 6. end
 ```
 
-###2. Release
+### 2. Release
 ```
 Name:go_release
 Usage: ./go_release
