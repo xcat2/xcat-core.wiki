@@ -12,29 +12,14 @@
 
 #### Highlighted Functions
 
-* [xcat-inventory osimage enhance phase4](https://github.com/xcat2/xcat-inventory/pull/28):
-  * [support #INCLUDE in pkglist, otherpkglist... ](https://github.com/xcat2/xcat-inventory/issues/32)
-  * [environment variable support for osimage object](https://github.com/xcat2/xcat-inventory/issues/46)
+* [xcat-inventory enhance phase4]
 
-* shared-data based xCAT MN HA
-  * [document](https://github.com/xcat2/xcat2-task-management/issues/125)
-  * scenario 1: [activate/deactivate](https://github.com/xcat2/xcat2-task-management/issues/126), [xcatha-setup](https://github.com/xcat2/xcat2-task-management/issues/137)
-  * [scripts enhance](https://github.com/xcat2/xcat2-task-management/issues/161)
-  * scenario 2: [setup HA cluster if a MN is using](https://github.com/xcat2/xcat2-task-management/issues/160)
+* shared-data based xCAT MN HA enhancement
 
-* redfish support framework:
-  [xcatcmd] --> [perl plugin](https://github.com/xcat2/xcat2-task-management/issues/157) --> [python plugin](https://github.com/xcat2/xcat2-task-management/issues/158)
-
-* gocons:
-  * [Verification for: etcd investigate and integrate with gocons](https://github.com/xcat2/xcat2-task-management/issues/51)
-  * [Investigate console broadcast mode](https://github.com/xcat2/xcat2-task-management/issues/159)
+* build service framework
 
 * xcat cluster setup:
   * image copy, mv, delete???
-
-* [xcat-test cases label prototype](https://github.com/xcat2/xcat2-task-management/issues/169)
-
-~~* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)~~
 
 ## xCAT Documentation
 
