@@ -6,7 +6,7 @@
 
 #### Operating System Support
 
-* ubuntu 18.04 Basic diskful/diskless deployment with [restrictions](https://github.com/xcat2/xcat2-task-management/issues/231)(Will be done in 2.14.3 release)
+* ubuntu 18.04 Basic diskful/diskless deployment with [restrictions](https://github.com/xcat2/xcat2-task-management/issues/231)(Will be enhanced in 2.14.3)
 * RHEL 6.10
 
 #### Highlighted Functions
