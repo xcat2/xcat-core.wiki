@@ -6,35 +6,34 @@
 
 #### Operating System Support
 
-* ubuntu 18.04
-* RHEL 6.10 (GA: 2018-06-19)
+* ubuntu 18.04 Basic diskful/diskless deployment with [restrictions](https://github.com/xcat2/xcat2-task-management/issues/231)(Will be done in 2.14.3 release)
+* RHEL 6.10
 
 #### Highlighted Functions
 
-* [xcat-inventory osimage enhance phase3](https://github.com/xcat2/xcat-inventory/pull/28):
+* secure root supporting
+
+  For diskful/diskless deployment, the root password hash is included in files that can be downloaded from http server. 
+  [`secureroot` attribute](https://xcat-docs.readthedocs.io/en/2.14.2/advanced/security/security.html#password-management) in `site` table provide a more secure method. 
+  * [secure root support for diskful](https://github.com/xcat2/xcat2-task-management/issues/178)
+  * [secure root support for diskless](https://github.com/xcat2/xcat2-task-management/issues/177)
+
+* xcat-inventory [v0.1.4](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.4):
+
+  `xcat-inventory` is a new command that xCAT team is working on to help System Administrators more easily managed xCAT configuration data into source control by import/exporting configuration to flat files.
+
+  Enhancement added:
   * [support #INCLUDE in pkglist, otherpkglist... ](https://github.com/xcat2/xcat-inventory/issues/32)
-  * [handle shared directory and file](https://github.com/xcat2/xcat-inventory/issues/41)
-  * leverage [xcat-cluster](https://github.ibm.com/vhu/xcat_clusters/) and [xcat-gitops/osimage](https://github.ibm.com/xcat-gitops/osimages/)
-
+  * [environment variable support for osimage object](https://github.com/xcat2/xcat-inventory/issues/46)
+  
 * shared-data based xCAT MN HA
-  * [document](https://github.com/xcat2/xcat2-task-management/issues/125)
-  * scenario 1: [activate/deactivate](https://github.com/xcat2/xcat2-task-management/issues/126), [xcatha-setup](https://github.com/xcat2/xcat2-task-management/issues/137)
-  * [scripts enhance](https://github.com/xcat2/xcat2-task-management/issues/161)
-  * scenario 2: [setup HA cluster if a MN is using](https://github.com/xcat2/xcat2-task-management/issues/160)
+  * [implement xcatha.py to setup, activate and deactivate xCAT MN](https://github.com/xcat2/xcat-extensions/blob/master/HA/README.rst)
 
-* redfish support framework:
-  [xcatcmd] --> [perl plugin](https://github.com/xcat2/xcat2-task-management/issues/157) --> [python plugin](https://github.com/xcat2/xcat2-task-management/issues/158)
+* gocons [v0.3.0](https://github.com/xcat2/goconserver/releases/tag/v0.3.0):
 
-* gocons:
-  * [Verification for: etcd investigate and integrate with gocons](https://github.com/xcat2/xcat2-task-management/issues/51)
-  * [Investigate console broadcast mode](https://github.com/xcat2/xcat2-task-management/issues/159)
-
-* xcat cluster setup:
-  * image copy, mv, delete???
-
-* [xcat-test cases label prototype](https://github.com/xcat2/xcat2-task-management/issues/169)
-
-~~* [xCAT integrate with Ansible](https://github.com/xcat2/xcat2-task-management/issues/55)~~
+  Enhancement added:
+  * enable etcd storage
+  * Break sequence
 
 ## xCAT Documentation
 
@@ -63,10 +62,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
 | IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 | IBM Power 750               |   RHEL 7.4             |
-| IBM Power 750               |   RHEL 6.9             |
+| IBM Power 750               |   RHEL 6.10            |
 | IBM Power 750               |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   RHEL 7.4             |
-| iDataPlex M4 DX360          |   RHEL 6.9             |
+| iDataPlex M4 DX360          |   RHEL 6.10            |
 | iDataPlex M4 DX360          |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
