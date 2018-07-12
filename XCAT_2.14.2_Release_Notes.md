@@ -6,7 +6,7 @@
 
 #### Operating System Support
 
-* ubuntu 18.04 Basic diskful/diskless deployment with [restrictions](https://github.com/xcat2/xcat2-task-management/issues/231)(Will be enhanced in 2.14.3)
+* ubuntu 18.04 Basic diskful/diskless deployment with [restrictions](https://github.com/xcat2/xcat2-task-management/issues/231) (Will be enhanced in 2.14.3)
 * RHEL 6.10
 
 #### Highlighted Functions
@@ -14,15 +14,15 @@
 * secure root supporting
 
   For diskful/diskless deployment, the root password hash is included in files that can be downloaded from http server. 
-  [`secureroot` attribute](https://xcat-docs.readthedocs.io/en/2.14.2/advanced/security/security.html#password-management) in `site` table provide a more secure method. 
+  [`secureroot`](https://xcat-docs.readthedocs.io/en/2.14.2/advanced/security/security.html#password-management) attribute in `site` table provides a more secure method. 
   * [secure root support for diskful](https://github.com/xcat2/xcat2-task-management/issues/178)
   * [secure root support for diskless](https://github.com/xcat2/xcat2-task-management/issues/177)
 
 * xcat-inventory [v0.1.4](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.4):
 
-  `xcat-inventory` is a new command that xCAT team is working on to help System Administrators more easily managed xCAT configuration data into source control by import/exporting configuration to flat files.
+  `xcat-inventory` is a new command that xCAT team is working on to help System Administrators manage xCAT configuration data with source control by importing/exporting configuration to flat files.
 
-  Enhancement added:
+  Enhancements added:
   * [support #INCLUDE in pkglist, otherpkglist... ](https://github.com/xcat2/xcat-inventory/issues/32)
   * [environment variable support for osimage object](https://github.com/xcat2/xcat-inventory/issues/46)
   
@@ -31,7 +31,7 @@
 
 * gocons [v0.3.0](https://github.com/xcat2/goconserver/releases/tag/v0.3.0):
 
-  Enhancement added:
+  Enhancements added:
   * enable etcd storage
   * Break sequence
 
@@ -79,6 +79,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
  
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
 
-[Issue #5057](https://github.com/xcat2/xcat-core/issues/5057) This issue cannot be reproduced, and the work around is : check the bmc state use `rflash <node> -l`, if the target firmware state is `Active(+)`, execute `rpower <node> boot` to reboot the host and let new firmware take effect.
+[Issue #5057](https://github.com/xcat2/xcat-core/issues/5057) This issue cannot be reproduced, and the work around is : check the bmc state using `rflash <node> -l`, if the target firmware state is `Active(+)`, execute `rpower <node> boot` to reboot the host and let new firmware take effect.
 
-[Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
+[Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previously created KVM guest
