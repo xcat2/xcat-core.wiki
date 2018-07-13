@@ -1,5 +1,3 @@
-# 2.14.2 Pre Release Notes (GA Target: 7/13/18)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
@@ -58,6 +56,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 |-----------------------------|------------------------|
 | IBM Power System AC922      |   RHEL-Alt 7.5         |
 | IBM Power S822LC for HPC    |   RHEL 7.5             |  
+| IBM Power S822LC for HPC    |   Ubuntu 18.04         | 
 | IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
 | IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
