@@ -57,18 +57,38 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | IBM Power System AC922      |   RHEL-Alt 7.5         |
 | IBM Power S822LC for HPC    |   RHEL 7.5             |  
 | IBM Power S822LC for HPC    |   Ubuntu 18.04         | 
-| IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
-| IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
+| IBM Power S822LC for HPC    |   Ubuntu 16.04.1       |
+| IBM Power S822LC for HPC    |   Ubuntu 14.04.4       |  
 | IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 | IBM Power 750               |   RHEL 6.10            |
 | IBM Power 750               |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   RHEL 6.10            |
 | iDataPlex M4 DX360          |   SLES 11 SP4          |
-| iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
+| iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
+
+[Issue #5365](https://github.com/xcat2/xcat-core/issues/5365) s_client: Option unknown option -no_ssl2
+
+[Issue #5336](https://github.com/xcat2/xcat-core/issues/5336) Unable to flash firmware on IBM OpenPower S822LC for Big Data, model 8001-12C 
+
+[Issue #5306](https://github.com/xcat2/xcat-core/issues/5306) Update xCAT Security Key to use RSA and stronger SHA-2 family hash: SHA512, SHA384, SHA256, and SHA224
+
+[Issue #5294](https://github.com/xcat2/xcat-core/issues/5294) Statelite provision hung at ``netbooting`` for rhels 6.10 in PPC64
+
+[Issue #5287](https://github.com/xcat2/xcat-core/issues/5287) xcat 2.14 is unable to recognize centos versions
+
+[Issue #5284](https://github.com/xcat2/xcat-core/issues/5284) kits addpkgs selects packages without respecting versions 
+
+[Issue #5278](https://github.com/xcat2/xcat-core/issues/5278) mysqlsetup -i hang when MN is using alias IP
+
+[Issue #5266](https://github.com/xcat2/xcat-core/issues/5266) Couldn't create bin/switchprobe from non-root user
+
+[Issue #5263](https://github.com/xcat2/xcat-core/issues/5263) Recording the Severity of log message into xCAT logs
+
+[Issue #5260](https://github.com/xcat2/xcat-core/issues/5260) chtab try to access /etc/xcat/*.sqlite by its own, but this does not work for non-root users
 
 ## Restrictions and Known Issues
 
