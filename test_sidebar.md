@@ -1,4 +1,5 @@
 ## News
+  * Jul 13, 2018: [xCAT 2.14.2](XCAT_2.14.2_Release_Notes) released.
   * Jun 01, 2018: [xCAT 2.14.1](XCAT_2.14.1_Release_Notes) released.
   * Apr 20, 2018: [xCAT 2.14](XCAT_2.14_Release_Notes) released.
   * Mar 14, 2018: [xCAT 2.13.11](XCAT_2.13.11_Release_Notes) released.
