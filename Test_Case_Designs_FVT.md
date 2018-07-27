@@ -2,6 +2,7 @@
 
 ## xCAT 2.14.3 sprint2
 * [Design of test case for xcat-inventory diff](Test-Design-of-xcat-inventory-diff)
+* [Design of test case for xcat-inventory support regular expression](Test-Design-of-xcat-inventory-regular-expression)
 
 ## xCAT 2.14.3 sprint1
 * [Design of the tool which is used to do release process automatically](design_of_release_process_automated_tool)
