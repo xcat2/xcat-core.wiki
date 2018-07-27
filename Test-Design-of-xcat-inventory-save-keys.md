@@ -8,6 +8,7 @@ The xcat inventory credential save design is under https://github.com/xcat2/xcat
 
 ### Affected files
 The follow files will be effected.
+```
     ├── etc
     │   └── xcat
     │       ├── ca
@@ -19,7 +20,7 @@ The follow files will be effected.
     └── root
         └── .xcat
             └── client-key.pem
-    
+```    
 ### Test steps
 1. backup all credential key files.
 2. Run "xcat-inventory export -t credential -d /tmp/credential" to save the files to directory /tmp/credential
