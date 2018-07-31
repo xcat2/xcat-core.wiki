@@ -6,17 +6,24 @@
 
 #### Operating System Support
 
-* [ubuntu 18.04 enhancement](https://github.com/xcat2/xcat2-task-management/issues/231)(Will be done in 2.14.3 release)
+* [ubuntu 18.04 enhancement](https://github.com/xcat2/xcat2-task-management/issues/231)
+* SLES 12.3 p8,p9, x86_64 diskless/diskful
 * RHEL 8.0
-* SLES 12.3
 
 #### Highlighted Functions
 
-* [xcat-inventory enhance phase4]
-
-* shared-data based xCAT MN HA enhancement
+* xcat-inventory enhance phase4
+  * enhancement:
+    * [build-in regular expression export support](https://github.com/xcat2/xcat-inventory/issues/74)
+    * [add option "-e" to pass environment variables for osimage](https://github.com/xcat2/xcat-inventory/issues/65)
+    * [store xCAT CA and keys](https://github.com/xcat2/xcat-inventory/pull/75)
+    * [compatibility between xcat version and xcat-inventory schema version](https://github.com/xcat2/xcat-inventory/issues/67)
+  * [The object `diff` function](https://github.com/xcat2/xcat-inventory/issues/7)
 
 * build service framework
+  * as a dev, we want to trigger special xcat build from [cli](https://github.com/xcat2/xcat2-task-management/issues/253)
+
+* shared-data based xCAT MN HA enhancement
 
 * xcat cluster setup:
   * image copy, mv, delete???
