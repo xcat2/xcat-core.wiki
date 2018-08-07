@@ -40,22 +40,22 @@ chdef <xcatha> -p postbootscripts="confignetwork -s,cfgha_mn -l <nfs_server>:<sh
 1. download `xcatha.py`, copy `xcatha.py` and `cfgha_mn` into `/install/postscripts`
 2. backup `xcatha1` and `xcatha2` node definition
 3. backup osimage definition `rhels7.4-ppc64le-install-compute`
-4. Modify xcatha1 and xcatha2 postbootscripts, configure physical ip as static IP using confignetwork -s
-5. provision diskfull xcatha1 and xcatha2 
-6. install xCAT in xcatha1 and xcatha2
-7. create /opt/xcat/share/xcat/tools/autotest/testcase/HA/hosts, contains: 2 HA nodes physical IP, VIP and hostname, control node 
-8. customize diskful osimage rhels7.4-ppc64le-install-compute, add /opt/xcat/share/xcat/tools/autotest/testcase/HA/hosts in synclists
-9. Modify xcatha1 and xcatha2 postbootscripts, append cfgha_mn in postbootscripts 
+4. Modify `xcatha1` and `xcatha2` postbootscripts, configure physical ip as static IP using `confignetwork -s`
+5. provision diskfull `xcatha1` and `xcatha2` 
+6. install xCAT in `xcatha1` and `xcatha2`
+7. create `/opt/xcat/share/xcat/tools/autotest/testcase/HA/hosts`, contains: 2 HA nodes physical IP, VIP and hostname, control node 
+8. customize diskful osimage `rhels7.4-ppc64le-install-compute`, add `/opt/xcat/share/xcat/tools/autotest/testcase/HA/hosts` in synclists
+9. Modify `xcatha1` and `xcatha2` postbootscripts, append `cfgha_mn` in postbootscripts 
 ```
 chdef <xcatha> -p postbootscripts="cfgha_mn -l <nfs_server>:<shared_data_dir> -i <vip>
 ```
-10. configure xcatha1 as standby HA MN node
-11. configure xcatha2 as standby HA MN node
-12. activate xcatha1 as primary HA MN
-13. import diskless osimage from xcatmn1 in xcatha1
-14. define xcatcn in xcatha1
-15. provision diskless xcatcn in xcatha1
-16. deactivate xcatha1 as standby HA MN
-17. activate xcatha2 as primary HA MN
-18. provision diskless xcatcn in xcatha2
+10. configure `xcatha1` as standby HA MN node
+11. configure `xcatha2` as standby HA MN node
+12. activate `xcatha1` as primary HA MN
+13. import diskless osimage from `xcatmn1` in `xcatha1`
+14. define `xcatcn` in `xcatha1`
+15. provision diskless `xcatcn` in `xcatha1`
+16. deactivate `xcatha1` as standby HA MN
+17. activate `xcatha2` as primary HA MN
+18. provision diskless `xcatcn` in `xcatha2`
 19. restore environment
