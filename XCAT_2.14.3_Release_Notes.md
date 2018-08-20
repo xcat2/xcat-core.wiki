@@ -6,24 +6,25 @@
 
 #### Operating System Support
 
-* [ubuntu 18.04 enhancement](https://github.com/xcat2/xcat2-task-management/issues/231)
-* SLES 12.3 p8,p9, x86_64 diskless/diskful
+* [Ubuntu 18.04 Enhancements](https://github.com/xcat2/xcat2-task-management/issues/231)
+* SLES 12.3
+    * Verified diskful/diskless provisioning on Power8, Power9, and x86_64 
 * RHEL 8.0
 
 #### Highlighted Functions
 
-* xcat-inventory enhance phase4
-  * enhancement:
-    * [build-in regular expression export support](https://github.com/xcat2/xcat-inventory/issues/74)
-    * [add option "-e" to pass environment variables for osimage](https://github.com/xcat2/xcat-inventory/issues/65)
-    * [store xCAT CA and keys](https://github.com/xcat2/xcat-inventory/pull/75)
-    * [compatibility between xcat version and xcat-inventory schema version](https://github.com/xcat2/xcat-inventory/issues/67)
-  * [The object `diff` function](https://github.com/xcat2/xcat-inventory/issues/7)
+* xcat-inventory Enhancement - Phase4
+  
+  * [Built-in Regular Expression Exporting](https://github.com/xcat2/xcat-inventory/issues/74)
+  * [Add "-e" option to pass ENV variables on osimages](https://github.com/xcat2/xcat-inventory/issues/65)
+  * [Source Control xCAT CA and Keys](https://github.com/xcat2/xcat-inventory/pull/75)
+  * [Compatibility between xCAT version and xcat-inventory Schema version](https://github.com/xcat2/xcat-inventory/issues/67)
+  * [The Object `diff` function](https://github.com/xcat2/xcat-inventory/issues/7)
 
-* build service framework
-  * as a dev, we want to trigger special xcat build from [cli](https://github.com/xcat2/xcat2-task-management/issues/253)
+* Build Service Framework 
+  * [Trigger special xCAT builds from Command Line](https://github.com/xcat2/xcat2-task-management/issues/253)
 
-* shared-data based xCAT MN HA enhancement
+* Shared-data based xCAT MN HA enhancement
 
 * xcat cluster setup:
   * image copy, mv, delete???
@@ -36,14 +37,14 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.14.2-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.2-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.14.2-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.2-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.14.3-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.3-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.14.3-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.3-ubuntu.tar.bz2)
 
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.14.2-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.2-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.14.2-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.2-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.14.3-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.3-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.14.3-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.3-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
