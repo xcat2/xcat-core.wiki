@@ -13,16 +13,18 @@
 
 #### Highlighted Functions
 
-* xcat-inventory Enhancement - Phase4
-  
-  * [Built-in Regular Expression Exporting](https://github.com/xcat2/xcat-inventory/issues/74)
-  * [Add "-e" option to pass ENV variables on osimages](https://github.com/xcat2/xcat-inventory/issues/65)
+* xcat-inventory Enhancement
+  * [The Object `diff` function](https://github.com/xcat2/xcat-inventory/pull/89)
+  * [Built-in Regular Expression Exporting](https://github.com/xcat2/xcat-inventory/pull/79)
+  * [Add "-e" option to pass ENV variables on osimages](https://github.com/xcat2/xcat-inventory/pull/70)
   * [Source Control xCAT CA and Keys](https://github.com/xcat2/xcat-inventory/pull/75)
-  * [Compatibility between xCAT version and xcat-inventory Schema version](https://github.com/xcat2/xcat-inventory/issues/67)
-  * [The Object `diff` function](https://github.com/xcat2/xcat-inventory/issues/7)
+  * [Compatibility between xCAT version and xcat-inventory Schema version](https://github.com/xcat2/xcat-inventory/pull/71)
 
-* Build Service Framework 
-  * [Trigger special xCAT builds from Command Line](https://github.com/xcat2/xcat2-task-management/issues/253)
+* performance issue fix for Large Scale Cluster
+  * high CPU utilization when starting xcatd on Service Node [Issue #5505](https://github.com/xcat2/xcat-core/issues/5505)
+  * `getopenbmccons` does not work efficiently [Issue #5507](https://github.com/xcat2/xcat-core/issues/5507)
+  * skip cumulus discovery if the static dhcp lease of switch already exists [Issue #5528](https://github.com/xcat2/xcat-core/issues/5528)
+  * skip switches which have no port connect to switchs and pdus for switch discovering [Issue #5527](https://github.com/xcat2/xcat-core/issues/5527)
 
 * Shared-data based xCAT MN HA enhancement
 
