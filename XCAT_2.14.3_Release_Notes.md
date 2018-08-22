@@ -30,6 +30,7 @@ uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
 * performance issue fix for Large Scale Cluster
   * high CPU utilization when starting xcatd on Service Node [Issue #5505](https://github.com/xcat2/xcat-core/issues/5505)
   * `getopenbmccons` does not work efficiently [Issue #5507](https://github.com/xcat2/xcat-core/issues/5507)
+  * `hierarchicalattrs` cause bad performance when querying nodes attributes [Issue #5534](https://github.com/xcat2/xcat-core/issues/5534)
   * skip cumulus discovery if the static dhcp lease of switch already exists [Issue #5528](https://github.com/xcat2/xcat-core/issues/5528)
   * skip switches which have no port connect to switchs and pdus for switch discovering [Issue #5527](https://github.com/xcat2/xcat-core/issues/5527)
 
@@ -55,19 +56,18 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
 | IBM Power System AC922      |   RHEL-Alt 7.5         |
+| IBM Power System AC922      |   Ubuntu 18.04         |
 | IBM Power S822LC for HPC    |   RHEL 7.5             |  
-| IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
-| IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
-| IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
-| IBM Power 750               |   RHEL 7.4             |
-| IBM Power 750               |   RHEL 6.9             |
+| IBM Power S822LC for HPC    |   Ubuntu 18.04         | 
+| IBM Power S822LC for HPC    |   Ubuntu 16.04.1       |  
+| IBM Power S822LC for HPC    |   SLES 12 SP3          |
+| IBM Power 750               |   RHEL 7.5             |
+| IBM Power 750               |   RHEL 6.10            |
 | IBM Power 750               |   SLES 11 SP4          |
-| iDataPlex M4 DX360          |   RHEL 7.4             |
-| iDataPlex M4 DX360          |   RHEL 6.9             |
-| iDataPlex M4 DX360          |   SLES 11 SP4          |
-| iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
-| iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
-| iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| iDataPlex M4 DX360          |   RHEL 7.5             |
+| iDataPlex M4 DX360          |   Ubuntu 18.04         |
+| iDataPlex M4 DX360          |   Ubuntu 16.04.1       | 
+| iDataPlex M4 DX360          |   SLES 12 SP3          |
 
 ## Key Issues Resolved
 
