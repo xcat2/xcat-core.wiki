@@ -13,6 +13,14 @@
 
 #### Highlighted Functions
 
+* xCAT GPG key updated
+```
+pub   4096R/CA548A47 2018-06-22 [expires: 2037-08-20]
+      Key fingerprint = F2A2 306F 7EB3 3463 487F  7B84 6858 3856 CA54 8A47
+uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
+sub   4096R/5619700D 2018-06-22 [expires: 2037-08-20]
+```
+
 * xcat-inventory Enhancement
   * [The Object `diff` function](https://github.com/xcat2/xcat-inventory/pull/89)
   * [Built-in Regular Expression Exporting](https://github.com/xcat2/xcat-inventory/pull/79)
@@ -25,11 +33,6 @@
   * `getopenbmccons` does not work efficiently [Issue #5507](https://github.com/xcat2/xcat-core/issues/5507)
   * skip cumulus discovery if the static dhcp lease of switch already exists [Issue #5528](https://github.com/xcat2/xcat-core/issues/5528)
   * skip switches which have no port connect to switchs and pdus for switch discovering [Issue #5527](https://github.com/xcat2/xcat-core/issues/5527)
-
-* Shared-data based xCAT MN HA enhancement
-
-* xcat cluster setup:
-  * image copy, mv, delete???
 
 ## xCAT Documentation
 
