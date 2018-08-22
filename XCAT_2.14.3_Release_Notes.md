@@ -34,6 +34,10 @@ uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
   * skip cumulus discovery if the static dhcp lease of switch already exists [Issue #5528](https://github.com/xcat2/xcat-core/issues/5528)
   * skip switches which have no port connect to switchs and pdus for switch discovering [Issue #5527](https://github.com/xcat2/xcat-core/issues/5527)
 
+* goconserver [v0.3.1](https://github.com/xcat2/goconserver/releases/tag/v0.3.1)
+  * [Support console broadcast mode](https://github.com/xcat2/goconserver/pull/45)
+  * [Fix the systemd unit file error](https://github.com/xcat2/goconserver/issues/24)
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
