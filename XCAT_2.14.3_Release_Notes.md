@@ -18,7 +18,6 @@
 pub   4096R/CA548A47 2018-06-22 [expires: 2037-08-20]
       Key fingerprint = F2A2 306F 7EB3 3463 487F  7B84 6858 3856 CA54 8A47
 uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
-sub   4096R/5619700D 2018-06-22 [expires: 2037-08-20]
 ```
 
 * xcat-inventory Enhancement
