@@ -74,7 +74,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## Key Issues Resolved
 [Issue #5517](https://github.com/xcat2/xcat-core/issues/5517) Comma-separated syncfiles lists not supported by packimage
 
-[Issue #5454](https://github.com/xcat2/xcat-core/issues/5454) rflash -d <dir> option fails to reboot Node Host/OS that is up/running
+[Issue #5454](https://github.com/xcat2/xcat-core/issues/5454) rflash -d \<dir\> option fails to reboot Node Host/OS that is up/running
 
 [Issue #5436](https://github.com/xcat2/xcat-core/issues/5436) xcatd starts conserver instead of goconserver on SNs
 
