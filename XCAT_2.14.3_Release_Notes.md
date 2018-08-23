@@ -6,11 +6,9 @@
 
 #### Operating System Support
 
-* [Ubuntu 18.04 Enhancements](https://github.com/xcat2/xcat2-task-management/issues/231)
+* Ubuntu 18.04
 * SLES 12.3
-    * Verified diskful/diskless provisioning on Power8, Power9, and x86_64 
-* RHEL 8.0
-
+  
 #### Highlighted Functions
 
 * xCAT GPG key updated
