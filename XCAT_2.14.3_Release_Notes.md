@@ -74,6 +74,23 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP3          |
 
 ## Key Issues Resolved
+[Issue #5517](https://github.com/xcat2/xcat-core/issues/5517) Comma-separated syncfiles lists not supported by packimage
+
+[Issue #5454](https://github.com/xcat2/xcat-core/issues/5454) rflash -d <dir> option fails to reboot Node Host/OS that is up/running
+
+[Issue #5436](https://github.com/xcat2/xcat-core/issues/5436) xcatd starts conserver instead of goconserver on SNs
+
+[Issue #5276](https://github.com/xcat2/xcat-core/issues/5276) rflash slow to respond and two operations can hang
+
+[Issue #5299](https://github.com/xcat2/xcat-core/issues/5299) rflash over a range using the directory option, ends early with no reason
+
+[Issue #5312](https://github.com/xcat2/xcat-core/issues/5312) rflash can not display error if firmware file upload has failed
+
+[Issue #5118](https://github.com/xcat2/xcat-core/issues/5118) SLES12.3 supporting issue
+
+[Issue #4014](https://github.com/xcat2/xcat-core/issues/4014) Command makedhcp failed silently when invalid mac address is used in node definition
+
+[Issue #3854](https://github.com/xcat2/xcat-core/issues/3854) CentOS7: missing wget in installation chroot blocks postinstallationscripts
 
 ## Restrictions and Known Issues
 
