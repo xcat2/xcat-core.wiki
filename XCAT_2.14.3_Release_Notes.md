@@ -29,7 +29,7 @@ uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
   * skip switches which have no port connect to switchs and pdus for switch discovering [Issue #5527](https://github.com/xcat2/xcat-core/issues/5527)
 
 * goconserver [v0.3.1](https://github.com/xcat2/goconserver/releases/tag/v0.3.1)
-  * [Support console broadcast mode](https://github.com/xcat2/goconserver/pull/45)
+  * [Support console broadcast mode](https://github.com/xcat2/goconserver/pull/45)(Restriction: [Not support hierarchy](https://github.com/xcat2/goconserver/issues/48))
   * [Fix the systemd unit file error](https://github.com/xcat2/goconserver/issues/24)
 
 ## xCAT Documentation
