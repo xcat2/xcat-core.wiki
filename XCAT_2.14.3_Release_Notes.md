@@ -18,12 +18,7 @@ pub   4096R/CA548A47 2018-06-22 [expires: 2037-08-20]
 uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
 ```
 
-* xcat-inventory Enhancement
-  * [The Object `diff` function](https://github.com/xcat2/xcat-inventory/pull/89)
-  * [Built-in Regular Expression Exporting](https://github.com/xcat2/xcat-inventory/pull/79)
-  * [Add "-e" option to pass ENV variables on osimages](https://github.com/xcat2/xcat-inventory/pull/70)
-  * [Source Control xCAT CA and Keys](https://github.com/xcat2/xcat-inventory/pull/75)
-  * [Compatibility between xCAT version and xcat-inventory Schema version](https://github.com/xcat2/xcat-inventory/pull/71)
+* [xcat-inventory 0.1.5 release](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.5) 
 
 * performance issue fix for Large Scale Cluster
   * high CPU utilization when starting xcatd on Service Node [Issue #5505](https://github.com/xcat2/xcat-core/issues/5505)
