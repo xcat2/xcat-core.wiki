@@ -16,7 +16,7 @@ pub   4096R/CA548A47 2018-06-22 [expires: 2037-08-20]
 uid                  xCAT Automatic Signing Key <xcat@cn.ibm.com>
 ```
 
-* [xcat-inventory 0.1.5 release](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.5) 
+* xcat-inventory [v0.1.5](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.5) 
   * [compatibility between xcat-inventory schema version and xCAT release](https://github.com/xcat2/xcat-inventory/issues/67)
   * [the default format of inventory file is changed to "yaml"](https://github.com/xcat2/xcat-inventory/issues/88)
   * [support new inventory type "credential"](https://github.com/xcat2/xcat-inventory/pull/75)
