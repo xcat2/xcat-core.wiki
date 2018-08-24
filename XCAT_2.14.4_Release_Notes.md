@@ -25,7 +25,7 @@
 
 * [Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)
   * [investigate to support other operations by build_xcat scripts](https://github.com/xcat2/xcat2-task-management/issues/259)
-    * [ ] multiple user
+    * [x] multiple user
     * [ ] del, list...
   * [Move xcat daily build to xcat-build framework](https://github.com/xcat2/xcat2-task-management/issues/277)
 
