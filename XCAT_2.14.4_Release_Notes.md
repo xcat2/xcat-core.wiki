@@ -6,25 +6,32 @@
 
 #### Operating System Support
  
-* RHEL 8.0 beta
+* RHEL 8.0 beta(2018-11-06 Beta)
 * RHEL7.6(10/8 RC, 10/30 GA)
 * ubuntu18.04.1
 * sles15 
 
 #### Highlighted Functions
 
-* xcat-inventory Enhancement - Phase4
-  
-  * [Built-in Regular Expression Exporting](https://github.com/xcat2/xcat-inventory/issues/74)
-  * [Add "-e" option to pass ENV variables on osimages](https://github.com/xcat2/xcat-inventory/issues/65)
-  * [Source Control xCAT CA and Keys](https://github.com/xcat2/xcat-inventory/pull/75)
-  * [Compatibility between xCAT version and xcat-inventory Schema version](https://github.com/xcat2/xcat-inventory/issues/67)
-  * [The Object `diff` function](https://github.com/xcat2/xcat-inventory/issues/7)
+* performance issue fix:
+  * [petitboot disjoint mode does not work during the service node booting](https://github.com/xcat2/xcat-core/issues/5536)
 
-* Build Service Framework 
-  * [Trigger special xCAT builds from Command Line](https://github.com/xcat2/xcat2-task-management/issues/253)
+* xcat-inventory Enhancement
+  * [`xcat-inventory diff` enhancement](https://github.com/xcat2/xcat-inventory/issues/92)
+  * [investigate xcat-inventory integration with git](https://github.com/xcat2/xcat-inventory/issues/94)
+  * [print human readable error message of inventory validation during import](https://github.com/xcat2/xcat-inventory/issues/91)
+  * [prototype of xcat-inventory support on IaC](https://github.com/xcat2/xcat-inventory/issues/95)
 
-* Shared-data based xCAT MN HA enhancement
+
+* [Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)
+  * [investigate to support other operations by build_xcat scripts](https://github.com/xcat2/xcat2-task-management/issues/259)
+    * [ ] multiple user
+    * [ ] del, list...
+  * [Move xcat daily build to xcat-build framework](https://github.com/xcat2/xcat2-task-management/issues/277)
+
+* [Shared-data based xCAT MN HA automate cases](https://github.com/xcat2/xcat2-task-management/issues/249)
+
+* [pickup user scenario in xcat-cluster repo](https://github.com/xcat2/xcat2-task-management/issues/262)
 
 * xcat cluster setup:
   * image copy, mv, delete???
