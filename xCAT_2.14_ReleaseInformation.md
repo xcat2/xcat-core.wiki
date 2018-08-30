@@ -4,7 +4,7 @@ High Level summary of completed and upcoming functions for xCAT 2.14.x.  See ind
 
 ### In Plan
 * RH7.6(2.14.4)
-* RH8 (RH8 Alpha-base OS support from RH7 MN): Remaining issue for [diskless](https://github.com/xcat2/xcat-core/pull/5567#issuecomment-417153190) [Diskfull]
+* RH8 (RH8 Alpha-base OS support from RH7 MN): Remaining issue for [diskless](https://github.com/xcat2/xcat-core/pull/5567#issuecomment-417153190)
 * sles15
 * Redfish 1.0 support
 
