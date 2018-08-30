@@ -3,14 +3,19 @@
 High Level summary of completed and upcoming functions for xCAT 2.14.x.  See individual release notes for more details. 
 
 ### In Plan
+* RH7.6(2.14.4)
+* RH8 (RH8 Alpha-base OS support from RH7 MN): Remaining issue for [diskless](https://github.com/xcat2/xcat-core/pull/5567#issuecomment-417153190) [Diskfull]
+* sles15
 * Redfish 1.0 support
-* ubuntu18.04(2.14.3)
-* Sles12.3(2.14.3)
+
+
 
 ### Completed 
 * RHV4.2(2.14.1)
 * RH7.5(2.14)
 * RH6.10(2.14.2)
+* ubuntu18.04(2.14.3)
+* Sles12.3(2.14.3)
 
 ## Release Schedule 
 
