@@ -7,7 +7,7 @@ The test is against xCAT version 2.14.4. The build of xCAT will be picked up fro
 
 1. Compare 2 inventory files
 
-* Create 2 inventory files, compared with the first one, the second need to contain content as below:
+* Create 2 inventory files, objects: ``node site osimage network``, compared with the first one, the second need to contain content as below:
 
     * Add/delete dict type data
     * Add/delete string from list data
@@ -15,17 +15,19 @@ The test is against xCAT version 2.14.4. The build of xCAT will be picked up fro
 
 * Compare these 2 files by ``xcat-inventory diff --files <file1> <file2>``
 
-* Check output whether contains diff string
+* Check output whether is same with prepared output file
 
 2. Compare 1 inventory with xCAT DB
 
-* Config one test node definition, export inventory file
+* Backup current inventory info
 
-* Change test node attribute by ``chdef``
+* Import inventory file to xCAT DB
 
 * Compare the inventory file exported withe xCAT DB by ``xcat-inventory diff --source <file>``
 
-* Check output whether contains diff string
+* Check output whether is same with prepared output file
+
+* Recover environment
 
 3. Compare 1 inventory with xCAT DB with ``--all`` option
 
