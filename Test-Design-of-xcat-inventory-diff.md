@@ -46,3 +46,5 @@ The test is against xCAT version 2.14.4. The build of xCAT will be picked up fro
 * Run ``xcat-inventory diff --files <file1> <file2> --source <file>``, check error message
 
 * Run ``xcat-inventory diff --filename <filename>``, check error message
+
+* Run ``xcat-inventory diff --files <no_exist_file> <file2>``, check error message
