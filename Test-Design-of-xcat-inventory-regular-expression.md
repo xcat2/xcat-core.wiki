@@ -21,29 +21,120 @@ The following table will be used in the test
 
 ```
 
-2.execute xcat-inventory export options
+2.execute xcat-inventory export with correct options
+```
+[root@c910f03c01p13 ~]# xcat-inventory export  -t node -o testnodes -f /tmp/export/nics.yaml --format yaml
+The inventory data has been dumped to /tmp/export/nics.yaml
+```
+3. check if inventory data is correct in /tmp/export/nics.yaml
+```
+[root@c910f03c01p13 ~]# cat /tmp/export/nics.yaml
+node:
+  testnodes:
+    device_type: server
+    network_info:
+      nics:
+        ib0:
+          hostnamesuffixes:
+          - ib
+          ips: '|(.)(..)n(..)|ib0!(ipadd(10,41,0,100,dim2idx(a2idx($1),36,$2,18,$3),2,1))|'
+          networks:
+          - ipoib
+          type:
+          - Infiniband
+    obj_type: group
+    role: compute
+schema_version: '1.0'
+
+#Version 2.14.3 (git commit 7b7d9ab67589afec1ba58cd5138154290c529c0e, built Tue 
 ```
 
+4. execute xcat-inventory with correct options
+```
+[root@c910f03c01p13 ~]# xcat-inventory export  -t node -o testnodes -f /tmp/export/nics.json --format json
+The inventory data has been dumped to /tmp/export/nics.json
 
 ```
 
-3. create correct files for synclist, otherpkglist, pkglist and postinstall
-
-4. Place the packages under correct directory under ohterpkgdir, pkgdir
-
-5. run import to  get the osimage definition.
+5. check /tmp/export/nics.json is correct
 ```
-[root@c910f03c05k21 rhels]# export GITREPO="/opt/xcat/share/xcat/tools/autotest/testcase/xcat-inventory/templates/environment/gitrepo",export SWDIR="/opt/xcat/share/xcat/tools/autotest/testcase/xcat-inventory/templates/environment/swdir",xcat-inventory import -f /opt/xcat/share/xcat/tools/autotest/testcase/xcat-inventory/templates/environment/test.environments.osimage.update.yaml
+[root@c910f03c01p13 ~]# cat /tmp/export/nics.json
+{
+    "node": {
+        "testnodes": {
+            "device_type": "server",
+            "network_info": {
+                "nics": {
+                    "ib0": {
+                        "hostnamesuffixes": [
+                            "ib"
+                        ],
+                        "ips": "|(.)(..)n(..)|ib0!(ipadd(10,41,0,100,dim2idx(a2idx($1),36,$2,18,$3),2,1))|",
+                        "networks": [
+                            "ipoib"
+                        ],
+                        "type": [
+                            "Infiniband"
+                        ]
+                    }
+                }
+            },
+            "obj_type": "group",
+            "role": "compute"
+        }
+    },
+    "schema_version": "1.0"
+}
+#Version 2.14.3 (git commit 7b7d9ab67589afec1ba58cd5138154290c529c0e, built Tue Aug 21 07:16:00 EDT 2018)
 ```
-6. run following command
+6. remove nics table and to run import options
 ```
-[root@c910f03c05k21 rhels]# xcat-inventory export  -t osimage -o test.environments.osimage -f /tmp/export/test.environments.osimage.yaml --format yaml
+[root@c910f03c01p13 ~]# tabdump nics
+#node,nicips,nichostnamesuffixes,nichostnameprefixes,nictypes,niccustomscripts,nicnetworks,nicaliases,nicextraparams,nicdevices,nicsadapter,comments,disable
+
 ```
 
-7. compare if the 2 yaml files are the same file.
+7. run xcat-inventory import with correct options
 ```
-[root@c910f03c05k21 rhels]#diff -y  /opt/xcat/share/xcat/tools/autotest/testcase/xcat-inventory/templates/environment/test.environments.osimage.update.yaml /tmp/export/test.environments.osimage.yaml --ignore-blank-lines  -I "^#"
+[root@c910f03c01p13 ~]# xcat-inventory import  -t node -o testnodes -f /tmp/export/nics.json
+loading inventory date in "/tmp/export/nics.json"
+start to import "node" type objects
+ preprocessing "node" type objects
+ writting "node" type objects
+Inventory import successfully!
 ```
 
+8. Check nics table is correctly imported
+```
+[root@c910f03c01p13 ~]# tabdump nics
+#node,nicips,nichostnamesuffixes,nichostnameprefixes,nictypes,niccustomscripts,nicnetworks,nicaliases,nicextraparams,nicdevices,nicsadapter,comments,disable
+"testnodes","|(.)(..)n(..)|ib0!(ipadd(10,41,0,100,dim2idx(a2idx($1),36,$2,18,$3),2,1))|","ib0!ib",,"ib0!Infiniband",,"ib0!ipoib",,,,,,
 
+```
+9. Remove nics table
+```
+[root@c910f03c01p13 ~]# xcat-inventory import  -t node -o testnodes -f /tmp/export/nics.yaml
+loading inventory date in "/tmp/export/nics.yaml"
+start to import "node" type objects
+ preprocessing "node" type objects
+ writting "node" type objects
+Inventory import successfully!
+```
 
+10. run xcat-inventory import with correct options
+```
+[root@c910f03c01p13 ~]# xcat-inventory import  -t node -o testnodes -f /tmp/export/nics.json
+loading inventory date in "/tmp/export/nics.json"
+start to import "node" type objects
+ preprocessing "node" type objects
+ writting "node" type objects
+Inventory import successfully!
+```
+
+8. Check nics table is correctly imported
+```
+[root@c910f03c01p13 ~]# tabdump nics
+#node,nicips,nichostnamesuffixes,nichostnameprefixes,nictypes,niccustomscripts,nicnetworks,nicaliases,nicextraparams,nicdevices,nicsadapter,comments,disable
+"testnodes","|(.)(..)n(..)|ib0!(ipadd(10,41,0,100,dim2idx(a2idx($1),36,$2,18,$3),2,1))|","ib0!ib",,"ib0!Infiniband",,"ib0!ipoib",,,,,,
+
+```
