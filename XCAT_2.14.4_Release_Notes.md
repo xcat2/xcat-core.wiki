@@ -15,6 +15,7 @@
 
 * performance issue fix:
   * [petitboot disjoint mode does not work during the service node booting](https://github.com/xcat2/xcat-core/issues/5536)
+  * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
 
 * xcat-inventory Enhancement
   * [`xcat-inventory diff` enhancement](https://github.com/xcat2/xcat-inventory/issues/92)
