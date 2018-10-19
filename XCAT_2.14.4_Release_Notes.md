@@ -6,7 +6,7 @@
  
 * RHEL7.6 RC
 * ubuntu18.04.1
-* SELS15 diskful deploy from SLES 12.3 Management Node
+* SELS15 diskful deploy from SLES 12.3 Management Node[Beta]
   * [Deploy SLES15 x86_64/ppc64le diskful CN form SLES12.3 MN](https://github.com/xcat2/xcat2-task-management/issues/293)
 
 
