@@ -1,15 +1,11 @@
-# 2.14.4 Pre Release Notes (GA Target: 10/19/18)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
 
 #### Operating System Support
  
-* RHEL 8.0 beta(2018-11-06 Beta)
-* RHEL7.6(10/8 RC, 10/30 GA)
+* RHEL7.6 RC
 * ubuntu18.04.1
-* sles15 
 
 #### Highlighted Functions
 
@@ -17,25 +13,8 @@
   * [petitboot disjoint mode does not work during the service node booting](https://github.com/xcat2/xcat-core/issues/5536)
   * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
 
-* xcat-inventory Enhancement
-  * [`xcat-inventory diff` enhancement](https://github.com/xcat2/xcat-inventory/issues/92)
-  * [investigate xcat-inventory integration with git](https://github.com/xcat2/xcat-inventory/issues/94)
-  * [print human readable error message of inventory validation during import](https://github.com/xcat2/xcat-inventory/issues/91)
-  * [prototype of xcat-inventory support on IaC](https://github.com/xcat2/xcat-inventory/issues/95)
-
-
-* [Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)
-  * [investigate to support other operations by build_xcat scripts](https://github.com/xcat2/xcat2-task-management/issues/259)
-    * [x] multiple user
-    * [ ] del, list...
-  * [Move xcat daily build to xcat-build framework](https://github.com/xcat2/xcat2-task-management/issues/277)
-
-* [Shared-data based xCAT MN HA automate cases](https://github.com/xcat2/xcat2-task-management/issues/249)
-
-* [pickup user scenario in xcat-cluster repo](https://github.com/xcat2/xcat2-task-management/issues/262)
-
-* xcat cluster setup:
-  * image copy, mv, delete???
+* SELS 15 diskful deploy from SLES 12.3 Management Node
+  * [Deploy SLES 15 x86_64/ppc64le diskful CN form SLES 12.3 MN](https://github.com/xcat2/xcat2-task-management/issues/293)
 
 ## xCAT Documentation
 
@@ -45,14 +24,14 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.14.3-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.3-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.14.3-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.3-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.14.4-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.4-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.14.4-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.4-ubuntu.tar.bz2)
 
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.14.3-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.3-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.14.3-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.3-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.14.4-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.4-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.14.4-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.4-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
