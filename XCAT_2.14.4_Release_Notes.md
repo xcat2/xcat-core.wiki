@@ -6,15 +6,9 @@
  
 * RHEL7.6 RC
 * ubuntu18.04.1
+* SELS15 diskful deploy from SLES 12.3 Management Node
+  * [Deploy SLES15 x86_64/ppc64le diskful CN form SLES12.3 MN](https://github.com/xcat2/xcat2-task-management/issues/293)
 
-#### Highlighted Functions
-
-* performance issue fix:
-  * [petitboot disjoint mode does not work during the service node booting](https://github.com/xcat2/xcat-core/issues/5536)
-  * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
-
-* SELS 15 diskful deploy from SLES 12.3 Management Node
-  * [Deploy SLES 15 x86_64/ppc64le diskful CN form SLES 12.3 MN](https://github.com/xcat2/xcat2-task-management/issues/293)
 
 ## xCAT Documentation
 
@@ -53,6 +47,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
+[Issue #5536](https://github.com/xcat2/xcat-core/issues/5536) petitboot disjoint mode does not work during the service node booting
 
 ## Restrictions and Known Issues
 
