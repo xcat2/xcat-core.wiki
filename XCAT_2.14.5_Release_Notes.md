@@ -14,28 +14,29 @@
 #### Highlighted Functions
 
 * performance issue fix:
-  * [petitboot disjoint mode does not work during the service node booting](https://github.com/xcat2/xcat-core/issues/5536)
   * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
 
-* xcat-inventory Enhancement
-  * [`xcat-inventory diff` enhancement](https://github.com/xcat2/xcat-inventory/issues/92)
-  * [investigate xcat-inventory integration with git](https://github.com/xcat2/xcat-inventory/issues/94)
-  * [print human readable error message of inventory validation during import](https://github.com/xcat2/xcat-inventory/issues/91)
-  * [prototype of xcat-inventory support on IaC](https://github.com/xcat2/xcat-inventory/issues/95)
+* xcat-core enhancement:
+  * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
+  * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
+  * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
+  * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629)
 
+* xcat-inventory Enhancement
+  * key bug fixing [Issue 139](https://github.com/xcat2/xcat-inventory/issues/139) [Issue 85](https://github.com/xcat2/xcat-inventory/issues/85)
+  * multiple key
+    * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
+    * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
+  * [new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)
+ 
 
 * [Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)
-  * [investigate to support other operations by build_xcat scripts](https://github.com/xcat2/xcat2-task-management/issues/259)
-    * [x] multiple user
-    * [ ] del, list...
-  * [Move xcat daily build to xcat-build framework](https://github.com/xcat2/xcat2-task-management/issues/277)
+  * [set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)
+  * [build xcat-dep in the new build framework](https://github.com/xcat2/xcat2-task-management/issues/332)
 
-* [Shared-data based xCAT MN HA automate cases](https://github.com/xcat2/xcat2-task-management/issues/249)
-
-* [pickup user scenario in xcat-cluster repo](https://github.com/xcat2/xcat2-task-management/issues/262)
-
-* xcat cluster setup:
-  * image copy, mv, delete???
+* HPC-devops
+  * [osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)
+  * [osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)
 
 ## xCAT Documentation
 
