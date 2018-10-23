@@ -8,7 +8,6 @@
  
 * RHEL 8.0 beta(2018-11-06 Beta)
 * RHEL7.6(10/8 RC, 10/30 GA)
-* ubuntu18.04.1
 * sles15 
 
 #### Highlighted Functions
