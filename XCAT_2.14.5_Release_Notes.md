@@ -22,7 +22,9 @@
   * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629)
 
 * xcat-inventory Enhancement
-  * key bug fixing [Issue 139](https://github.com/xcat2/xcat-inventory/issues/139) [Issue 85](https://github.com/xcat2/xcat-inventory/issues/85)
+  * key bug fixing 
+    * [Issue_139](https://github.com/xcat2/xcat-inventory/issues/139) 
+    * [Issue_85](https://github.com/xcat2/xcat-inventory/issues/85)
   * multiple key
     * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
     * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
