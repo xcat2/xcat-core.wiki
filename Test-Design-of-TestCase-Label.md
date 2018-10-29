@@ -49,6 +49,7 @@ Vertical dimension labels decides the running order of cases. As long as follow 
 |5|cn_bmc_ready|rpower_*|
 | |cn_os_ready|xdcp_*|
 |6|others|nodeset_cmd|
+|7|ci_test|test case for ci regression|
 
 There are some rules for vertical dimension labels
 * It is mandatory label. That means one cases must have **ONE and ONLY ONE** label in above table and belong to one specific level.
@@ -94,7 +95,7 @@ Horizontal dimension labels decides the category of cases. User can filter some 
 ``dhcp``,``dns``,``parallel_cmds``,``postscripts``,``network``,``packaging``,``updatenode``,``file-sync``   
 ``go-xcat``,``console``,``discovery``,``migration``,``go-coserver``,``scaling``,``security``,``virtualization``      
 ``GPU``,``PDU``,``IB``,``Switch``,``cumulus``,``firmware``
-``HA``,``xcatprobe``,``performance``,``docker``,``restapi``,``KIT``
+``HA``,``xcatprobe``,``performance``,``docker``,``restapi``,``KIT``,``wait_fix``
 
 For example:
      
