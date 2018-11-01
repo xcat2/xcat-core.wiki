@@ -96,7 +96,8 @@ Horizontal dimension labels decides the category of cases. User can filter some 
 ``go-xcat``,``console``,``discovery``,``migration``,``go-coserver``,``scaling``,``security``,``virtualization``      
 ``GPU``,``PDU``,``IB``,``Switch``,``cumulus``,``firmware``
 ``HA``,``xcatprobe``,``performance``,``docker``,``restapi``,``KIT``,``wait_fix``,``xcatdebugmode``,``syncline``
-For example:
+
+  For example:
      
 * If need to test hardware control for p9 physical machine and the test environment has been set up by yourself, filter all related cases out by ``hctrl_general`` and ``hctrl_openbmc``.
 
