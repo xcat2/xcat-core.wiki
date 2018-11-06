@@ -26,6 +26,6 @@ High Level summary of completed and upcoming functions for xCAT 2.14.x.  See ind
 | 2.14.1        | Jun 1, 2018  | [xCAT 2.14.1 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.1_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/37?closed=1) |
 | 2.14.2        | Jul 13, 2018  | [xCAT 2.14.2 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/39?closed=1) |
 | 2.14.3        | Aug 24, 2018  | [xCAT 2.14.3 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/40?closed=1) |
-| 2.14.4        | Oct 19, 2018 ~~Oct 5, 2018~~  | [xCAT 2.14.4 Pre-Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.4_Release_Notes) | TBD |
-| 2.14.5        | Dec 14, 2018 ~~Nov 16, 2018~~  | TBD | TBD |
+| 2.14.4        | Oct 19, 2018 Oct 19, 2018  | [xCAT 2.14.4 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.4_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/41?closed=1) |
+| 2.14.5        | Dec 14, 2018 ~~Nov 16, 2018~~  | [xCAT 2.14.5 Pre-Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.5_Release_Notes) | TBD |
 | 2.14.6        | Jan 25, 2019 ~~Dec 28, 2018~~  | TBD | TBD |
