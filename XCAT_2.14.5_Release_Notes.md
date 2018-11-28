@@ -1,4 +1,4 @@
-# 2.14.5 Pre Release Notes (GA Target: 12/14/18)
+# 2.14.5 Pre Release Notes (GA Target: 12/07/18)
 
 ## Highlighted Functions and Changes in Behavior
 
