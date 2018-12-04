@@ -14,6 +14,8 @@
 
 * performance issue fix:
   * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
+  * site.httpport configuration support(restriction: [VMs/LPARs on Power using grub2 can not support specified httpport](https://github.com/xcat2/xcat-core/issues/5869))
+  * [refine xcat CN provisioning syslogs](https://github.com/xcat2/xcat-core/issues/5611)
 
 * xcat-core enhancement:
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
