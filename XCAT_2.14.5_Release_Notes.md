@@ -19,7 +19,7 @@
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
   * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
   * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
-  * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629)(restriction: [VMs/LPARs on Power using bootloader grub2 can not support specified httpport](https://github.com/xcat2/xcat-core/issues/5869))
+  * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629) restriction: [Ubuntu can not support specified httpport on **Power LPARs/VMs**](https://github.com/xcat2/xcat-core/issues/5869)
 
 * xcat-inventory Enhancement
   * key bug fixing 
