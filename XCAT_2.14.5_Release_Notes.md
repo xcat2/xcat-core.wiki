@@ -14,14 +14,12 @@
 
 * performance issue fix:
   * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
-  * site.httpport configuration support(restriction: [VMs/LPARs on Power using grub2 can not support specified httpport](https://github.com/xcat2/xcat-core/issues/5869))
-  * [refine xcat CN provisioning syslogs](https://github.com/xcat2/xcat-core/issues/5611)
 
 * xcat-core enhancement:
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
   * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
   * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
-  * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629)
+  * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629)(restriction: [VMs/LPARs on Power using bootloader grub2 can not support specified httpport](https://github.com/xcat2/xcat-core/issues/5869))
 
 * xcat-inventory Enhancement
   * key bug fixing 
@@ -30,6 +28,7 @@
   * multiple key
     * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
     * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
+  * [support yaml files for environment variables](https://github.com/xcat2/xcat-inventory/issues/149)
   * [new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)
  
 
@@ -40,6 +39,7 @@
 * HPC-devops
   * [osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)
   * [osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)
+  * [osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)
 
 ## xCAT Documentation
 
