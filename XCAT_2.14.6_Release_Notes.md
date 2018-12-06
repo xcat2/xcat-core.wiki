@@ -1,4 +1,4 @@
-# 2.14.6 Pre Release Notes (GA Target: TBD)
+# 2.14.6 Pre Release Notes (GA Target: 01/25/2019)
 
 ## Highlighted Functions and Changes in Behavior
 
