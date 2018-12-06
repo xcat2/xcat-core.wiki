@@ -11,32 +11,30 @@
 
 #### Highlighted Functions
 
-* performance issue fix:
-  * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
+* xcat-core enhancement
+  * [containerize xCAT](https://github.com/xcat2/xcat2-task-management/issues/405)
+    * _subtasks here 1, 2, ..._
+  * [RH8 beta support](https://github.com/xcat2/xcat2-task-management/issues/369)
+    * _xCAT on RH8 beta ppc64le, xcat-core packaging, xcat-dep packaging, ..._
+  * new xcat daemon
+    * db interface
+    * api server?
+  * redfish?
 
-* xcat-core enhancement:
-
-  * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629) restriction: [Ubuntu can not support specified httpport on **Power LPARs/VMs**](https://github.com/xcat2/xcat-core/issues/5869)
-
-* xcat-inventory Enhancement
-  * key bug fixing 
-    * [Issue_139](https://github.com/xcat2/xcat-inventory/issues/139) 
-    * [Issue_85](https://github.com/xcat2/xcat-inventory/issues/85)
-  * multiple key
-    * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
-    * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
-  * [support yaml files for environment variables](https://github.com/xcat2/xcat-inventory/issues/149)
+* xcat-inventory enhancement
+  * [xcat-inventory apply prototype?](https://github.com/xcat2/xcat-inventory/issues/150)
   * [new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)
  
-
-* [Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)
-  * [set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)
-  * [build xcat-dep in the new build framework](https://github.com/xcat2/xcat2-task-management/issues/332)
+* ~~[Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)~~
+  * ~~[set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)~~
+  * ~~[build xcat-dep in the new build framework](https://github.com/xcat2/xcat2-task-management/issues/332)~~
 
 * HPC-devops
-  * [osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)
-  * [osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)
-  * [osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)
+  * ~~[osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)~~
+  * ~~[osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)~~
+  * ~~[osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)~~
+  * build powerAI1.5.4+edi docker image?
+  * OS+epel+conda+pip offline repo??
 
 ## xCAT Documentation
 
