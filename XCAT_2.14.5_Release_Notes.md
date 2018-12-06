@@ -58,18 +58,17 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 |-----------------------------|------------------------|
 | IBM Power System AC922      |   RHEL-Alt 7.6         |
 | IBM Power S822LC for HPC    |   RHEL 7.6             |  
-| IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
-| IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
-| IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| IBM Power S822LC for HPC    |   Ubuntu 16.04.5       | 
+| IBM Power S822LC for HPC    |   Ubuntu 18.04.1       | 
+| IBM Power S822LC for HPC    |   SLES 12 SP3          |
 | IBM Power 750               |   RHEL 7.6             |
-| IBM Power 750               |   RHEL 6.9             |
+| IBM Power 750               |   RHEL 6.10            |
 | IBM Power 750               |   SLES 11 SP4          |
 | iDataPlex M4 DX360          |   RHEL 7.6             |
-| iDataPlex M4 DX360          |   RHEL 6.9             |
-| iDataPlex M4 DX360          |   SLES 11 SP4          |
-| iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
-| iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
-| iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| iDataPlex M4 DX360          |   SLES 12 SP3          |
+| iDataPlex M4 DX360          |   Ubuntu 16.04.5       | 
+| iDataPlex M4 DX360          |   Ubuntu 18.04.1       |
+
 
 ## Key Issues Resolved
 
