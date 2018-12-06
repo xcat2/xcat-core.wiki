@@ -4,12 +4,6 @@
 
 ### Features
 
-#### Operating System Support
- 
-* RHEL 8.0 beta(2018-11-06 Beta)
-* RHEL7.6(10/8 RC, 10/30 GA)
-* sles15 
-
 #### Highlighted Functions
 
 * performance issue fix:
