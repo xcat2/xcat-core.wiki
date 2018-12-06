@@ -16,13 +16,14 @@
   * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629) restriction: [Ubuntu can not support specified httpport on **Power LPARs/VMs**](https://github.com/xcat2/xcat-core/issues/5869)
 
 * xcat-inventory Enhancement
-  * key bug fixing 
-    * [Issue_139](https://github.com/xcat2/xcat-inventory/issues/139) 
-    * [Issue_85](https://github.com/xcat2/xcat-inventory/issues/85)
   * multiple key
     * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
     * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
   * [support yaml files for environment variables](https://github.com/xcat2/xcat-inventory/issues/149)
+
+* goconserver [v0.3.2](https://github.com/xcat2/goconserver/releases/tag/v0.3.2)
+  * [goconserver need to be restart after upgraded](https://github.com/xcat2/goconserver/issues/49)
+  * [goconserver missing `\n` at the end of the logged messages](https://github.com/xcat2/goconserver/issues/52)
 
 ## xCAT Documentation
 
