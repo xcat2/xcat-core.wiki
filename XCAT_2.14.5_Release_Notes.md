@@ -23,17 +23,6 @@
     * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
     * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
   * [support yaml files for environment variables](https://github.com/xcat2/xcat-inventory/issues/149)
-  * [new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)
- 
-
-* [Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)
-  * [set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)
-  * [build xcat-dep in the new build framework](https://github.com/xcat2/xcat2-task-management/issues/332)
-
-* HPC-devops
-  * [osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)
-  * [osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)
-  * [osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)
 
 ## xCAT Documentation
 
@@ -71,6 +60,27 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 
 ## Key Issues Resolved
+[Issue #5785](https://github.com/xcat2/xcat-core/issues/5785) Cumulus Switches get wrong master for static management IP address configuration
+
+[Issue #5761](https://github.com/xcat2/xcat-core/issues/5761) lsdef -l -t group hang with 100% CPU in large size cluster
+
+[Issue #5755](https://github.com/xcat2/xcat-core/issues/5755) synclist: EXECUTE{ALWAYS} ignore noderange
+
+[Issue #5740](https://github.com/xcat2/xcat-core/issues/5740) Installing `xCAT-genesis-base` will remove files provided by `xCAT-genesis-scripts`
+
+[Issue #5734](https://github.com/xcat2/xcat-core/issues/5734) nodeset failed to put vmlinuz into correct location for ubuntu16.04.5 x86
+
+[Issue #5721](https://github.com/xcat2/xcat-core/issues/5721) xCAT-client rpm seems to depend on xCAT-server
+
+[Issue #5712](https://github.com/xcat2/xcat-core/issues/5712) Kdump can not work correctly in rhels7.6 and rhels7.6-alt
+
+[Issue #5644](https://github.com/xcat2/xcat-core/issues/5644) ./otherpkgs: line 931: /usr/bin/logger: Argument list too long
+
+[Issue #5564](https://github.com/xcat2/xcat-core/issues/5564) restart goconserver after yum update to prevent > Unknown lvalue ‘After’ in section ‘Service’
+
+[Issue #5497](https://github.com/xcat2/xcat-core/issues/5497) add rinstall option to skip rebuilding initrd when osdistroupdate/netdrivers is used
+
+[Issue #5209](https://github.com/xcat2/xcat-core/issues/5209) Unable to find pxelinux.0 when attempting to use nodeset
 
 ## Restrictions and Known Issues
 
