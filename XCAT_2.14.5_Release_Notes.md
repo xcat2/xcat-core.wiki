@@ -1,5 +1,3 @@
-# 2.14.5 Pre Release Notes (GA Target: 12/07/18)
-
 ## Highlighted Functions and Changes in Behavior
 
 ### Features
@@ -9,7 +7,7 @@
 * performance issue fix:
   * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
 
-* xcat-core enhancement:
+* xcat-core enhancement [v0.1.6](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.6)
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
   * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
   * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
