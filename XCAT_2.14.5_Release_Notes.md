@@ -4,10 +4,8 @@
 
 #### Highlighted Functions
 
-* performance issue fix:
-  * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
-
 * xcat-core enhancement
+  * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
   * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
   * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
