@@ -7,13 +7,13 @@
 * performance issue fix:
   * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
 
-* xcat-core enhancement [v0.1.6](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.6)
+* xcat-core enhancement
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
   * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
   * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
   * [Add site:key=httpport to scripts](https://github.com/xcat2/xcat-core/issues/2629) restriction: [Ubuntu can not support specified httpport on **Power LPARs/VMs**](https://github.com/xcat2/xcat-core/issues/5869)
 
-* xcat-inventory Enhancement
+* xcat-inventory Enhancement [v0.1.6](https://github.com/xcat2/xcat-inventory/releases/tag/v0.1.6)
   * multiple key
     * [store passwd table](https://github.com/xcat2/xcat-inventory/issues/86)
     * [switch table export](https://github.com/xcat2/xcat-inventory/issues/140)
