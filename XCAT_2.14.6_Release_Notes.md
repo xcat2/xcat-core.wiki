@@ -6,24 +6,35 @@
 
 #### Operating System Support
  
-* RHEL 8.0 beta(2018-11-06 Beta)
-* sles15 
+* RHEL 8.0 beta
+  * Flat xCAT cluster setup, xCATd on MN, dependencies, packages, scripts: net, osdeploy, ssh, ntp, pkgs installation, syslogs
+  * hierarchical cluster, SN setup, scripts: servicenode configuration.
+  * use checklist to verify the support issues
+
+* sles15
+  * N/A
 
 #### Highlighted Functions
 
 * xcat-core enhancement
   * [containerize xCAT](https://github.com/xcat2/xcat2-task-management/issues/405)
-    * _subtasks here 1, 2, ..._
+    * [xcat-docker centos image](https://github.com/xcat2/xcat-core/issues/5867)
+    * [xcat-docker ubuntu image](https://github.com/xcat2/xcat2-task-management/issues/507)
+    * [build and test script for the images](https://github.com/xcat2/xcat2-task-management/issues/508)
+    * create documents
   * [RH8 beta support](https://github.com/xcat2/xcat2-task-management/issues/369)
     * _xCAT on RH8 beta ppc64le, xcat-core packaging, xcat-dep packaging, ..._
-  * new xcat daemon
-    * db interface
-    * api server?
-  * redfish?
+  * new xcat daemon ==> sprint2
+    * [prototype](https://github.com/xcat2/xcat2-task-management/issues/510)
+    * [new xcat daemon based on confluent, confluent plan pickup and discussion](https://github.com/xcat2/xcat2-task-management/issues/509)
+  * redfish
+    * [redfish interface schedule](https://github.com/xcat2/xcat2-task-management/issues/515)
+    * the script to do interface checking ===> TODO: discussion
 
 * xcat-inventory enhancement
-  * [xcat-inventory apply prototype?](https://github.com/xcat2/xcat-inventory/issues/150)
-  * [new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)
+  * [github backend code refine and merge: conflict + document + issue fix + UT cases](https://github.com/xcat2/xcat2-task-management/issues/494)
+  * [xcat-inventory apply prototype?](https://github.com/xcat2/xcat-inventory/issues/165)
+  * ~~[new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)~~
  
 * ~~[Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)~~
   * ~~[set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)~~
@@ -34,7 +45,9 @@
   * ~~[osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)~~
   * ~~[osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)~~
   * build powerAI1.5.4+edi docker image?
-  * OS+epel+conda+pip offline repo??
+  * [OS+epel+conda+pip offline repo??](https://github.com/xcat2/xcat2-task-management/issues/512)
+
+* [create xCAT homepage](https://github.com/xcat2/xcat2-task-management/issues/434)
 
 ## xCAT Documentation
 
