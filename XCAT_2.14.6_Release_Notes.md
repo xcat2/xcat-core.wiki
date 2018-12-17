@@ -18,8 +18,8 @@
 
 * xcat-core enhancement
   * [containerize xCAT](https://github.com/xcat2/xcat2-task-management/issues/405)
-    * [xcat-docker centos image](https://github.com/xcat2/xcat-core/issues/5867)
-    * [xcat-docker ubuntu image](https://github.com/xcat2/xcat2-task-management/issues/507)
+    * [xcat-docker centos image](https://github.com/xcat2/xcat-core/issues/5867)  ==> Done
+    * [xcat-docker ubuntu image](https://github.com/xcat2/xcat2-task-management/issues/507) ==> Done
     * [build and test script for the images](https://github.com/xcat2/xcat2-task-management/issues/508)
     * create documents
   * [RH8 beta support](https://github.com/xcat2/xcat2-task-management/issues/369)
