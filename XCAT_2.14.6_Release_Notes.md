@@ -23,7 +23,18 @@
     * [build and test script for the images](https://github.com/xcat2/xcat2-task-management/issues/508)
     * create documents
   * [RH8 beta support](https://github.com/xcat2/xcat2-task-management/issues/369)
-    * _xCAT on RH8 beta ppc64le, xcat-core packaging, xcat-dep packaging, ..._
+    * RH8 MN enablement, RH8 diskful/diskless CN deployment
+    * Use the steps below to install xCAT to deploy RH8 CN
+```
+wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/xcat/tools/go-xcat -O - >/tmp/go-xcat
+
+chmod +x /tmp/go-xcat
+
+/tmp/go-xcat \
+  --xcat-core=https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/core-rpms-rhel8.tar.bz2 \
+  --xcat-dep=https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xcat-dep-rhel8-201901240303.tar.bz2 \
+  install
+```
   * new xcat daemon ==> sprint2
     * [prototype](https://github.com/xcat2/xcat2-task-management/issues/510)
     * [new xcat daemon based on confluent, confluent plan pickup and discussion](https://github.com/xcat2/xcat2-task-management/issues/509)
