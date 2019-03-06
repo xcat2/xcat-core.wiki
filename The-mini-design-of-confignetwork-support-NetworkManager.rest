@@ -14,10 +14,10 @@ confignetwork framework refine
         #. For current nic, get its base nic and base nic type
         #. If current nic type is BMC, ignore bmc interfaces
         #. If current nic type is ethernet, configure standalone ethernet nic
-        #. If current nic type is  bridge:
-        #. If brctl works well:
-            #. If networkmanager_active=1: create_bridge_interface_nmcli ifname=$nic_dev _brtype=$nic_dev_type _port=$base_nic_dev _pretype=$base_nic_type
-            #. If networkmanager_active=0: create_bridge_interface ifname=$nic_dev _brtype=$nic_dev_type _port=$base_nic_dev _pretype=$base_nic_type
+        #. If current nic type is bridge:
+            #. If brctl works well:
+                #. If networkmanager_active=1: create_bridge_interface_nmcli ifname=$nic_dev _brtype=$nic_dev_type _port=$base_nic_dev _pretype=$base_nic_type
+                #. If networkmanager_active=0: create_bridge_interface ifname=$nic_dev _brtype=$nic_dev_type _port=$base_nic_dev _pretype=$base_nic_type
         #. If current nic type is VLAN:
             #. Get vlanname and vlanid
             #. If networkmanager_active=1: create_vlan_interface_nmcli ifname=$vlanname vlanid=$vlanid 
@@ -26,3 +26,18 @@ confignetwork framework refine
             #. If networkmanager_active=1: create_bond_interface ifname=$nic_dev slave_ports=$base_nic_for_bond slave_type=$base_nic_type
             #. If networkmanager_active=0: create_bond_interface ifname=$nic_dev slave_ports=$base_nic_for_bond slave_type=$base_nic_type
         #. If current nic type is infiniband Or Omnipath, use "configib" to configure IB nics
+
+create BOND interface
+`````````````````````
+#. create_bond_interface is original interface 
+#. create_bond_interface_nmcli is for NetworkManager
+
+create VLAN interface
+`````````````````````
+#. create_vlan_interface is original interface
+#. create_vlan_interface_nmcli is for NetworkManager
+
+create Bridge interface
+```````````````````````
+#. create_bridge_interface is original interface
+#. create_bridge_interface_nmcli is for NetworkManager
