@@ -1,3 +1,9 @@
+Summarize
+---------
+In RH8, NetworkManager is default enabled and used, confignetwork use nmcli to configure network interfaces.
+
+In RH7.x and below OS distribution, NetworkManager is disabled in xCAT managed node, confignetwork use network service to manage network interfaces. If the node is not xCAT managed node and NetworkManager is used, confignetwork use nmcli to configure network interfaces.   
+
 confignetwork framework refine
 ------------------------------
 #. Make hash for nicdevice, nictypes, nicips, nicnetwork, niccustomscripts
