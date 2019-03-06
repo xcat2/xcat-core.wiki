@@ -37,6 +37,27 @@ create BOND interface
 `````````````````````
 #. create_bond_interface is original interface 
 #. create_bond_interface_nmcli is for NetworkManager
+    #. Parser input arguments
+    #. If no slave_ports, return 1
+    #. Set bonding_opts based on slave_type, slave_type can be ethernet or infiniband
+    #. Query "nicnetworks" entry about its target "xcatnet"         
+    #. Query mtu value from "networks" 
+    #. Calculate prefix based on mask and network
+    #. Create target bond interface
+        # if target bond device connection was already exists, use another new connection name for bond master.
+        #. stage 0: create raw bond connection, if not created yet
+            #. load the bonding module if not loaded.
+            #. create required bond device connection
+        #. stage 1: setup bond options for the new connection
+            #. disconnect old slaves
+        #. stage 2: setup bond slaves, apply other options and bring interface up
+            For each slaves:
+                #. check if there is slaves connection existed or not
+                #. add or modify new slaves connection, if the interface was not bonded as slave of master, do it now, if it is existed, modify it.
+                #. bring up slave connection.
+                #. apply other bond connection options
+            #. bring new master bond connection up
+        #. stage 3: wait for connetion state and check target interface up
 
 create VLAN interface
 `````````````````````
