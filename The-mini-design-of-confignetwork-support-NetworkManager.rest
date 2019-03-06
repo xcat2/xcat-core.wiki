@@ -35,8 +35,10 @@ confignetwork framework refine
 
 create BOND interface
 `````````````````````
-#. create_bond_interface is original interface 
+#. create_bond_interface is original interface
+ 
 #. create_bond_interface_nmcli is for NetworkManager
+
     #. Parser input arguments
     #. If no slave_ports, return 1
     #. Set bonding_opts based on slave_type, slave_type can be ethernet or infiniband
@@ -44,7 +46,7 @@ create BOND interface
     #. Query mtu value from "networks" 
     #. Calculate prefix based on mask and network
     #. Create target bond interface
-        # if target bond device connection was already exists, use another new connection name for bond master.
+        #. if target bond device connection was already exists, use another new connection name for bond master.
         #. stage 0: create raw bond connection, if not created yet
             #. load the bonding module if not loaded.
             #. create required bond device connection
@@ -62,7 +64,9 @@ create BOND interface
 create VLAN interface
 `````````````````````
 #. create_vlan_interface is original interface
+
 #. create_vlan_interface_nmcli is for NetworkManager
+
     #. Parser input arguments
     #. Check if there is no vlanid, return 1
     #. Query "networks" entry
@@ -86,7 +90,9 @@ create VLAN interface
 create Bridge interface
 ```````````````````````
 #. create_bridge_interface is original interface
+
 #. create_bridge_interface_nmcli is for NetworkManager
+
     #. Parser input arguments
     #. Query "nicnetworks" entry about its target "xcatnet"         
     #. Query mtu value from "networks"
