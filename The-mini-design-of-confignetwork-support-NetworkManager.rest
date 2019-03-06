@@ -1,0 +1,28 @@
+confignetwork framework refine
+------------------------------
+#. Make hash for nicdevice, nictypes, nicips, nicnetwork, niccustomscripts
+#. Sort nics device pair based on nicdevice type
+#. If there is invalid nics pair, errorcode is 1
+#. Delete invalid nics device pair based on Error
+#. Check NetworkManager service status, use "networkmanager_active" as global variable, 
+    #. "networkmanager_active=0" means "using network.service"
+    #. "networkmanager_active=1" means "using NetworkManager".
+#. Configure nics framework, the inputs are orderd nic and its device
+    For each nic and its device pair:
+        #. If install nic is configured, skip to reconfigure it
+        #. If there is customscript, then processing custom scripts for nics
+        #. For current nic, get its base nic and base nic type
+        #. If current nic type is BMC, ignore bmc interfaces
+        #. If current nic type is ethernet, configure standalone ethernet nic
+        #. If current nic type is  bridge:
+        #. If brctl works well:
+            #. If networkmanager_active=1: create_bridge_interface_nmcli ifname=$nic_dev _brtype=$nic_dev_type _port=$base_nic_dev _pretype=$base_nic_type
+            #. If networkmanager_active=0: create_bridge_interface ifname=$nic_dev _brtype=$nic_dev_type _port=$base_nic_dev _pretype=$base_nic_type
+        #. If current nic type is VLAN:
+            #. Get vlanname and vlanid
+            #. If networkmanager_active=1: create_vlan_interface_nmcli ifname=$vlanname vlanid=$vlanid 
+            #. If networkmanager_active=0: create_vlan_interface ifname=$vlanname vlanid=$vlanid
+        #. If current nic type is BOND:
+            #. If networkmanager_active=1: create_bond_interface ifname=$nic_dev slave_ports=$base_nic_for_bond slave_type=$base_nic_type
+            #. If networkmanager_active=0: create_bond_interface ifname=$nic_dev slave_ports=$base_nic_for_bond slave_type=$base_nic_type
+        #. If current nic type is infiniband Or Omnipath, use "configib" to configure IB nics
