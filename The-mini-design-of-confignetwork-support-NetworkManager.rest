@@ -68,25 +68,26 @@ create Bridge interface
 #. create_bridge_interface_nmcli is for NetworkManager
     #. parser input arguments
     #. query "nicnetworks" entry about its target "xcatnet"         
-    #. Query mtu value from "networks" 
+    #. Query mtu value from "networks"
+    #. Calculate prefix based on mask and network 
     #. If base type is ethernet
         #. check if this device is managed or not 
         #. create enthernet type slave connetion using nmcli
     #. If base type is vlan
         #. check if this device is managed or not 
-        #. create vlan type slave connetion using nmcli
+        #. create vlan type slave connection using nmcli
     #. If base type is bond
         #. check if this device is managed or not 
-        #. create bond type slave connetion using nmcli
+        #. create bond type slave connection using nmcli
     #. Check If master bridge connection existed or not
         #. If not, create master bridge connection using nmcli
         #. If yes, modify master bridge connection using nmcli
     #. bring up slave connection 
     #. check slave connection state
-    #. wait for connetion state
+    #. wait for connection state
     #. bring up master connection
-    #. wait for connetion state
+    #. wait for connection state
     #. if there is customized parameter
-        #. customize master bridge interface connetion
-        #. reload connetion
+        #. customize master bridge interface connection
+        #. reload connection
         #. check connection state
