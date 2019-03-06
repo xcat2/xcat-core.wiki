@@ -38,7 +38,6 @@ create BOND interface
 #. create_bond_interface is original interface
  
 #. create_bond_interface_nmcli is for NetworkManager
-
     #. Parser input arguments
     #. If no slave_ports, return 1
     #. Set bonding_opts based on slave_type, slave_type can be ethernet or infiniband
@@ -66,7 +65,6 @@ create VLAN interface
 #. create_vlan_interface is original interface
 
 #. create_vlan_interface_nmcli is for NetworkManager
-
     #. Parser input arguments
     #. Check if there is no vlanid, return 1
     #. Query "networks" entry
@@ -92,7 +90,6 @@ create Bridge interface
 #. create_bridge_interface is original interface
 
 #. create_bridge_interface_nmcli is for NetworkManager
-
     #. Parser input arguments
     #. Query "nicnetworks" entry about its target "xcatnet"         
     #. Query mtu value from "networks"
