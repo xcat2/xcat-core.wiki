@@ -48,11 +48,11 @@ create VLAN interface
     #. Query mtu value from "networks" hash
     #. Calculate prefix based on mask and network
     #. load the 8021q module if not loaded
-    #. Check if nic device is managed or not using nmcli
+    #. Check if nic device is managed or not 
         #. If unmanaged, set it managed
         #. If failed to set it managed, return 1
-    #. Check If vlan connection existed or not using nmcli 
-        #. If not , create vlan connection using nmcli
+    #. Check If vlan connection existed or not 
+        #. If not, create vlan connection using nmcli
         #. If yes, modify vlan connection using nmcli
     #. set vlan connection up
     #. check vlan interface state
@@ -78,8 +78,8 @@ create Bridge interface
     #. If base type is bond
         #. check if this device is managed or not 
         #. create bond type slave connetion using nmcli
-    #. Check If master bridge connection existed or not using nmcli 
-        #. If not , create master bridge connection using nmcli
+    #. Check If master bridge connection existed or not
+        #. If not, create master bridge connection using nmcli
         #. If yes, modify master bridge connection using nmcli
     #. bring up slave connection 
     #. check slave connection state
