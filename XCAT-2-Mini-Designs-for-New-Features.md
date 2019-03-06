@@ -23,6 +23,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.14 Mini-Designs
+  * [confignetwork support NetworkManager](The-mini-design-of-confignetwork-support-NetworkManager) (Bai Yuan)
   * [Secure root support](Secure-root-support)(Bin XU)
   * [Redfish Support](Redfish_support)(Xu Wei)
   * [shared data based xCAT MN HA](Shared-data-based-xCAT-MN-HA) (Bai yuan)
