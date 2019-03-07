@@ -59,6 +59,10 @@ create BOND interface
                 #. apply other bond connection options
             #. bring new master bond connection up
         #. stage 3: wait for connetion state and check target interface up
+    #. if there is customized parameter
+        #. customize master bridge interface connection
+        #. reload connection
+        #. check connection state
 
 create VLAN interface
 `````````````````````
