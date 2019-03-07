@@ -13,6 +13,10 @@ confignetwork framework refine
 #. Check NetworkManager service status, use "networkmanager_active" as global variable, 
     #. "networkmanager_active=0" means "using network.service"
     #. "networkmanager_active=1" means "using NetworkManager".
+        #. Check if nmcli is installed:
+            #. if yes, continue
+            #. if no, print error and exit 1
+
 #. Configure nics framework, the inputs are orderd nic and its device
     For each nic and its device pair:
         #. If install nic is configured, skip to reconfigure it
@@ -44,22 +48,23 @@ create BOND interface
     #. Query "nicnetworks" entry about its target "xcatnet"         
     #. Query mtu value from "networks" 
     #. Calculate prefix based on mask and network
+    #. Check if bond device is managed or unmanaged
+        #. if it is unmanaged, set it managed, if set it managed failed, print error and return 1;
     #. Create target bond interface
-        #. if target bond device connection was already exists, use another new connection name for bond master.
-        #. stage 0: create raw bond connection, if not created yet
-            #. load the bonding module if not loaded.
-            #. create required bond device connection
+        #. if target bond device has connection:
+            #. disconnect master and slaves connection
+            #. if it is xCAT connection (xCAT connection name with xCAT label), backup this connection
+        #. stage 0: create raw bond connection
+            #. load the bonding module if not loaded
+            #. create master and slaves bond device connection, connection name should be with xCAT label
         #. stage 1: setup bond options for the new connection
-            #. add basic bond connection options (ip, prefix, bonding_opts etc)
+            #. modify master bond connection options (ip, prefix, bonding_opts etc)
             #. if there is customized parameter, customize master bond interface connection
-            #. disconnect old slaves
-        #. stage 2: setup bond slaves, apply other options and bring interface up
+        #. stage 2: bring interface up
             For each slaves:
-                #. check if there is slaves connection existed or not
-                #. add or modify new slaves connection, if the interface was not bonded as slave of master, do it now, if it is existed, modify it.
                 #. bring up slave connection.
             #. bring new master bond connection up
-        #. stage 3: wait for connetion state and check target interface up
+        #. stage 3: check all connection state, if it is failed, wait for connection state and check target interface up again, can use "wait_for_ifstate" function
 
 create VLAN interface
 `````````````````````
@@ -75,14 +80,14 @@ create VLAN interface
     #. Check if base nic device is managed or not 
         #. If unmanaged, set it managed
         #. If failed to set it managed, return 1
-    #. Check If vlan connection existed or not 
+    #. Check if vlan connection existed or not 
         #. disconnect old vlan connection
-        #. create new vlan connection using nmcli
+        #. backup old vlan connection
+        #. create new vlan connection (name with xCAT label) using nmcli
     #. If there is customized parameter for this vlan
-        #. customize vlan interface connection
+        #. customize vlan interface connection using nmcli 
     #. Set vlan connection up
-    #. Check vlan interface state
-    #. Wait for connection state
+    #. Check vlan interface state, if failed, Wait for connection state, can use "wait_for_ifstate" function
 
 create Bridge interface
 ```````````````````````
@@ -95,7 +100,7 @@ create Bridge interface
     #. Calculate prefix based on mask and network 
     #. If base type is ethernet
         #. check if this device is managed or not 
-        #. create enthernet type slave connetion using nmcli
+        #. create enthernet type slave connection using nmcli
     #. If base type is vlan
         #. check if this device is managed or not 
         #. create vlan type slave connection using nmcli
@@ -104,11 +109,10 @@ create Bridge interface
         #. create bond type slave connection using nmcli
     #. Check If master bridge connection existed or not
         #. If not, create master bridge connection using nmcli
-        #. If yes, modify master bridge connection using nmcli
+        #. If yes, disconnect old connection, backup old connection, create master bridge connection using nmcli
     #. if there is customized parameter
-        #. customize master bridge interface connection
+        #. customize master bridge interface connection using nmcli
     #. Bring up slave connection 
-    #. Check slave connection state
-    #. Wait for connection state
+    #. Check and wait for slave connection state, can use "wait_for_ifstate" function
     #. Bring up master connection
-    #. wait for connection state
+    #. Check and wait for master connection state, can use "wait_for_ifstate" function
