@@ -2,7 +2,9 @@ Summarize
 ---------
 In RH8, NetworkManager is default enabled and used, confignetwork use nmcli to configure network interfaces.
 
-In RH7.x and below OS distribution, NetworkManager is disabled in xCAT managed node, confignetwork use network service to manage network interfaces. If the node is not xCAT managed node and NetworkManager is used, confignetwork use nmcli to configure network interfaces.   
+In RH7.x and below OS distribution, NetworkManager is disabled in xCAT managed node, confignetwork use network service to manage network interfaces. If the node is not xCAT managed node and NetworkManager is used, confignetwork use nmcli to configure network interfaces. 
+
+Related commands refer to https://github.com/xcat2/xcat2-task-management/issues/598  
 
 confignetwork framework refine
 ------------------------------
@@ -99,13 +101,13 @@ create Bridge interface
     #. Query mtu value from "networks"
     #. Calculate prefix based on mask and network 
     #. If base type is ethernet
-        #. check if this device is managed or not 
+        #. check if this device is managed or not, if it is unmanaged, set it managed, if set it managed failed, print error and return 1; 
         #. create enthernet type slave connection using nmcli
     #. If base type is vlan
-        #. check if this device is managed or not 
+        #. check if this device is managed or not, if it is unmanaged, set it managed, if set it managed failed, print error and return 1; 
         #. create vlan type slave connection using nmcli
     #. If base type is bond
-        #. check if this device is managed or not 
+        #. check if this device is managed or not, if it is unmanaged, set it managed, if set it managed failed, print error and return 1; 
         #. create bond type slave connection using nmcli
     #. Check If master bridge connection existed or not
         #. If not, create master bridge connection using nmcli
