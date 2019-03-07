@@ -76,8 +76,9 @@ create VLAN interface
         #. If unmanaged, set it managed
         #. If failed to set it managed, return 1
     #. Check If vlan connection existed or not 
-        #. If not, create vlan connection using nmcli
-        #. If yes, modify vlan connection using nmcli
+        #. If yes, backup vlan connection configure file
+        #. disconnect old vlan connection
+        #. create new vlan connection using nmcli
     #. If there is customized parameter for this vlan
         #. customize vlan interface connection
     #. Set vlan connection up
