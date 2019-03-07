@@ -50,19 +50,16 @@ create BOND interface
             #. load the bonding module if not loaded.
             #. create required bond device connection
         #. stage 1: setup bond options for the new connection
+            #. add basic bond connection options (ip, prefix, bonding_opts etc)
+            #. if there is customized parameter, customize master bond interface connection
             #. disconnect old slaves
         #. stage 2: setup bond slaves, apply other options and bring interface up
             For each slaves:
                 #. check if there is slaves connection existed or not
                 #. add or modify new slaves connection, if the interface was not bonded as slave of master, do it now, if it is existed, modify it.
                 #. bring up slave connection.
-                #. apply other bond connection options
             #. bring new master bond connection up
         #. stage 3: wait for connetion state and check target interface up
-    #. if there is customized parameter
-        #. customize master bridge interface connection
-        #. reload connection
-        #. check connection state
 
 create VLAN interface
 `````````````````````
@@ -81,13 +78,11 @@ create VLAN interface
     #. Check If vlan connection existed or not 
         #. If not, create vlan connection using nmcli
         #. If yes, modify vlan connection using nmcli
+    #. If there is customized parameter for this vlan
+        #. customize vlan interface connection
     #. Set vlan connection up
     #. Check vlan interface state
     #. Wait for connection state
-    #. If there is customized parameter for this vlan
-        #. customize vlan interface connection
-        #. reload vlan interface 
-        #. check connection state
 
 create Bridge interface
 ```````````````````````
@@ -110,12 +105,10 @@ create Bridge interface
     #. Check If master bridge connection existed or not
         #. If not, create master bridge connection using nmcli
         #. If yes, modify master bridge connection using nmcli
+    #. if there is customized parameter
+        #. customize master bridge interface connection
     #. Bring up slave connection 
     #. Check slave connection state
     #. Wait for connection state
     #. Bring up master connection
     #. wait for connection state
-    #. if there is customized parameter
-        #. customize master bridge interface connection
-        #. reload connection
-        #. check connection state
