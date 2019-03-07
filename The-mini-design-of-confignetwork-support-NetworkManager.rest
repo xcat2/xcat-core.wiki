@@ -72,11 +72,10 @@ create VLAN interface
     #. Query mtu value from "networks" hash
     #. Calculate prefix based on mask and network
     #. Load the 8021q module if not loaded
-    #. Check if nic device is managed or not 
+    #. Check if base nic device is managed or not 
         #. If unmanaged, set it managed
         #. If failed to set it managed, return 1
     #. Check If vlan connection existed or not 
-        #. If yes, backup vlan connection configure file
         #. disconnect old vlan connection
         #. create new vlan connection using nmcli
     #. If there is customized parameter for this vlan
