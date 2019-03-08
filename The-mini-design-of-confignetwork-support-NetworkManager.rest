@@ -12,8 +12,7 @@ confignetwork framework refine
 #. Sort nics device pair based on nicdevice type
 #. If there is invalid nics pair, errorcode is 1
 #. Delete invalid nics device pair based on Error
-#. Check NetworkManager service status, use "networkmanager_active" as global variable, 
-    
+#. Check NetworkManager service status, use "networkmanager_active" as global variable,    
     if NetworkManager is active, networkmanager_active=1
         #. Check if nmcli is installed:
             #. if yes, continue
