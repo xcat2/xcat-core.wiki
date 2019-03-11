@@ -15,7 +15,7 @@ confignetwork framework refine
 #. Check NetworkManager service status, use "networkmanager_active" as global variable,    
     if NetworkManager is active, networkmanager_active=1
         #. Check if nmcli is installed:
-            #. if yes, continue
+            #. if yes, continue, stop network service
             #. if no, print error and exit 1
     if NetworkManager is not active:
        #. if network.service is active, networkmanager_active=0
