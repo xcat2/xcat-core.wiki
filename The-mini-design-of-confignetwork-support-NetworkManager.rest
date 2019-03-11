@@ -18,8 +18,8 @@ confignetwork framework refine
             #. if yes, continue, stop network service
             #. if no, print error and exit 1
     if NetworkManager is not active:
-       #. if network.service is active, networkmanager_active=0
-       #. if network.service is not active, exit 1
+       #. if network.service or networking is active, networkmanager_active=0
+       #. if both network.service and networking is not active, exit 1
     
 #. Configure nics framework, the inputs are orderd nic and its device
     For each nic and its device pair:
