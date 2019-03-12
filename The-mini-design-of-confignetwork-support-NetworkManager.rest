@@ -52,7 +52,7 @@ create BOND interface
     #. Query "nicnetworks" entry about its target "xcatnet"         
     #. Query mtu value from "networks" 
     #. Calculate prefix based on mask and network
-    #. Check if bond device is managed or unmanaged
+    #. Check if bond slaves device is managed or unmanaged
         #. if it is unmanaged, set it managed, if set it managed failed, print error and return 1;
     #. Create target bond interface
         #. if target bond device has connection:
