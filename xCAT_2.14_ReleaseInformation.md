@@ -4,13 +4,11 @@ High Level summary of completed and upcoming functions for xCAT 2.14.x.  See ind
 
 ### In Plan
 * ubuntu16.04.5(2.14.5)
-* RH8 (RH8 Alpha-base OS support from RH7 MN): Remaining issue for [diskless](https://github.com/xcat2/xcat-core/pull/5567#issuecomment-417153190)
 * sles15
 * Redfish 1.0 support
 
-
-
 ### Completed 
+* RH8 beta support(2.14.6)
 * RHV4.2(2.14.1)
 * RH7.5(2.14)
 * RH6.10(2.14.2)
@@ -29,4 +27,4 @@ High Level summary of completed and upcoming functions for xCAT 2.14.x.  See ind
 | 2.14.3        | Aug 24, 2018 | [xCAT 2.14.3 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/40?closed=1) |
 | 2.14.4        | Oct 19, 2018 | [xCAT 2.14.4 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.4_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/41?closed=1) |
 | 2.14.5        | Dec 7, 2018 ~~Nov 16, 2018~~ | [xCAT 2.14.5 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.5_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/42?closed=1) |
-| 2.14.6        | Mar, 29, 2019 ~~Dec 28, 2018~~ | [xCAT 2.14.6 Pre-Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.6_Release_Notes) | TBD |
+| 2.14.6        | Mar, 29, 2019 ~~Dec 28, 2018~~ | [xCAT 2.14.6 Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.6_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/44?closed=1) |
