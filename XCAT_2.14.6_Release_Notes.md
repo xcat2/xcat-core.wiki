@@ -52,12 +52,12 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
-### RHEL 8 Support
+To use RHEL 8 with xCAT, RHEL 8.0.0 RC 2 is supported ONLY.
 
-* RHEL 8.0.0 RC 2 is supported ONLY.
-* Migrate from previous xCAT version is supported on RHEL 7 ONLY. [#577] Manually run
-  `chdef -t site xcatsslversion=` after xCAT migration.  Otherwise, problems will be hit when deploy RHEL 8 compute node. [#5794] [#5798] [#6061] [#6090]
-* There is no plan to support xCAT [Software Kits] function on RHEL 8.
+If deploy RHEL 8 compute nodes is intended after migrate from a previous xCAT installation, manually run
+  `chdef -t site xcatsslversion=` after xCAT migration.  Otherwise, problems will be hit when deploy RHEL 8 compute node. [#5794] [#5798] [#6061] [#6090]  And this kind of migration is supported on RHEL 7 ONLY.[#577]
+
+There is no plan to support xCAT [Software Kits] function on RHEL 8.
 
 [#557]: https://github.com/xcat2/xcat-core/issues/557
 [#5794]: https://github.com/xcat2/xcat-core/issues/5794
