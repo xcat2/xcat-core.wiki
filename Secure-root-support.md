@@ -21,7 +21,7 @@ And with the 'secure root support' enhancement, `nodeset` will do the following:
 * To check if Secure root is enabled (define `secureroot=1` in table `site`), if not, same as previous.
 ```
 If yes, then there are possible two option:
- 1, User define `install` temporary password in `passwd` table, `nodeset` write temporary hash into kickstart file. 
+ 1, User define `install` temporary password in `passwd` table, `nodeset` write temporary hash into kickstart file.  [**Current not support**]
 
 2, No `install` temporary password defined, no root password hash into kickstart file.
 ```
@@ -40,7 +40,7 @@ And with the 'secure root support' enhancement, `packimage` will do the followin
 * To check if Secure root is enabled (define `secureroot=1` in table `site`), if not, same as previous.
 ```
 If yes, then there are possible two option:
- 1, User define `install` temporary password in `passwd` table, `packimage` write temporary hash into `/etc/shadow`. 
+ 1, User define `install` temporary password in `passwd` table, `packimage` write temporary hash into `/etc/shadow`. [**Current not support**]
 
  2, No `install` temporary password defined, no root password hash into `/etc/shadow` file.
 ```
