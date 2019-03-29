@@ -20,7 +20,7 @@ chmod +x /tmp/go-xcat
 
 * There is no plan to support xCAT [Software Kits] function on RHEL 8.
 
-[#577]: https://github.com/xcat2/xcat-core/issues/577
+[#577]: https://github.com/xcat2/xcat2-task-management/issues/577
 [#5794]: https://github.com/xcat2/xcat-core/issues/5794
 [#5798]: https://github.com/xcat2/xcat-core/pull/5798
 [#6061]: https://github.com/xcat2/xcat-core/pull/6061
@@ -67,8 +67,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
 | iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
 | iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
-
-## Key Issues Resolved
 
 ## Key Issues Resolved
 
