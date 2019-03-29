@@ -23,6 +23,7 @@ Table of Contents
   * [xcatprobe function requests](xcatprobe_requests)
 
 ## xCAT 2.14 Mini-Designs
+  * [Install xcat-openbmc-py3 on RH8](Steps-to-install-xcat_openbmc_py3-on-RH8)
   * [confignetwork support NetworkManager](The-mini-design-of-confignetwork-support-NetworkManager) (Bai Yuan)
   * [Secure root support](Secure-root-support)(Bin XU)
   * [Redfish Support](Redfish_support)(Xu Wei)
