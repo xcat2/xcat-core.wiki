@@ -52,6 +52,20 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Restrictions and Known Issues
 
+### RHEL 8 Support
+
+* RHEL 8.0.0 RC 2 is supported ONLY.
+* Migrate from previous xCAT version is supported on RHEL 7 ONLY. [#577] Manually run
+  `chdef -t site xcatsslversion=` after xCAT migration.  Otherwise, problems will be hit when deploy RHEL 8 compute node. [#5794] [#5798] [#6061] [#6090]
+* There is no plan to support xCAT [Software Kits] function on RHEL 8.
+
+[#557]: https://github.com/xcat2/xcat-core/issues/557
+[#5794]: https://github.com/xcat2/xcat-core/issues/5794
+[#5798]: https://github.com/xcat2/xcat-core/pull/5798
+[#6061]: https://github.com/xcat2/xcat-core/pull/6061
+[#6090]: https://github.com/xcat2/xcat-core/pull/6090
+[Software Kits]: https://xcat-docs.readthedocs.io/en/stable/advanced/kit/
+
 [Issue #5121](https://github.com/xcat2/xcat-core/issues/5121) rspconfig failed to set bmc ip etc in some specific condition
  
 [Issue #3513](https://github.com/xcat2/xcat-core/issues/3513) For the latest xCAT-genesis-base, the mlx4_en driver 2.2-1 (Feb 2014) is included, it can not support Mellanox Ethernet NIC that need driver newer than 2.2-1, for more information, please reference [build genesis locally with latest RH MN](https://github.com/xcat2/xcat-core/issues/3513) 
@@ -59,3 +73,4 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 [Issue #5057](https://github.com/xcat2/xcat-core/issues/5057) This issue cannot be reproduced, and the work around is : check the bmc state use `rflash <node> -l`, if the target firmware state is `Active(+)`, execute `rpower <node> boot` to reboot the host and let new firmware take effect.
 
 [Issue #3284](https://github.com/xcat2/xcat-core/issues/3284) While selinux on KVM host was reconfigured from `enforcing` to `disabled`, rpower failed to power previous created KVM guest on
+
