@@ -11,9 +11,6 @@
   * hierarchical cluster, SN setup, scripts: servicenode configuration.
   * use checklist to verify the support issues
 
-* sles15
-  * N/A
-
 #### Highlighted Functions
 
 * xcat-core enhancement
