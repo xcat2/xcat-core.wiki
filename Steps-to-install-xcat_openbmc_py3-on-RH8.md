@@ -28,7 +28,7 @@ EOF
 ```
 yum install -y http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py3-2.14.6-snap201903270354.noarch.rpm
 ```
-4. Config python:
+4. Config python before using openbmc related hardware control command:
 ```
 # update-alternatives --config python
 
@@ -40,4 +40,10 @@ There are 2 programs which provide 'python'.
  + 2           /usr/bin/python3
 
 Enter to keep the current selection[+], or type selection number: 2
+```
+
+5. Then, command is ready:
+```
+# rpower f5u14 state
+f5u14: on
 ```
