@@ -1,5 +1,5 @@
 ### Features
-#### RH8 beta support
+#### Beta support for RHEL 8
 
 ```
 wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/xcat/tools/go-xcat -O - >/tmp/go-xcat
