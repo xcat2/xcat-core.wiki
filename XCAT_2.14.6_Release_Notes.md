@@ -1,27 +1,6 @@
-# 2.14.6 Pre Release Notes (GA Target: 03/29/2019)
-
-## Highlighted Functions and Changes in Behavior
-
 ### Features
+#### RH8 beta support
 
-#### Operating System Support
- 
-* RHEL 8.0 beta
-  * Flat xCAT cluster setup, xCATd on MN, dependencies, packages, scripts: net, osdeploy, ssh, ntp, pkgs installation, syslogs
-  * hierarchical cluster, SN setup, scripts: servicenode configuration.
-  * use checklist to verify the support issues
-
-#### Highlighted Functions
-
-* xcat-core enhancement
-  * [containerize xCAT](https://github.com/xcat2/xcat2-task-management/issues/405)
-    * [xcat-docker centos image](https://github.com/xcat2/xcat-core/issues/5867)  ==> Done
-    * [xcat-docker ubuntu image](https://github.com/xcat2/xcat2-task-management/issues/507) ==> Done
-    * [build and test script for the images](https://github.com/xcat2/xcat2-task-management/issues/508)
-    * create documents
-  * [RH8 beta support](https://github.com/xcat2/xcat2-task-management/issues/369)
-    * RH8 MN enablement, RH8 diskful/diskless CN deployment
-    * Use the steps below to install xCAT to deploy RH8 CN
 ```
 wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/xcat/tools/go-xcat -O - >/tmp/go-xcat
 
@@ -32,30 +11,6 @@ chmod +x /tmp/go-xcat
   --xcat-dep=https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xcat-dep-rhel8-201901240303.tar.bz2 \
   install
 ```
-  * new xcat daemon ==> sprint2
-    * [prototype](https://github.com/xcat2/xcat2-task-management/issues/510)
-    * [new xcat daemon based on confluent, confluent plan pickup and discussion](https://github.com/xcat2/xcat2-task-management/issues/509)
-  * redfish
-    * [redfish interface schedule](https://github.com/xcat2/xcat2-task-management/issues/515)
-    * the script to do interface checking ===> TODO: discussion
-
-* xcat-inventory enhancement
-  * [github backend code refine and merge: conflict + document + issue fix + UT cases](https://github.com/xcat2/xcat2-task-management/issues/494)
-  * [xcat-inventory apply prototype?](https://github.com/xcat2/xcat-inventory/issues/165)
-  * ~~[new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)~~
- 
-* ~~[Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)~~
-  * ~~[set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)~~
-  * ~~[build xcat-dep in the new build framework](https://github.com/xcat2/xcat2-task-management/issues/332)~~
-
-* HPC-devops
-  * ~~[osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)~~
-  * ~~[osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)~~
-  * ~~[osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)~~
-  * build powerAI1.5.4+edi docker image?
-  * [OS+epel+conda+pip offline repo??](https://github.com/xcat2/xcat2-task-management/issues/512)
-
-* [create xCAT homepage](https://github.com/xcat2/xcat2-task-management/issues/434)
 
 ## xCAT Documentation
 
