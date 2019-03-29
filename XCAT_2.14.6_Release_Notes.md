@@ -50,6 +50,59 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Key Issues Resolved
 
+## Key Issues Resolved
+
+[Issue #6146](https://github.com/xcat2/xcat-core/issues/6146) Linux kdump not working on RHEL 8 diskless compute node
+
+[Issue #6145](https://github.com/xcat2/xcat-core/issues/6145) makegocons throw out confused message "Failed to execute command: systemctl disable conserver." even there is no conserver.service alive ahead in rhels8.0
+
+[Issue #6118](https://github.com/xcat2/xcat-core/issues/6118) otherpkgdir won't work with localdir and http repo
+
+[Issue #6108](https://github.com/xcat2/xcat-core/issues/6108) Any method to sync normal user accounts from manage node to compute nodes?
+
+[Issue #6089](https://github.com/xcat2/xcat-core/issues/6089) rh8 node provision failed when site.xcatsslversion is TLSv1 and upgrade xCAT to latest rhels8 build
+
+[Issue #6069](https://github.com/xcat2/xcat-core/issues/6069) genimage for redhat8 diskless complains "Detection of Platform Module failed: Cannot open file  <..>/os-release"
+
+[Issue #6068](https://github.com/xcat2/xcat-core/issues/6068) [RH8]copycds do not report error when disk is full in MN
+
+[Issue #6049](https://github.com/xcat2/xcat-core/issues/6049) `copycds <cumulus linux iso>` modifies the permissions of source bin file
+
+[Issue #6035](https://github.com/xcat2/xcat-core/issues/6035) DB performance: lsdef will query all tables even specify attribute to query
+
+[Issue #6028](https://github.com/xcat2/xcat-core/issues/6028) configeth does not reload new ifcfg-* for installnic when diskless reboot
+
+[Issue #6022](https://github.com/xcat2/xcat-core/issues/6022) [RH8] RHEL 8 does not support LSI Logic / Symbios Logic SAS2004 PCI-Express Fusion-MPT SAS-2 adapter any more
+
+[Issue #6015](https://github.com/xcat2/xcat-core/issues/6015) xcat on Centos 7.6.1810 - all compute nodes hang overnight
+
+[Issue #6014](https://github.com/xcat2/xcat-core/issues/6014) xcat on Centos 7.6.1810 - how to set the latest kernel to run on compute nodes
+
+[Issue #5987](https://github.com/xcat2/xcat-core/issues/5987) xdcp EXECUTE of .post script not working as expected
+
+[Issue #5966](https://github.com/xcat2/xcat-core/issues/5966) nodeset calculate wrong path for deploying sles when using "copycds -p"
+
+[Issue #5958](https://github.com/xcat2/xcat-core/issues/5958) makedns does not support "forward only" option
+
+[Issue #5938](https://github.com/xcat2/xcat-core/issues/5938) After provisioning or after some idle time... updatenode takes very long time on first attempt on AC922
+
+[Issue #5905](https://github.com/xcat2/xcat-core/issues/5905) makedhcp -n cannot generate right URL in dhcpd.conf file
+
+[Issue #5888](https://github.com/xcat2/xcat-core/issues/5888) synclist: EXECUTEALWAYS error when another line in the synclist references the same destination node
+
+[Issue #5887](https://github.com/xcat2/xcat-core/issues/5887) "genimage ubuntu18.04.1-x86_64-netboot-compute" generates broken image
+
+[Issue #5873](https://github.com/xcat2/xcat-core/issues/5873) Section %packages does not end with %end error in diskful service node install
+
+[Issue #5869](https://github.com/xcat2/xcat-core/issues/5869) Function "httpport" can not work on ubuntu + netboot=grub2 scenario
+
+[Issue #5862](https://github.com/xcat2/xcat-core/issues/5862) ``httpport`` attribute can not work well in ubuntu diskless
+
+[Issue #5856](https://github.com/xcat2/xcat-core/issues/5856) The output of some hardware control command are not same between perl and python
+
+[Issue #5241](https://github.com/xcat2/xcat-core/issues/5241) [FVT]:lsdef -t osimage -z could not gives out all osimage's definition stanza
+
+
 ## Restrictions and Known Issues
 
 To use RHEL 8 with xCAT, RHEL 8.0.0 RC 2 is supported ONLY.
