@@ -7,7 +7,7 @@ wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/
 chmod +x /tmp/go-xcat
 
 /tmp/go-xcat \
-  --xcat-core=https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/core-rpms-rhel8.tar.bz2 \
+  --xcat-core=https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.6-linux.tar.bz2 \
   --xcat-dep=https://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xcat-dep-rhel8-201901240303.tar.bz2 \
   install
 ```
