@@ -1,6 +1,6 @@
 ### Features
-#### Beta support for RHEL 8
 
+#### Beta support for RHEL 8
 ```
 wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/xcat/tools/go-xcat -O - >/tmp/go-xcat
 
@@ -12,13 +12,13 @@ chmod +x /tmp/go-xcat
   install
 ```
 
+**Notes:**
+* To use RHEL 8 with xCAT, RHEL 8.0.0 RC 2 is supported ONLY.
 
-To use RHEL 8 with xCAT, RHEL 8.0.0 RC 2 is supported ONLY.
-
-If deploy RHEL 8 compute nodes is intended after migrate from a previous xCAT installation, manually run
+* If deploy RHEL 8 compute nodes is intended after migrate from a previous xCAT installation, manually run
   `chdef -t site xcatsslversion=` after xCAT migration.  Otherwise, problems will be hit when deploy RHEL 8 compute node. [#5794] [#5798] [#6061] [#6090]  And this kind of migration is supported on RHEL 7 ONLY. [#577]
 
-There is no plan to support xCAT [Software Kits] function on RHEL 8.
+* There is no plan to support xCAT [Software Kits] function on RHEL 8.
 
 [#577]: https://github.com/xcat2/xcat-core/issues/577
 [#5794]: https://github.com/xcat2/xcat-core/issues/5794
@@ -26,6 +26,11 @@ There is no plan to support xCAT [Software Kits] function on RHEL 8.
 [#6061]: https://github.com/xcat2/xcat-core/pull/6061
 [#6090]: https://github.com/xcat2/xcat-core/pull/6090
 [Software Kits]: https://xcat-docs.readthedocs.io/en/stable/advanced/kit/
+
+* To use [xcat-openbmc-py3] on RH8, please reference the steps [deploy xcat-openbmc-py3 on RH8] for more information.
+
+[xcat-openbmc-py3]: http://xcat.org/files/xcat/xcat-dep/2.x_Linux/beta/xCAT-openbmc-py3-2.14.6-snap201903270354.noarch.rpm
+[deploy xcat-openbmc-py3 on RH8]: https://github.com/xcat2/xcat-core/wiki/Steps-to-install-xcat_openbmc_py3-on-RH8
 
 ## xCAT Documentation
 
