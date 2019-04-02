@@ -1,5 +1,8 @@
 # The Designs of Test Cases
 
+## xCAT 2.15 sprint1
+* [Design of test case for configib](Test-Design-of-configib)
+
 ## xCAT 2.14.3 sprint2
 * [Design of test case for xcat-inventory diff](Test-Design-of-xcat-inventory-diff)
 * [Design of test case for xcat-inventory support regular expression](Test-Design-of-xcat-inventory-regular-expression)
