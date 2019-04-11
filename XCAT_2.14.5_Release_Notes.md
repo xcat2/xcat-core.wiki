@@ -5,7 +5,7 @@
 #### Highlighted Functions
 
 * xcat-core enhancement
-  * [Restarting xcatd service on Service Node don't regenerate initrds](https://github.com/xcat2/xcat-core/issues/5561)
+  * [Add --noupdateinitrd option to rinstall to don't regenerate initrd](https://github.com/xcat2/xcat-core/issues/5497)
   * [syslog tag refine](https://github.com/xcat2/xcat2-task-management/issues/335)
   * [refine logs for updatenode and deployment](https://github.com/xcat2/xcat2-task-management/issues/336)
   * [localdisk support GPT partition](https://github.com/xcat2/xcat-core/issues/5709)
