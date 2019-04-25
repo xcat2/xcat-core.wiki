@@ -1,5 +1,14 @@
 ### Features
 
+#### xCAT Docker image for 2.14.6
+
+A new Docker image has been published for xCAT 2.14.6. 
+
+```
+# docker pull xcat/xcat2:latest
+```
+Please refer to [Quick Start](https://xcat-docs.readthedocs.io/en/latest/advanced/docker/dockerized_xcat/run_xcat_in_docker_host.html) for the details.
+
 #### Beta support for RHEL 8
 ```
 wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/xcat/tools/go-xcat -O - >/tmp/go-xcat
