@@ -27,4 +27,31 @@ Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigg
 
 * Change working project to planned by ``oc project <project_name>``
 
-* 
+* Create service account to privilege for example: ``xcatadmin``
+
+```
+# oc create serviceaccount xcatadmin -n <project_name>
+# oc adm policy add-scc-to-user privileged system:serviceaccount:<project_name>:xcatadmin
+```
+
+* Pull ``xcat/xcat2`` docker image by ``oc new-app xcat/xcat2``
+
+* Modify xcat2 deploy configuration by ``oc edit dc/xcat2``
+
+  * Add privileged, hostNetwork info
+```
+......
+  spec:
+    containers:
+      securityContext:
+        privileged: true
+    hostNetwork: true
+```
+
+  * Add service account created just now
+```
+......
+  spec:
+    serviceAccount: xcatadmin
+    serviceAccountName: xcatadmin
+```
