@@ -23,7 +23,7 @@ For http port, the original is ``80`` and the ``80`` port is used by OpenShift. 
 
 Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigger all pods restarted)
 
-### Pull xCAT docker image from docker Hub
+### Install xCAT in OpenShift container
 
 * Change working project to planned by ``oc project <project_name>``
 
@@ -39,19 +39,41 @@ Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigg
 * Modify xcat2 deploy configuration by ``oc edit dc/xcat2``
 
   * Add privileged, hostNetwork info
-```
-......
-  spec:
-    containers:
-      securityContext:
-        privileged: true
-    hostNetwork: true
-```
+
+  ```
+  ......
+    spec:
+      containers:
+        securityContext:
+          privileged: true
+      hostNetwork: true
+  ```
 
   * Add service account created just now
-```
-......
-  spec:
-    serviceAccount: xcatadmin
-    serviceAccountName: xcatadmin
-```
+
+  ```
+  ......
+    spec:
+      serviceAccount: xcatadmin
+      serviceAccountName: xcatadmin
+  ```
+
+* Check xcat2 deploy pod status, if ready copy image iso to pod by ``oc rsync <iso_path> <xcat_deploy_pod>:<target_iso_path>``
+
+* Enter it by ``oc rsh <xcat_deploy_pod>`` to configure xCAT
+
+  * Modify http/apache configuration to listen 8898, restart httpd/apache service. For example:
+
+  ```
+  # cat /etc/httpd/conf/httpd.conf
+  ....
+  Listen 8898
+  ```
+
+  * modify httport in site table
+
+  ```
+  # chdef -t site httpport=8898
+  ```
+
+  * ``mknb <arch>`` to enable new http port in files
