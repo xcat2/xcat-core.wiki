@@ -77,3 +77,33 @@ Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigg
   ```
 
   * ``mknb <arch>`` to enable new http port in files
+
+### Deploy new nodes as xCAT documents
+
+## Configure OpenShift master and new nodes
+
+### Enable ``ssh`` without password on all nodes
+
+### Configure DNS on all nodes
+
+### Install base packages on new nodes
+
+## Configure OpenShift inventory file (used when install OpenShift on master)
+```
+[OSEv3:children]
+.....
+new_nodes
+
+[new_nodes]
+node.example.com openshift_node_group_name='node-config-[infra|compute]'
+
+[OSEv3:vars]
+openshift_schedulable=true
+```
+
+``openshift_schedulable=true`` is for master with label ``node-role.kubernetes.io/infra=true``.
+
+## Run ansible-playbook to scale up
+```
+# ansible-playbook -i inventory/<inventory_file> playbooks/openshift-node/scaleup.yml
+```
