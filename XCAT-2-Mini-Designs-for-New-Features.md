@@ -1,4 +1,5 @@
 Table of Contents
+- [xCAT 2.15 Mini-Designs](#xcat-215-mini-designs)
 - [xCAT 2.14 Mini-Designs](#xcat-214-mini-designs)
 - [xCAT 2.13 Mini-Designs](#xcat-213-mini-designs)
 - [xCAT 2.12 Mini-Designs](#xcat-212-mini-designs)
@@ -21,6 +22,9 @@ Table of Contents
 
 ## xCAT Probe Requests 
   * [xcatprobe function requests](xcatprobe_requests)
+
+## xCAT 2.15 Mini-Designs
+  * [Scale up based on xCAT in openshift cluster](scaleup_basedon_xcat_in_openshift_cluster)
 
 ## xCAT 2.14 Mini-Designs
   * [Install xcat-openbmc-py3 on RH8](Steps-to-install-xcat_openbmc_py3-on-RH8)
