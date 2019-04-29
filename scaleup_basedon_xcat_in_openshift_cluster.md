@@ -109,3 +109,5 @@ openshift_schedulable=true
 ```
 # ansible-playbook -i inventory/<inventory_file> playbooks/openshift-node/scaleup.yml
 ```
+
+**Known issue** May get failed when run ``ansible-playbook ... scaleup.yml``, but new node(s) status ``Ready``.
