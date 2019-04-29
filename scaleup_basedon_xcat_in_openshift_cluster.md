@@ -80,6 +80,8 @@ Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigg
 
 ### Deploy new nodes as xCAT documents
 
+Please deploy new nodes according xCAT document.
+
 ## Configure OpenShift master and new nodes
 
 * Enable ``ssh`` without password on all nodes
