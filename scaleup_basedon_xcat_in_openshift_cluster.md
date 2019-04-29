@@ -21,7 +21,7 @@ For http port, the original is ``80`` and the ``80`` port is used by OpenShift. 
 -A OS_FIREWALL_ALLOW -p tcp -m state --state NEW -m tcp --dport 8898 -j ACCEPT
 ```
 
-Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigger all pods restarted)
+Restart ``iptables`` to valid ``iptables`` configuration. (This will trigger all pods restarted)
 
 ### Install xCAT in OpenShift container
 
