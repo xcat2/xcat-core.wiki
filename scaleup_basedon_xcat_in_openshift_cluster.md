@@ -82,11 +82,11 @@ Restart ``NetworkManager`` to valid ``iptables`` configuration. (This will trigg
 
 ## Configure OpenShift master and new nodes
 
-### Enable ``ssh`` without password on all nodes
+* Enable ``ssh`` without password on all nodes
 
-### Configure DNS on all nodes
+* Configure DNS on all nodes
 
-### Install base packages on new nodes
+* Install base packages on new nodes
 
 ## Configure OpenShift inventory file (used when install OpenShift on master)
 ```
