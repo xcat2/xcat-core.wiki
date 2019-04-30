@@ -93,7 +93,7 @@ Please deploy new nodes according xCAT document.
 
 * Enable ``ssh`` without password on all nodes
 
-* Configure DNS on all nodes, and restart dnsmasq service by ``systemctl restart dnsmasq.service``
+* Configure DNS on all nodes, and restart dnsmasq service by ``systemctl restart dnsmasq.service`` on master
 
 * Install base packages on new nodes
 
