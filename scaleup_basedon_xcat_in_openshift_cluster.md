@@ -14,7 +14,7 @@ All-in-one OpenShift is ready.
 
 ### Expose xCAT ports on host
 
-xCAT need to use ``69``, ``3001``, ``3002`` and ``http`` port when deploying nodes, so need to expose them by configure ``iptables`` rules.
+xCAT need to use ``69``, ``3001``, ``3002`` and ``http`` port when deploying nodes, so need to expose them by configure ``iptables`` rules. Add below lines to ``/etc/sysconfig/iptables``:
 ```
 -A OS_FIREWALL_ALLOW -p udp -m state --state NEW -m udp --dport 69 -j ACCEPT
 -A OS_FIREWALL_ALLOW -p tcp -m state --state NEW -m tcp --dport 3001:3002 -j ACCEPT
@@ -26,6 +26,9 @@ For http port, the original is ``80`` and the ``80`` port is used by OpenShift. 
 ```
 
 Restart ``iptables`` to valid ``iptables`` configuration. (This will trigger all pods restarted)
+```
+# systemctl restart iptables
+```
 
 ### Install xCAT in OpenShift container
 
@@ -34,8 +37,8 @@ Restart ``iptables`` to valid ``iptables`` configuration. (This will trigger all
 * Create service account to privilege for example: ``xcatadmin``
 
 ```
-# oc create serviceaccount xcatadmin -n <project_name>
-# oc adm policy add-scc-to-user privileged system:serviceaccount:<project_name>:xcatadmin
+# oc create serviceaccount <service_account> -n <project_name>
+# oc adm policy add-scc-to-user privileged system:serviceaccount:<project_name>:<service_account>
 ```
 
 * Pull ``xcat/xcat2`` docker image by ``oc new-app xcat/xcat2``
@@ -107,8 +110,10 @@ node.example.com openshift_node_group_name='node-config-[infra|compute]'
 openshift_schedulable=true
 ```
 
-``openshift_schedulable=true`` is for master with label ``node-role.kubernetes.io/infra=true``.
-
+If master node has label ``node-role.kubernetes.io/infra=true`` ``openshift_schedulable=true`` must be configured.
+```
+# oc describe node <master_node>
+```
 ## Run ansible-playbook to scale up
 ```
 # ansible-playbook -i inventory/<inventory_file> playbooks/openshift-node/scaleup.yml
