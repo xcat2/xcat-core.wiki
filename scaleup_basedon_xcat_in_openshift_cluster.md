@@ -10,6 +10,8 @@ Provide solution about how to run xCAT in OpenShift container to deploy other no
 
 Please make sure time has been synchronized. 
 
+All-in-one OpenShift is ready.
+
 ### Expose xCAT ports on host
 
 xCAT need to use ``69``, ``3001``, ``3002`` and ``http`` port when deploying nodes, so need to expose them by configure ``iptables`` rules.
