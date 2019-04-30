@@ -110,7 +110,7 @@ node.example.com openshift_node_group_name='node-config-[infra|compute]'
 openshift_schedulable=true
 ```
 
-If master node has label ``node-role.kubernetes.io/infra=true`` ``openshift_schedulable=true`` must be configured. Could view master label by ``# oc describe node <master_node>``
+If master node has label ``node-role.kubernetes.io/infra=true``, ``openshift_schedulable=true`` must be configured. Could view master label by ``oc describe node <master_node>``
 
 ## Run ansible-playbook to scale up
 ```
