@@ -20,7 +20,7 @@ xCAT need to use ``69``, ``3001``, ``3002`` and ``http`` port when deploying nod
 -A OS_FIREWALL_ALLOW -p tcp -m state --state NEW -m tcp --dport 3001:3002 -j ACCEPT
 ```
 
-For http port, the original is ``80`` and the ``80`` port is used by OpenShift. So need to plan a new one and expose it, for example ``8898``:
+For HTTP port, the original is ``80`` and the ``80`` port is used by OpenShift. So need to plan a new one and expose it, for example ``8898``:
 ```
 -A OS_FIREWALL_ALLOW -p tcp -m state --state NEW -m tcp --dport 8898 -j ACCEPT
 ```
