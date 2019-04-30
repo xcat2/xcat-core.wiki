@@ -110,13 +110,11 @@ node.example.com openshift_node_group_name='node-config-[infra|compute]'
 openshift_schedulable=true
 ```
 
-If master node has label ``node-role.kubernetes.io/infra=true`` ``openshift_schedulable=true`` must be configured.
-```
-# oc describe node <master_node>
-```
+If master node has label ``node-role.kubernetes.io/infra=true`` ``openshift_schedulable=true`` must be configured. Could view master label by ``# oc describe node <master_node>``
+
 ## Run ansible-playbook to scale up
 ```
 # ansible-playbook -i inventory/<inventory_file> playbooks/openshift-node/scaleup.yml
 ```
 
-**Known issue** May get failed when run ``ansible-playbook ... scaleup.yml``, but new node(s) status ``Ready``.
+**Known issue** May get ``Could not find csr for nodes: xxxx`` error msg for task "Approve node certificates when bootstrapping" when run ``ansible-playbook ... scaleup.yml``, but new node(s) status ``Ready``.
