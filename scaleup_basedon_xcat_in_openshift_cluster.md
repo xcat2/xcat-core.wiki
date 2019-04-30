@@ -93,7 +93,7 @@ Please deploy new nodes according xCAT document.
 
 * Enable ``ssh`` without password on all nodes
 
-* Configure DNS on all nodes
+* Configure DNS on all nodes, and restart dnsmasq service by ``systemctl restart dnsmasq.service``
 
 * Install base packages on new nodes
 
@@ -116,6 +116,3 @@ If master node has label ``node-role.kubernetes.io/infra=true``, ``openshift_sch
 ```
 # ansible-playbook -i inventory/<inventory_file> playbooks/openshift-node/scaleup.yml
 ```
-
-
-**Known issue** May get ``Could not find csr for nodes: xxxx`` error msg for task "Approve node certificates when bootstrapping" when run ``ansible-playbook ... scaleup.yml``, but new node(s) status ``Ready``.
