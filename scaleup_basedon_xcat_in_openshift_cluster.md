@@ -61,8 +61,8 @@ Restart ``iptables`` to valid ``iptables`` configuration. (This will trigger all
   ```
   ......
     spec:
-      serviceAccount: xcatadmin
-      serviceAccountName: xcatadmin
+      serviceAccount: <service_account>
+      serviceAccountName: <service_account>
   ```
 
 * Check xcat2 deploy pod status, if ready copy image iso to pod by ``oc rsync <iso_path> <xcat_deploy_pod>:<target_iso_path>``
@@ -83,7 +83,7 @@ Restart ``iptables`` to valid ``iptables`` configuration. (This will trigger all
   # chdef -t site httpport=8898
   ```
 
-  * ``mknb <arch>`` to enable new http port in files
+  * ``mknb <arch>`` to enable new http port in xCAT files
 
 ### Deploy new nodes as xCAT documents
 
@@ -116,5 +116,6 @@ If master node has label ``node-role.kubernetes.io/infra=true`` ``openshift_sche
 ```
 # ansible-playbook -i inventory/<inventory_file> playbooks/openshift-node/scaleup.yml
 ```
+
 
 **Known issue** May get ``Could not find csr for nodes: xxxx`` error msg for task "Approve node certificates when bootstrapping" when run ``ansible-playbook ... scaleup.yml``, but new node(s) status ``Ready``.
