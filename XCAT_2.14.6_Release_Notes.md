@@ -33,8 +33,8 @@ chmod +x /tmp/go-xcat
     * [extra params support](https://github.com/xcat2/xcat-core/pull/6201)
     * [configure hostname other than default nodename](https://github.com/xcat2/xcat-core/pull/6204)
     * [configib support](https://github.com/xcat2/xcat-core/pull/6214)
-    * [enhance multiple IP support for install nic](https://github.com/xcat2/xcat-core/pull/6261)
-    * fix for config bridge [#6299](https://github.com/xcat2/xcat-core/pull/6299) [#6302](https://github.com/xcat2/xcat-core/pull/6302)
+    * [enhance multiple IP support for installation NIC](https://github.com/xcat2/xcat-core/pull/6261)
+    * Linux bridge configuration enhancement[#6299](https://github.com/xcat2/xcat-core/pull/6299) [#6302](https://github.com/xcat2/xcat-core/pull/6302)
 
 [#577]: https://github.com/xcat2/xcat2-task-management/issues/577
 [#5794]: https://github.com/xcat2/xcat-core/issues/5794
