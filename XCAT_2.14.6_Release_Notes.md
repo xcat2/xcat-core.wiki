@@ -22,12 +22,19 @@ chmod +x /tmp/go-xcat
 ```
 
 **Notes:**
-* To use RHEL 8 with xCAT, RHEL 8.0.0 RC 2 is supported ONLY.
+* RHEL 8.0.0 GA is supported.
 
 * If deploy RHEL 8 compute nodes is intended after migrate from a previous xCAT installation, manually run
   `chdef -t site xcatsslversion=` after xCAT migration.  Otherwise, problems will be hit when deploy RHEL 8 compute node. [#5794] [#5798] [#6061] [#6090]  And this kind of migration is supported on RHEL 7 ONLY. [#577]
 
 * There is no plan to support xCAT [Software Kits] function on RHEL 8.
+
+* Limit support for `confignetwork`, the follow function are **not** included:
+    * [extra params support](https://github.com/xcat2/xcat-core/pull/6201)
+    * [configure hostname other than default nodename](https://github.com/xcat2/xcat-core/pull/6204)
+    * [configib support](https://github.com/xcat2/xcat-core/pull/6214)
+    * [enhance multiple IP support for install nic](https://github.com/xcat2/xcat-core/pull/6261)
+    * fix for config bridge [#6299](https://github.com/xcat2/xcat-core/pull/6299) [#6302](https://github.com/xcat2/xcat-core/pull/6302)
 
 [#577]: https://github.com/xcat2/xcat2-task-management/issues/577
 [#5794]: https://github.com/xcat2/xcat-core/issues/5794
