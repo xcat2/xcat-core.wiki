@@ -1,5 +1,9 @@
 # The Designs of Test Cases
 
+## xCAT 2.15 sprint3
+
+* [Design of xCAT Terraform Provider test in phase 1](Test-Design-of-xcat-terraform-provider-phase1)
+
 ## xCAT 2.15 sprint1
 * [Design of test case for configib](Test-Design-of-configib)
 
