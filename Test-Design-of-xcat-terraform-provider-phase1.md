@@ -63,12 +63,26 @@ All configuration about xCAT cluster must be done ahead.
 
 # chdef xtpbogusx86phyn1 groups=free usercomment=",ib=0,gpu=0" mtm=7912AC1 arch=x86_64 disksize=300 memory=64 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=16 ip=100.50.30.01 mac=86.79.12.C1.30.01 room="r2" rack="rAC1" unit="u1" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute  
 # chdef xtpbogusx86phyn2 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 disksize=400 memory=128 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=32 ip=100.50.30.02 mac=86.79.12.C2.30.02 room="r2" rack="rAC1" unit="u2" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute  
+# chdef xtpbogusx86phyn3 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 disksize=400 memory=128 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=32 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute 
 
 //below 2 nodes should be real node. need to prepare ahead
 # chdef xtprealp8vm1 groups=free usercomment=',ib=0,gpu=0" arch=ppc64le cons=ipmi mgt=kvm netboot=grub2 profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
 # chdef xtprealx86vm1 groups=free usercomment=",ib=0,gpu=0" arch=x86_64 cons=kvm  mgt=kvm netboot=xnba profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
 ```
 
+* install xCAT Terraform Provider in ``node1``
+```
+//ppcle version
+$ wget https://media.github.ibm.com/releases/207181/files/158261?token=AABUypPM6uPxEY5_rpIYtJiFjzxopYNWks5c0Tt7wA%3D%3D -O /usr/bin/terraform
+$ chmod +x /usr/bin/terraform
+
+$ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABUyukEerLIW1PPyBj1yrwUdVNf1AxFks5c0TwdwA%3D%3D -O ~/.terraform.d/plugins/terraform-provider-xcat
+$ chmod +x ~/.terraform.d/plugins/terraform-provider-xcat 
+
+$ mkdir -p ~/mycluster/
+$ cd ~/mycluster/
+$ terraform init
+```
 
 ## Test Scope
 
@@ -80,6 +94,58 @@ Basic function test include customer apply, update, free compute instance and ge
 
 #### case 1 
  
-* Create below ``tf`` files under 
+* Create below ``tf`` files under ``~/mycluster/``
+```
+#cat ~/mycluster/xcat.tf
+provider "xcat" {
+  url = "localhost"
+  username = "devadmin"
+  password = "cluster"
+}
+
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    arch="ppc64le"
+    machinetype="8335-GTB"
+    gpu=0
+    ib=1
+    disksize>=300 
+    memory<=128
+    cputype="POWER9 (raw), altivec supported"
+    cpucount<=20 
+  }
+  count=1
+}
+
+# chdef xtpbogusx86phyn3 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 disksize=400 memory=128 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=32 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute 
+
+resource "xcat_node" "x86node" {
+  selectors {
+    arch="x86_64"
+    machinetype="7912AC2"
+    disksize==400 
+    memory==128
+    cputype="Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz"
+    cpucount==32 
+  }
+  count=2
+}
+
+output "x86nodes" {
+  value=[ 
+      "${xcat_node.x86node.*.name}"
+  ]
+}
+
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
 
  
