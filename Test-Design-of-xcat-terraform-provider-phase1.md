@@ -148,4 +148,10 @@ output "login_credential" {
 }
 ```
 
+* terraform plan/apply
+```
+$ terraform plan
+$ terraform apply
+```
+* Expect return ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3``.
  
