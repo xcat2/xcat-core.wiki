@@ -228,3 +228,64 @@ resource "xcat_node" "x86node" {
 }
 ```
 * expect ``xtprealx86vm1`` will be powered on and os is rhels7.6(OS won't be reinstalled in this time)
+
+### Case 3: If there is no node satisfy selectors, no node return
+
+* Create below ``node.tf`` files under ``~/mycluster/``
+```
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    arch="ppc64le"
+    machinetype="8335-GTF"
+  }
+  count=1
+}
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+
+* terraform plan/apply
+```
+$ terraform plan
+$ terraform apply
+```
+* Expect return error, there is no node satisfy selectors.
+
+### Case 3: If the node pool is empty, apply will fail
+
+* clear up node pool
+```
+#chdef free groups=all
+```
+* Create below ``node.tf`` files under ``~/mycluster/``
+```
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    arch="ppc64le"
+    machinetype="8335-GTB"
+  }
+  count=1
+}
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+
+* terraform plan/apply
+```
+$ terraform plan
+$ terraform apply
+```
+* Expect return error
+
