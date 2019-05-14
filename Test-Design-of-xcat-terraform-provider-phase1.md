@@ -16,4 +16,17 @@
 * xCAT(There are rpm and container version, in 2.15, just recommend to use rpm version)
 * There is no user authentication in 2.15. The terraform user can operate xCAT API service directly for other purpose. Authentication will be covered in later xCAT version.
 
+## Test environment set up
+
+|product component|location|ip|remark|
+|-------|-------|------|------|
+|xCAT Terraform provider|c910f0xxxxx|10.3.x.x||
+
+## Test Scope
+
+## Basic Function test
+
+Basic function test include customer apply, update, free compute instance and get configuration of each compute instance. 
+
+### 
  
