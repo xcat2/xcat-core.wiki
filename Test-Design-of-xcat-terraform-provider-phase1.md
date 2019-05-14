@@ -154,4 +154,12 @@ $ terraform plan
 $ terraform apply
 ```
 * Expect return ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3``.
- 
+* All below 3 nodes have attribute defined in xCAT DB. like below
+```
+//xtpbogusp9phyn10
+mac=E9.83.35.EB.20.10 room="r1" rack="rB" unit="u10"
+//xtpbogusx86phyn2
+ip=100.50.30.02 mac=86.79.12.C2.30.02 room="r2" rack="rAC1" unit="u2" 
+//xtpbogusx86phyn3
+ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" 
+```
