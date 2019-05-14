@@ -20,7 +20,9 @@
 
 |product component|location|ip|remark|
 |-------|-------|------|------|
-|xCAT Terraform provider|c910f0xxxxx|10.3.x.x||
+|xCAT Terraform provider|node1|10.x.x.1|binary used directly|
+|xCAT API provider|node2|10.x.x.2|pip installation|
+|xCAT|node3|10.x.x.3|rpm installation|
 
 ## Test Scope
 
