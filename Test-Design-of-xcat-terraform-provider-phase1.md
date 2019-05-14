@@ -13,6 +13,9 @@
     memory:         The size of the memory for the node in MB.
     cputype:        The cpu model name for the node.
     cpucount:       The number of cpus for the node.
+    rack:           The frame the node is in.
+    room:           The room where the node is located.
+    unit:           The vertical position of the node in the frame
     ```
 
 ## The prelimit of xCAT Terraform Provider in xCAT 2.15
@@ -47,28 +50,23 @@ All configuration about xCAT cluster must be done ahead.
 * Define all kinds of node xCAT Terraform Provider supported in xCAT DB ahead. At least there is two real nodes to test provision in parallel. The other else nodes can be bogus nodes.
 
 ```
-# chdef xtpbogusp9phyn1 groups=free usercomment=",ib=0,gpu=0" mtm=8335-GTC arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.1 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=x.x.x.x.x.x 
-# chdef xtpbogusp9phyn2 groups=free usercomment=",ib=0,gpu=0" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.2 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=x.x.x.x.x.x 
-# chdef xtpbogusp9phyn3 groups=free usercomment=",ib=1,gpu=0" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.3 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=mac=E9.83.35.EB.20.03
-# chdef xtpbogusp9phyn4 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.4 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=mac=E9.83.35.EB.20.04
-# chdef xtpbogusp9phyn5 groups=free usercomment=",ib=1,gpu=1" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.5 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=mac=E9.83.35.EB.20.05
-# chdef xtpbogusp9phyn6 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=300 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.6 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=mac=E9.83.35.EB.20.06
-# chdef xtpbogusp9phyn7 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=128 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.7 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=E9.83.35.EB.20.07
-# chdef xtpbogusp9phyn8 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=64 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.8 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=E9.83.35.EB.20.08
-# chdef xtpbogusp9phyn9 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=64 cputype="POWER8 (raw), altivec supported" cpucount=20 ip=100.50.20.9 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=E9.83.35.EB.20.09
-# chdef xtpbogusp9phyn10 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=64 cputype="POWER9 (raw), altivec supported" cpucount=16 ip=100.50.20.10 cons=openbmc mgt=openbmc netboot=petitboot profile=compute bmc=x.x.x.x bmcpassword=xxx bmcusername=xxx mac=E9.83.35.EB.20.10
+# chdef xtpbogusp9phyn1 groups=free usercomment=",ib=0,gpu=0" mtm=8335-GTC arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.1 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.01 room="r1" rack="rC" unit="u1" status=powering-on
+# chdef xtpbogusp9phyn2 groups=free usercomment=",ib=0,gpu=0" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.2 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.02 room="r1" rack="rB" unit="u2" status=powering-on
+# chdef xtpbogusp9phyn3 groups=free usercomment=",ib=1,gpu=0" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.3 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.03 room="r1" rack="rB" unit="u3" status=powering-on
+# chdef xtpbogusp9phyn4 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.4 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.04 room="r1" rack="rB" unit="u4" status=powering-on
+# chdef xtpbogusp9phyn5 groups=free usercomment=",ib=1,gpu=1" mtm=8335-GTB arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.5 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.05 room="r1" rack="rB" unit="u5" status=powering-on
+# chdef xtpbogusp9phyn6 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=300 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.6 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.06 room="r1" rack="rB" unit="u6" status=powering-on
+# chdef xtpbogusp9phyn7 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=128 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.7 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.07 room="r1" rack="rB" unit="u7" status=powering-on
+# chdef xtpbogusp9phyn8 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=64 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.8 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.08 room="r1" rack="rB" unit="u8" status=powering-on
+# chdef xtpbogusp9phyn9 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=64 cputype="POWER8 (raw), altivec supported" cpucount=20 ip=100.50.20.9 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.09 room="r1" rack="rB" unit="u9" status=powering-on
+# chdef xtpbogusp9phyn10 groups=free usercomment=",ib=0,gpu=1" mtm=8335-GTB arch=ppc64le disksize=400 memory=64 cputype="POWER9 (raw), altivec supported" cpucount=16 ip=100.50.20.10 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.10 room="r1" rack="rB" unit="u10" status=powering-on
 
+# chdef xtpbogusx86phyn1 groups=free usercomment=",ib=0,gpu=0" mtm=7912AC1 arch=x86_64 disksize=300 memory=64 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=16 ip=100.50.30.01 mac=86.79.12.C1.30.01 room="r2" rack="rAC1" unit="u1" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute  
+# chdef xtpbogusx86phyn2 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 disksize=400 memory=128 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=32 ip=100.50.30.02 mac=86.79.12.C2.30.02 room="r2" rack="rAC1" unit="u2" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute  
 
-
-# chdef xtpbogusx86phyn1 groups=free usercomment=",ib=0,gpu=0" mtm=7912AC1 arch=x86_64 disksize=400 memory=64 cputype="POWER9 (raw), altivec supported" cpucount=16 cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-# chdef xtpbogusx86phyn2 groups=free usercomment=",ib=1,gpu=1" mtm=7912AC1 arch=x86_64  disksize=400 memory=64 cputype="POWER9 (raw), altivec supported" cpucount=16  cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-# chdef xtpbogusx86phyn3 groups=free usercomment=",ib=0,gpu=0" mtm=7912AC2 arch=x86_64 cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-# chdef xtpbogusx86phyn4 groups=free usercomment=",ib=0,gpu=1" mtm=7912AC2 arch=x86_64 cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-# chdef xtpbogusx86phyn5 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-# chdef xtpbogusx86phyn6 groups=free usercomment=",ib=1,gpu=1" mtm=7912AC2 arch=x86_64 cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-
-# chdef xtprealp8vm1 groups=free usercomment=',ib=1,gpu=0" arch=x86_64 cons=kvm mac=x.x.x.x.x.x mgt=kvm netboot=xnba profile=compute vmhost=xxx
-# chdef xtprealx86vm1 groups=free usercomment="," arch=x86_64 cons=kvm mac=x.x.x.x.x.x mgt=kvm netboot=xnba profile=compute vmhost=xxx
+//below 2 nodes should be real node. need to prepare ahead
+# chdef xtprealp8vm1 groups=free usercomment=',ib=0,gpu=0" arch=ppc64le cons=ipmi mgt=kvm netboot=grub2 profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
+# chdef xtprealx86vm1 groups=free usercomment=",ib=0,gpu=0" arch=x86_64 cons=kvm  mgt=kvm netboot=xnba profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
 ```
 
 
@@ -82,6 +80,6 @@ Basic function test include customer apply, update, free compute instance and ge
 
 #### case 1 
  
-Apply full 
+* Create below ``tf`` files under 
 
  
