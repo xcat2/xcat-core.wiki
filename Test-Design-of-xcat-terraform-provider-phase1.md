@@ -120,8 +120,6 @@ resource "xcat_node" "ppc64lenode" {
   count=1
 }
 
-# chdef xtpbogusx86phyn3 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 disksize=400 memory=128 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=32 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute 
-
 resource "xcat_node" "x86node" {
   selectors {
     arch="x86_64"
@@ -178,6 +176,7 @@ resource "xcat_node" "ppc64lenode" {
   }
   count=1
   osimage="rhels7.6-ppc64le-install-compute"
+  powerstatus=on
 }
 
 resource "xcat_node" "x86node" {
@@ -187,6 +186,7 @@ resource "xcat_node" "x86node" {
   }
   count=1
   osimage="rhels7.4-x86_64-netboot-compute"
+  powerstatus=off
 }
 
 output "x86nodes" {
@@ -212,6 +212,19 @@ $ terraform plan
 $ terraform apply
 ```
 * Expect return ``xtprealp8vm1`` and ``xtprealx86vm1``.
-* ``xtprealp8vm1`` and ``xtprealx86vm1`` will be installed rhels7.6
-* Use ip, user name, and password returned, user can login ``xtprealp8vm1`` and ``xtprealx86vm1``.
-
+* Expect ``xtprealp8vm1`` is power-on and ``xtprealx86vm1`` if power-off
+* ``xtprealp8vm1`` will be installed with rhels7.6
+* Use ip, user name, and password returned, user can login ``xtprealp8vm1``.
+* change ``node.tf`` to power on ``xtprealx86vm1``
+```
+resource "xcat_node" "x86node" {
+  selectors {
+    arch="x86_64"
+    machinetype="7912AC3"
+  }
+  count=1
+  osimage="rhels7.4-x86_64-netboot-compute"
+  powerstatus=on
+}
+```
+* expect ``xtprealx86vm1`` will be powered on and os is rhels7.6(OS won't be reinstalled in this time)
