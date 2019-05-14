@@ -66,8 +66,8 @@ All configuration about xCAT cluster must be done ahead.
 # chdef xtpbogusx86phyn3 groups=free usercomment=",ib=1,gpu=0" mtm=7912AC2 arch=x86_64 disksize=400 memory=128 cputype=" Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz" cpucount=32 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" status=powering-on cons=ipmi mgt=ipmi netboot=xnba profile=compute 
 
 //below 2 nodes should be real node. need to prepare ahead
-# chdef xtprealp8vm1 groups=free usercomment=',ib=0,gpu=0" arch=ppc64le cons=ipmi mgt=kvm netboot=grub2 profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
-# chdef xtprealx86vm1 groups=free usercomment=",ib=0,gpu=0" arch=x86_64 cons=kvm  mgt=kvm netboot=xnba profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
+# chdef xtprealp8vm1 groups=free usercomment=',ib=0,gpu=0" mtm=8335-GTA arch=ppc64le cons=ipmi mgt=kvm netboot=grub2 profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
+# chdef xtprealx86vm1 groups=free usercomment=",ib=0,gpu=0" mtm=7912AC3 arch=x86_64 cons=kvm  mgt=kvm netboot=xnba profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
 ```
 
 * install xCAT Terraform Provider in ``node1``
@@ -92,9 +92,9 @@ Basic function test include customer apply, update, free compute instance and ge
 
 ### ``apply`` function test
 
-#### case 1 
- 
-* Create below ``tf`` files under ``~/mycluster/``
+
+#### case 1 : apply node depending on selectors.
+* Create below ``xcat.tf`` files under ``~/mycluster/``
 ```
 #cat ~/mycluster/xcat.tf
 provider "xcat" {
@@ -102,7 +102,10 @@ provider "xcat" {
   username = "devadmin"
   password = "cluster"
 }
+```
 
+* Create below ``node.tf`` files under ``~/mycluster/``
+```
 resource "xcat_node" "ppc64lenode" {
   selectors {
     arch="ppc64le"
@@ -163,3 +166,52 @@ ip=100.50.30.02 mac=86.79.12.C2.30.02 room="r2" rack="rAC1" unit="u2"
 //xtpbogusx86phyn3
 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" 
 ```
+
+#### case 2 : apply node with provision requirement
+
+* Create below ``node.tf`` files under ``~/mycluster/``
+```
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    arch="ppc64le"
+    machinetype="8335-GTA"
+  }
+  count=1
+  osimage="rhels7.6-ppc64le-install-compute"
+}
+
+resource "xcat_node" "x86node" {
+  selectors {
+    arch="x86_64"
+    machinetype="7912AC3"
+  }
+  count=1
+  osimage="rhels7.4-x86_64-netboot-compute"
+}
+
+output "x86nodes" {
+  value=[ 
+      "${xcat_node.x86node.*.name}"
+  ]
+}
+
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+
+* terraform plan/apply
+```
+$ terraform plan
+$ terraform apply
+```
+* Expect return ``xtprealp8vm1`` and ``xtprealx86vm1``.
+* ``xtprealp8vm1`` and ``xtprealx86vm1`` will be installed rhels7.6
+* Use ip, user name, and password returned, user can login ``xtprealp8vm1`` and ``xtprealx86vm1``.
+
