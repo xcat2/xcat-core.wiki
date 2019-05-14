@@ -43,10 +43,11 @@ All configuration about xCAT cluster must be done ahead.
 * Create the user account in ``password`` table on xCAT MN ahead by admin
 
 ```
-# chtab key=system passwd.username=xtpu1 passwd.password=cluster token=xxxxx
-# chtab key=system passwd.username=xtpu2 passwd.password=cluster token=xxxxx
-# chtab key=system passwd.username=xtpu3 passwd.password=cluster token=xxxxx
+# chtab key=xcat passwd.username=xtpu1 passwd.password=cluster token=xxxxx
+# chtab key=xcat passwd.username=xtpu2 passwd.password=cluster token=xxxxx
+# chtab key=xcat passwd.username=xtpu3 passwd.password=cluster token=xxxxx
 ```
+* Use above account to access xCAT API service to apply token
 
 * Define all kinds of node xCAT Terraform Provider supported in xCAT DB ahead. At least there is two real nodes to test provision in parallel. The other else nodes can be bogus nodes.
 
@@ -231,7 +232,7 @@ resource "xcat_node" "x86node" {
 ```
 * expect ``xtprealx86vm1`` will be powered on and os is rhels7.6(OS won't be reinstalled in this time)
 
-### Case 3: If there is no node satisfy selectors, no node return
+#### Case 3: If there is no node satisfy selectors, no node return
 
 * Create below ``node.tf`` files under ``~/mycluster/``
 ```
@@ -257,9 +258,9 @@ output "login_credential" {
 $ terraform plan
 $ terraform apply
 ```
-* Expect return error, there is no node satisfy selectors.
+* Expect apply failure. 
 
-### Case 4: If the node pool is empty, apply will fail
+#### Case 4: If the node pool is empty, apply will fail
 
 * clear up node pool
 ```
@@ -289,6 +290,27 @@ output "login_credential" {
 $ terraform plan
 $ terraform apply
 ```
-* Expect return error
+* Expect apply failure. 
 
-### Case 5
+#### Case 5
+
+* repeat steps in case1 by user ``xtpu1``.
+* apply below node ``xtpbogusp9phyn10`` by user ``xtpu2``
+```
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    hostnmae="xtpbogusp9phyn10"
+  }
+  count=1
+}
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+* Expect apply failure. 
+
