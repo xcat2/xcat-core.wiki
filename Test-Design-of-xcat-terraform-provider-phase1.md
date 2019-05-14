@@ -25,6 +25,7 @@
 * xCAT API service(There are pip and container version finally, But in 2.15, just recommend to use pip version)
 * xCAT(There are rpm and container version, in 2.15, just recommend to use rpm version)
 * There is no user authentication in 2.15. The terraform user can operate xCAT API service directly for other purpose. Authentication will be covered in later xCAT version.
+* Up to now, there is no official solution for xCAT Terraform Provider user to get osimage and node list in xCAT DB.
 
 ## Test environment set up (in 2.15)
 
@@ -94,6 +95,7 @@ Basic function test include customer apply, update, free compute instance and ge
 
 
 #### case 1 : apply node depending on selectors.
+
 * Create below ``xcat.tf`` files under ``~/mycluster/``
 ```
 #cat ~/mycluster/xcat.tf
@@ -257,7 +259,7 @@ $ terraform apply
 ```
 * Expect return error, there is no node satisfy selectors.
 
-### Case 3: If the node pool is empty, apply will fail
+### Case 4: If the node pool is empty, apply will fail
 
 * clear up node pool
 ```
@@ -289,3 +291,4 @@ $ terraform apply
 ```
 * Expect return error
 
+### Case 5
