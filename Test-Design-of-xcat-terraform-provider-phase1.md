@@ -97,7 +97,7 @@ Basic function test include customer apply, update, free compute instance and ge
 
 #### case 1 : apply node depending on selectors.
 
-* Create below ``xcat.tf`` files under ``~/mycluster/``
+* Create below ``xcat.tf`` files under ``~/mycluster/``, use user ``xtpu1``
 ```
 #cat ~/mycluster/xcat.tf
 provider "xcat" {
@@ -158,7 +158,7 @@ $ terraform plan
 $ terraform apply
 ```
 * Expect return ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3``.
-* All below 3 nodes have attribute defined in xCAT DB. like below
+* Expect All below 3 nodes have attribute defined in xCAT DB. like below
 ```
 //xtpbogusp9phyn10
 mac=E9.83.35.EB.20.10 room="r1" rack="rB" unit="u10"
@@ -167,10 +167,11 @@ ip=100.50.30.02 mac=86.79.12.C2.30.02 room="r2" rack="rAC1" unit="u2"
 //xtpbogusx86phyn3
 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" 
 ```
+* Expect the value of group attribute of ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3`` have been changed from ``free`` to user name ``xtpu1``.
 
 #### case 2 : apply node with provision requirement
 
-* Create below ``node.tf`` files under ``~/mycluster/``
+* Create below ``node.tf`` files under ``~/mycluster/``, use user ``xtpu2``.
 ```
 resource "xcat_node" "ppc64lenode" {
   selectors {
@@ -215,6 +216,7 @@ $ terraform plan
 $ terraform apply
 ```
 * Expect return ``xtprealp8vm1`` and ``xtprealx86vm1``.
+* Expect the value of group attribute of ``xtprealp8vm1`` and ``xtprealx86vm1``. have been changed from ``free`` to user name ``xtpu2``.
 * Expect ``xtprealp8vm1`` is power-on and ``xtprealx86vm1`` if power-off
 * ``xtprealp8vm1`` will be installed with rhels7.6
 * Use ip, user name, and password returned, user can login ``xtprealp8vm1``.
@@ -314,3 +316,4 @@ output "login_credential" {
 ```
 * Expect apply failure. 
 
+### ``Update`` 
