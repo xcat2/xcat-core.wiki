@@ -347,6 +347,19 @@ $ terraform apply
 #### Case 5
 
 * repeat steps in case1 by user ``xtpu1``.
+* Create work directory for ``xtpu2``. and init terraform
+```
+$ mkdir -p /terraform_test/xtpu2/task1 && cd /terraform_test/xtpu2/task1 && terraform init
+```
+* Create below xcat.tf files under ``/terraform_test/xtpu2/task1``
+```
+#cat /terraform_test/xtpu2/task1/xcat.tf
+provider "xcat" {
+  url = "<the access url of xCAT API service>"
+  username = "xtpu2"
+  password = "12345"
+}
+```
 * apply below node ``xtpbogusp9phyn10`` by user ``xtpu2``
 ```
 resource "xcat_node" "ppc64lenode" {
@@ -367,3 +380,77 @@ output "login_credential" {
 * Expect apply failure. 
 
 ### ``Update`` 
+
+#### case1 update the number of node and node configuration
+
+* repeat steps in apply case1 by user ``xtpu1``.
+* change the node.tf files ``/terraform_test/xtpu1/task1/node.tf``
+```
+resource "xcat_node" "x86node" {
+  selectors {
+    arch="x86_64"
+    machinetype="7912AC2"
+    disksize==400 
+    memory==64
+    cputype="Intel(R) Xeon(R) CPU E5-2665 0 @ 2.40GHz"
+    cpucount==32 
+  }
+  count=1
+}
+output "x86nodes" {
+  value=[ 
+      "${xcat_node.x86node.*.name}"
+  ]
+}
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+* Expect return ``xtpbogusx86phyn1``.
+* Expect the value of groups attribute of ``xtpbogusx86phyn1`` is set to ``xtpu1``, the value of groups attribute of xtpbogusp9phyn10, xtpbogusx86phyn2 and xtpbogusx86phyn3 in xcat DB have been changed back to free.
+
+#### case2 update the osimage of node
+
+* repeat 1-5 steps of apply case2
+* change node.tf  to 
+```
+#cat /terraform_test/xtpu1/task2/node.tf
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    arch="ppc64le"
+    machinetype="8335-GTA"
+  }
+  count=1
+  osimage="rhels7.5-ppc64le-install-compute"
+  powerstatus=on
+}
+
+resource "xcat_node" "x86node" {
+  selectors {
+    arch="x86_64"
+    machinetype="7912AC3"
+  }
+  count=1
+  osimage="rhels7.4-x86_64-netboot-compute"
+  powerstatus=off
+}
+
+output "x86nodes" {
+  value=[ 
+      "${xcat_node.x86node.*.name}"
+  ]
+}
+
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+* Expect still return xtprealp8vm1 and xtprealx86vm1.
+* Expect the os of xtprealp8vm1 changed from rhels7.6 to rhels7.5
+* Expect nothing changed against xtprealx86vm1
