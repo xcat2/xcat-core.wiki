@@ -253,11 +253,26 @@ resource "xcat_node" "x86node" {
   powerstatus=on
 }
 ```
-* expect ``xtprealx86vm1`` will be powered on and os is rhels7.6(OS won't be reinstalled in this time)
+* Expect ``xtprealx86vm1`` will be powered on and os is rhels7.6(OS won't be reinstalled in this time)
+* Expect the value of groups attribute of xtprealx86vm1 and xtprealp8vm1 in xcat DB have been changed from free to xtpu1.
 
 #### Case 3: If there is no node satisfy selectors, no node return
 
-* Create below ``node.tf`` files under ``~/mycluster/``
+* login node1 by root
+* Create work directory and init terraform
+```
+$ mkdir -p /terraform_test/xtpu1/task3 && cd /terraform_test/xtpu1/task3 && terraform init
+```
+* Create below xcat.tf files under /terraform_test/xtpu1/task3/
+```
+#cat /terraform_test/xtpu1/task3/xcat.tf
+provider "xcat" {
+  url = "<the access url of xCAT API service>"
+  username = "xtpu1"
+  password = "12345"
+}
+```
+* Create below ``node.tf`` files under ``/terraform_test/xtpu1/task3``
 ```
 resource "xcat_node" "ppc64lenode" {
   selectors {
@@ -285,11 +300,25 @@ $ terraform apply
 
 #### Case 4: If the node pool is empty, apply will fail
 
-* clear up node pool
+* clear up node pool in xcat mn in node3
 ```
-#chdef free groups=all
+$ chdef free groups=all
 ```
-* Create below ``node.tf`` files under ``~/mycluster/``
+* login node1 by root
+* Create work directory and init terraform
+```
+$ mkdir -p /terraform_test/xtpu1/task4 && cd /terraform_test/xtpu1/task4 && terraform init
+```
+* Create below xcat.tf files under ``/terraform_test/xtpu1/task4/``
+```
+#cat /terraform_test/xtpu1/task3/xcat.tf
+provider "xcat" {
+  url = "<the access url of xCAT API service>"
+  username = "xtpu1"
+  password = "12345"
+}
+```
+* Create below ``node.tf`` files under ``/terraform_test/xtpu1/task4/``
 ```
 resource "xcat_node" "ppc64lenode" {
   selectors {
