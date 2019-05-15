@@ -81,9 +81,6 @@ $ chmod +x /usr/bin/terraform
 
 $ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABUyukEerLIW1PPyBj1yrwUdVNf1AxFks5c0TwdwA%3D%3D -O /root/.terraform.d/plugins/terraform-provider-xcat
 $ chmod +x /root/.terraform.d/plugins/terraform-provider-xcat 
-
-$ mkdir -p /terraform_test/xtpu1/task1 && cd /terraform_test/xtpu1/task1 && terraform init
-$ mkdir -p /terraform_test/xtpu2/task1 && cd /terraform_test/xtpu2/task1 && terraform init
 ```
 * install xCAT API service in node2 depending on [steps](https://github.com/xcat2/xcat-inventory/tree/api-server#python-virtualenv)
 
@@ -99,17 +96,23 @@ Basic function test include customer apply, update, free compute instance and ge
 
 #### case 1 : apply node depending on selectors.
 
-* Create below ``xcat.tf`` files under ``~/mycluster/``, use user ``xtpu1``
+* login node1 by root
+* Create work directory and init terraform
 ```
-#cat ~/mycluster/xcat.tf
+$ mkdir -p /terraform_test/xtpu1/task1 && cd /terraform_test/xtpu1/task1 && terraform init
+```
+* Create below ``xcat.tf`` files under ``/terraform_test/xtpu1/task1``
+
+```
+#cat /terraform_test/xtpu1/task1/xcat.tf
 provider "xcat" {
-  url = "localhost"
-  username = "devadmin"
-  password = "cluster"
+  url = "<the access url of xCAT API service>"
+  username = "xtpu1"
+  password = "12345"
 }
 ```
 
-* Create below ``node.tf`` files under ``~/mycluster/``
+* Create ``node.tf`` files ``/terraform_test/xtpu1/task1/node.tf``
 ```
 resource "xcat_node" "ppc64lenode" {
   selectors {
@@ -156,7 +159,6 @@ output "login_credential" {
 
 * terraform plan/apply
 ```
-$ terraform plan
 $ terraform apply
 ```
 * Expect return ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3``.
@@ -169,12 +171,29 @@ ip=100.50.30.02 mac=86.79.12.C2.30.02 room="r2" rack="rAC1" unit="u2"
 //xtpbogusx86phyn3
 ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3" 
 ```
-* Expect the value of group attribute of ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3`` have been changed from ``free`` to user name ``xtpu1``.
+* Expect the value of ``groups`` attribute of ``xtpbogusp9phyn10``, ``xtpbogusx86phyn2`` and ``xtpbogusx86phyn3`` in xcat DB have been changed from ``free`` to ``xtpu1``.
+* Expect the value of ``groups`` attribute of the rest nodes in node pool still is ``free``
 
 #### case 2 : apply node with provision requirement
 
-* Create below ``node.tf`` files under ``~/mycluster/``, use user ``xtpu2``.
+* login node1 by root
+* Create work directory and init terraform
 ```
+$ mkdir -p /terraform_test/xtpu1/task2 && cd /terraform_test/xtpu1/task2 && terraform init
+```
+* Create below ``xcat.tf`` files under ``/terraform_test/xtpu1/task2/``
+
+```
+#cat /terraform_test/xtpu1/task2/xcat.tf
+provider "xcat" {
+  url = "<the access url of xCAT API service>"
+  username = "xtpu1"
+  password = "12345"
+}
+```
+* Create below ``node.tf`` files under ``/terraform_test/xtpu1/task2/``
+```
+#cat /terraform_test/xtpu1/task2/node.tf
 resource "xcat_node" "ppc64lenode" {
   selectors {
     arch="ppc64le"
@@ -218,11 +237,11 @@ $ terraform plan
 $ terraform apply
 ```
 * Expect return ``xtprealp8vm1`` and ``xtprealx86vm1``.
-* Expect the value of group attribute of ``xtprealp8vm1`` and ``xtprealx86vm1``. have been changed from ``free`` to user name ``xtpu2``.
-* Expect ``xtprealp8vm1`` is power-on and ``xtprealx86vm1`` if power-off
-* ``xtprealp8vm1`` will be installed with rhels7.6
-* Use ip, user name, and password returned, user can login ``xtprealp8vm1``.
-* change ``node.tf`` to power on ``xtprealx86vm1``
+* Expect the value of group attribute of ``xtprealp8vm1`` and ``xtprealx86vm1``in xcat DB have been changed from ``free`` to user name ``xtpu1``.
+* Expect ``xtprealp8vm1`` is pingable and ``xtprealx86vm1`` is not pingable.
+* ``xtprealp8vm1`` will be installed rhels7.6
+* Use ip, username and password returned by ``apply``, can login ``xtprealp8vm1``.
+* Change ``node.tf`` to power on ``xtprealx86vm1``
 ```
 resource "xcat_node" "x86node" {
   selectors {
