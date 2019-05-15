@@ -6,7 +6,7 @@
 
 #### Operating System Support
  
-* RHEL 8.0 beta(2018-11-06 Beta)
+* RHEL 8.0
   * Flat xCAT cluster setup, xCATd on MN, dependencies, packages, scripts: net, osdeploy, ssh, ntp, pkgs installation, syslogs
   * hierarchical cluster, SN setup, scripts: servicenode configuration.
   * long term: cuda, mofed
