@@ -32,7 +32,7 @@
 |product component|location|ip|remark|
 |-------|-------|------|------|
 |xCAT Terraform provider|node1|10.x.x.1|binary used directly|
-|xCAT API provider|node2|10.x.x.2|pip installation|
+|xCAT API service|node2|10.x.x.2|pip installation|
 |xCAT|node3|10.x.x.3|rpm installation|
 |nodes poll|2 real nodes|10.x.x.4-5|need to cover provision test|
 
@@ -40,16 +40,15 @@ All configuration about xCAT cluster must be done ahead.
 
 * xCAT installation
 
-* Create the user account in ``password`` table on xCAT MN ahead by admin
+* Create the xCAT Terraform Provider user account in ``password`` table on xCAT MN ahead by admin
 
 ```
-# chtab key=xcat passwd.username=xtpu1 passwd.password=cluster token=xxxxx
-# chtab key=xcat passwd.username=xtpu2 passwd.password=cluster token=xxxxx
-# chtab key=xcat passwd.username=xtpu3 passwd.password=cluster token=xxxxx
+# chtab key=xcat passwd.username=xtpu1 passwd.password=12345 
+# chtab key=xcat passwd.username=xtpu2 passwd.password=12345 
 ```
-* Use above account to access xCAT API service to apply token
+* Use above account ``xtpu1`` and ``xtpu2`` to access xCAT API service to apply token, remember these tokens. 
 
-* Define all kinds of node xCAT Terraform Provider supported in xCAT DB ahead. At least there is two real nodes to test provision in parallel. The other else nodes can be bogus nodes.
+* Define all kinds of node xCAT Terraform Provider supported in xCAT DB ahead. At least there are two real nodes to test provision in parallel. The other nodes can be bogus nodes.
 
 ```
 # chdef xtpbogusp9phyn1 groups=free usercomment=",ib=0,gpu=0" mtm=8335-GTC arch=ppc64le disksize=200 memory=256 cputype="POWER9 (raw), altivec supported" cpucount=32 ip=100.50.20.1 cons=openbmc mgt=openbmc netboot=petitboot profile=compute mac=E9.83.35.EB.20.01 room="r1" rack="rC" unit="u1" status=powering-on
@@ -86,6 +85,8 @@ $ chmod +x /root/.terraform.d/plugins/terraform-provider-xcat
 $ mkdir -p /terraform_test/xtpu1/task1 && cd /terraform_test/xtpu1/task1 && terraform init
 $ mkdir -p /terraform_test/xtpu2/task1 && cd /terraform_test/xtpu2/task1 && terraform init
 ```
+* install xCAT API service in node2 depending on [steps](https://github.com/xcat2/xcat-inventory/tree/api-server#python-virtualenv)
+
 
 ## Test Scope
 
