@@ -74,16 +74,17 @@ All configuration about xCAT cluster must be done ahead.
 
 * install xCAT Terraform Provider in ``node1``
 ```
+// login node1 by root 
+
 //ppcle version
 $ wget https://media.github.ibm.com/releases/207181/files/158261?token=AABUypPM6uPxEY5_rpIYtJiFjzxopYNWks5c0Tt7wA%3D%3D -O /usr/bin/terraform
 $ chmod +x /usr/bin/terraform
 
-$ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABUyukEerLIW1PPyBj1yrwUdVNf1AxFks5c0TwdwA%3D%3D -O ~/.terraform.d/plugins/terraform-provider-xcat
-$ chmod +x ~/.terraform.d/plugins/terraform-provider-xcat 
+$ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABUyukEerLIW1PPyBj1yrwUdVNf1AxFks5c0TwdwA%3D%3D -O /root/.terraform.d/plugins/terraform-provider-xcat
+$ chmod +x /root/.terraform.d/plugins/terraform-provider-xcat 
 
-$ mkdir -p ~/mycluster/
-$ cd ~/mycluster/
-$ terraform init
+$ mkdir -p /terraform_test/xtpu1/task1 && cd /terraform_test/xtpu1/task1 && terraform init
+$ mkdir -p /terraform_test/xtpu2/task1 && cd /terraform_test/xtpu2/task1 && terraform init
 ```
 
 ## Test Scope
