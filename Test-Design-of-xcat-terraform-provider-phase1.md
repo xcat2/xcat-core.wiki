@@ -537,5 +537,4 @@ output "login_credential" {
 
 #### case2 verify if the node has been free by last user can be apply by other user
 
-* repeat above test case
-* 
+* repeat apply test case 5, but this time expect apply successfully
