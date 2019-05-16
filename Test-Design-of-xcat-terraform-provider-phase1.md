@@ -399,7 +399,7 @@ output "login_credential" {
 ```
 * Expect apply failure. 
 
-### ``Update`` 
+### ``Update`` function test
 
 #### case1 update the number of node and node configuration
 
@@ -521,3 +521,21 @@ output "login_credential" {
 * Expect power status of xtprealp8vm1 change to off
 * Expect power status of xtprealx86vm1 change to on
 * The rest thing do not change
+
+### ``destroy`` function test
+
+#### case1 free whole cluster applied ahead
+* repeat 1-5 steps of apply case2.
+* Touch some files on ``xtprealp8vm1`` and ``xtprealx86vm1`` 
+* destroy resource
+```
+# Terraform destroy
+``` 
+* Expect ``xtprealp8vm1`` and ``xtprealx86vm1`` have been free
+* Expect the values of ``groups`` attribute of ``xtprealp8vm1`` and ``xtprealx86vm1`` in xcat DB have been changed back to ``free``
+* Expect the files touched on ``xtprealp8vm1`` and ``xtprealx86vm1``  will gone. That means can not leak the information of last user.
+
+#### case2 verify if the node has been free by last user can be apply by other user
+
+* repeat above test case
+* 
