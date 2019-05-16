@@ -25,7 +25,9 @@
 * xCAT API service(There are pip and container version finally, But in 2.15, just recommend to use pip version)
 * xCAT(There are rpm and container version, in 2.15, just recommend to use rpm version)
 * There is no user authentication in 2.15. The terraform user can operate xCAT API service directly for other purpose. Authentication will be covered in later xCAT version.
-* Up to now, there is no official solution for xCAT Terraform Provider user to get osimage and node list in xCAT DB.
+* In 2.15, Terraform user have to use xcat restapi to get osimage and node list in xCAT DB.
+* In 2.15, xCAT Terroform Provider just support ``==`` and ``!=`` in selectors, does not support ``>=`` ``<=`` and other avanced matching method.
+* In 2.15, recommend to install xCAT and xCAT API service in the same node. 
 
 ## Test environment set up (in 2.15)
 
@@ -33,7 +35,7 @@
 |-------|-------|------|------|
 |xCAT Terraform provider|node1|10.x.x.1|binary used directly|
 |xCAT API service|node2|10.x.x.2|pip installation|
-|xCAT|node3|10.x.x.3|rpm installation|
+|xCAT|node2|10.x.x.2|rpm installation|
 |nodes poll|2 real nodes|10.x.x.4-5|need to cover provision test|
 
 All configuration about xCAT cluster must be done ahead.
@@ -71,19 +73,28 @@ All configuration about xCAT cluster must be done ahead.
 # chdef xtprealx86vm1 groups=free usercomment=",ib=0,gpu=0" mtm=7912AC3 arch=x86_64 cons=kvm  mgt=kvm netboot=xnba profile=compute vmhost=xxx mac=x.x.x.x.x.x ip=x.x.x.x
 ```
 
-* install xCAT Terraform Provider in ``node1``
+* Install xCAT Terraform Provider in ``node1``. xCAT Terraform Provider installation will involve a operating system user, ``terraform init`` will find provider binary under this user's home directory ``/<user_home>/.terraform.d/plugins/``. In this test, suppose this OS user is ``root``.
+
 ```
 // login node1 by root 
 
-//ppcle version
+//Terraform ppcle version
 $ wget https://media.github.ibm.com/releases/207181/files/158261?token=AABlEjj4dE6g_afKtyCL0TTcD8gGrNE9ks5c3OiqwA%3D%3D -O /usr/bin/terraform
 $ chmod +x /usr/bin/terraform
 
-$ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABUyukEerLIW1PPyBj1yrwUdVNf1AxFks5c0TwdwA%3D%3D -O /root/.terraform.d/plugins/terraform-provider-xcat
+//Terraform x86 version
+# mkdir /tmp/terraform 
+# wget https://releases.hashicorp.com/terraform/0.11.13/terraform_0.11.13_linux_amd64.zip -P /tmp/terraform
+# cd /tmp/terraform  && unzip terraform terraform_0.11.13_linux_amd64.zip
+# mv /tmp/terraform/terraform /usr/local/sbin/
+# rm -rf /tmp/terraform
+
+//xCAT Terraform Provider ppc64le version
+$ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABlElBlpu3Q8UGn3xJBlrHbN60nKizLks5c3Qq4wA%3D%3D -O /root/.terraform.d/plugins/terraform-provider-xcat
 $ chmod +x /root/.terraform.d/plugins/terraform-provider-xcat 
 ```
-* install xCAT API service in node2 depending on [steps](https://github.com/xcat2/xcat-inventory/tree/api-server#python-virtualenv)
 
+* install xCAT API service in node2 depending on [steps](https://github.com/xcat2/xcat-inventory/tree/api-server#python-virtualenv)
 
 ## Test Scope
 
@@ -96,13 +107,11 @@ Basic function test include customer apply, update, free compute instance and ge
 
 #### case 1 : apply node depending on selectors.
 
-* login node1 by root
-* Create work directory and init terraform
+* Create work directory 
 ```
-$ mkdir -p /terraform_test/xtpu1/task1 && cd /terraform_test/xtpu1/task1 && terraform init
+$ mkdir -p /terraform_test/xtpu1/task1 && cd /terraform_test/xtpu1/task1 
 ```
 * Create below ``xcat.tf`` files under ``/terraform_test/xtpu1/task1``
-
 ```
 #cat /terraform_test/xtpu1/task1/xcat.tf
 provider "xcat" {
@@ -111,7 +120,10 @@ provider "xcat" {
   password = "12345"
 }
 ```
-
+* init terraform for this task
+```
+# terraform init
+```
 * Create ``node.tf`` files ``/terraform_test/xtpu1/task1/node.tf``
 ```
 resource "xcat_node" "ppc64lenode" {
@@ -176,13 +188,11 @@ ip=100.50.30.03 mac=86.79.12.C2.30.03 room="r2" rack="rAC1" unit="u3"
 
 #### case 2 : apply node with provision requirement
 
-* login node1 by root
-* Create work directory and init terraform
+* Create work directory 
 ```
-$ mkdir -p /terraform_test/xtpu1/task2 && cd /terraform_test/xtpu1/task2 && terraform init
+$ mkdir -p /terraform_test/xtpu1/task2 && cd /terraform_test/xtpu1/task2
 ```
 * Create below ``xcat.tf`` files under ``/terraform_test/xtpu1/task2/``
-
 ```
 #cat /terraform_test/xtpu1/task2/xcat.tf
 provider "xcat" {
@@ -190,6 +200,10 @@ provider "xcat" {
   username = "xtpu1"
   password = "12345"
 }
+```
+* init terraform for this task
+```
+# terraform init
 ```
 * Create below ``node.tf`` files under ``/terraform_test/xtpu1/task2/``
 ```
@@ -203,7 +217,6 @@ resource "xcat_node" "ppc64lenode" {
   osimage="rhels7.6-ppc64le-install-compute"
   powerstatus=on
 }
-
 resource "xcat_node" "x86node" {
   selectors {
     arch="x86_64"
@@ -213,24 +226,20 @@ resource "xcat_node" "x86node" {
   osimage="rhels7.4-x86_64-netboot-compute"
   powerstatus=off
 }
-
 output "x86nodes" {
   value=[ 
       "${xcat_node.x86node.*.name}"
   ]
 }
-
 output "ppc64lenodes" {
   value=[ 
       "${xcat_node.ppc64lenode.*.name}"
   ]
 }
-
 output "login_credential" {
   value="username: root; password: cluster"
 }
 ```
-
 * terraform plan/apply
 ```
 $ terraform plan
@@ -258,7 +267,6 @@ resource "xcat_node" "x86node" {
 
 #### Case 3: If there is no node satisfy selectors, no node return
 
-* login node1 by root
 * Create work directory and init terraform
 ```
 $ mkdir -p /terraform_test/xtpu1/task3 && cd /terraform_test/xtpu1/task3 && terraform init
@@ -271,6 +279,10 @@ provider "xcat" {
   username = "xtpu1"
   password = "12345"
 }
+```
+* init terraform for this task
+```
+# terraform init
 ```
 * Create below ``node.tf`` files under ``/terraform_test/xtpu1/task3``
 ```
@@ -305,9 +317,9 @@ $ terraform apply
 $ chdef free groups=all
 ```
 * login node1 by root
-* Create work directory and init terraform
+* Create work directory 
 ```
-$ mkdir -p /terraform_test/xtpu1/task4 && cd /terraform_test/xtpu1/task4 && terraform init
+$ mkdir -p /terraform_test/xtpu1/task4 && cd /terraform_test/xtpu1/task4
 ```
 * Create below xcat.tf files under ``/terraform_test/xtpu1/task4/``
 ```
@@ -317,6 +329,10 @@ provider "xcat" {
   username = "xtpu1"
   password = "12345"
 }
+```
+* init terraform for this task
+```
+# terraform init
 ```
 * Create below ``node.tf`` files under ``/terraform_test/xtpu1/task4/``
 ```
@@ -347,9 +363,9 @@ $ terraform apply
 #### Case 5
 
 * repeat steps in case1 by user ``xtpu1``.
-* Create work directory for ``xtpu2``. and init terraform
+* Create work directory for ``xtpu2``
 ```
-$ mkdir -p /terraform_test/xtpu2/task1 && cd /terraform_test/xtpu2/task1 && terraform init
+$ mkdir -p /terraform_test/xtpu2/task1 && cd /terraform_test/xtpu2/task1 
 ```
 * Create below xcat.tf files under ``/terraform_test/xtpu2/task1``
 ```
@@ -359,6 +375,10 @@ provider "xcat" {
   username = "xtpu2"
   password = "12345"
 }
+```
+* init terraform for this task
+```
+# terraform init
 ```
 * apply below node ``xtpbogusp9phyn10`` by user ``xtpu2``
 ```
@@ -412,7 +432,7 @@ output "login_credential" {
 #### case2 update the osimage of node
 
 * repeat 1-5 steps of apply case2
-* change node.tf  to 
+* change ``node.tf``  to 
 ```
 #cat /terraform_test/xtpu1/task2/node.tf
 resource "xcat_node" "ppc64lenode" {
@@ -454,3 +474,50 @@ output "login_credential" {
 * Expect still return xtprealp8vm1 and xtprealx86vm1.
 * Expect the os of xtprealp8vm1 changed from rhels7.6 to rhels7.5
 * Expect nothing changed against xtprealx86vm1
+
+#### update the power status of node
+
+* repeat 1-5 steps of apply case2
+* change ``node.tf``  to 
+```
+#cat /terraform_test/xtpu1/task2/node.tf
+resource "xcat_node" "ppc64lenode" {
+  selectors {
+    arch="ppc64le"
+    machinetype="8335-GTA"
+  }
+  count=1
+  osimage="rhels7.6-ppc64le-install-compute"
+  powerstatus=off
+}
+
+resource "xcat_node" "x86node" {
+  selectors {
+    arch="x86_64"
+    machinetype="7912AC3"
+  }
+  count=1
+  osimage="rhels7.4-x86_64-netboot-compute"
+  powerstatus=on
+}
+
+output "x86nodes" {
+  value=[ 
+      "${xcat_node.x86node.*.name}"
+  ]
+}
+
+output "ppc64lenodes" {
+  value=[ 
+      "${xcat_node.ppc64lenode.*.name}"
+  ]
+}
+
+output "login_credential" {
+  value="username: root; password: cluster"
+}
+```
+* Expect still return xtprealp8vm1 and xtprealx86vm1.
+* Expect power status of xtprealp8vm1 change to off
+* Expect power status of xtprealx86vm1 change to on
+* The rest thing do not change
