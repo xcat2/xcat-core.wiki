@@ -567,13 +567,13 @@ Every user should have their own work space, to check:
 
 ## xCAT Terraform Provider deployment test 
 
-## [Case 1] If it is easy for user to set up xCAT Terraform product from scratch. (manually)
+### [Case 1] If it is easy for user to set up xCAT Terraform product from scratch. (manually)
  
 If user has nothing at first, if it is easy for user to set up xCAT Terraform product.
 *  If there is detailed setup steps (doc)
 *  If the steps is correct and easy to follow.
 
-## [Case 2] If it is easy for user to set up xCAT Terraform product based on one existed xCAT mn. (manually)
+##3 [Case 2] If it is easy for user to set up xCAT Terraform product based on one existed xCAT mn. (manually)
 
 If user has had xCAT mn already, is it easy for user to integrate xCAT Terraform product with it.
 
