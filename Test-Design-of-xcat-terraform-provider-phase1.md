@@ -535,6 +535,50 @@ output "login_credential" {
 * Expect the values of ``groups`` attribute of ``xtprealp8vm1`` and ``xtprealx86vm1`` in xcat DB have been changed back to ``free``
 * Expect the files touched on ``xtprealp8vm1`` and ``xtprealx86vm1``  will gone. That means can not leak the information of last user.
 
-#### case2 verify if the node has been free by last user can be apply by other user
+#### case2 To verify if the node has been free by last user can be apply by other user
 
 * repeat apply test case 5, but this time expect apply successfully
+
+#### case3 To verify if the node resource leak after apply and destroy many times by different user
+
+* If different user apply and destroy node resource many times in parallel, to check if node resource will leak.(i.e. the nodes in ``free`` group of xcat db become less and less abnormally. 
+
+## User management test
+
+### if end user can get right higher then what they need (**not covered in 2.15**)
+
+Due to xCAT need a high right user to operate xcatd, need to make sure user management solution of xCAT Terraform won't result in leak high right user information to end user. I.e. end user can get high right user's user name, password, token, certificate and so on. End user can leverage these information to operate xcatd directly or change confidential configuration.
+
+### If one user has way to access other user's resource
+
+Every user should have their own work space, to check:
+
+* If one user has way to access other user's resource (tf files, state files, configuration files......)
+* If one user has way to operate the node applied by other user.
+
+### If there is confidential information existed in files end user can access
+
+* If there is confidential information (password, token, certificate) existed in files end user can access.
+* If there is confidential information (password, token, certificate) hard code in source code
+
+###  If one user has way to access other user's resource
+
+* If customer A apply a group of nodes, customer B apply another group of nodes. If it is possible for customer A to access node in group B through the node A applied without any authorization. (xcat mn can login any node deployed by it without password).
+
+## xCAT Terraform Provider deployment test 
+
+## [Case 1] If it is easy for user to set up xCAT Terraform product from scratch. (manually)
+ 
+If user has nothing at first, if it is easy for user to set up xCAT Terraform product.
+*  If there is detailed setup steps (doc)
+*  If the steps is correct and easy to follow.
+
+## [Case 2] If it is easy for user to set up xCAT Terraform product based on one existed xCAT mn. (manually)
+
+If user has had xCAT mn already, is it easy for user to integrate xCAT Terraform product with it.
+
+*  If there is detailed setup steps (doc)
+*  If the steps is correct and easy to follow.
+
+
+
