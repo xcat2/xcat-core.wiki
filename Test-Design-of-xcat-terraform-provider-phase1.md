@@ -76,7 +76,7 @@ All configuration about xCAT cluster must be done ahead.
 // login node1 by root 
 
 //ppcle version
-$ wget https://media.github.ibm.com/releases/207181/files/158261?token=AABUypPM6uPxEY5_rpIYtJiFjzxopYNWks5c0Tt7wA%3D%3D -O /usr/bin/terraform
+$ wget https://media.github.ibm.com/releases/207181/files/158261?token=AABlEjj4dE6g_afKtyCL0TTcD8gGrNE9ks5c3OiqwA%3D%3D -O /usr/bin/terraform
 $ chmod +x /usr/bin/terraform
 
 $ wget https://media.github.ibm.com/releases/207181/files/158263?token=AABUyukEerLIW1PPyBj1yrwUdVNf1AxFks5c0TwdwA%3D%3D -O /root/.terraform.d/plugins/terraform-provider-xcat
