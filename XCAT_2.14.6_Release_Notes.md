@@ -9,7 +9,7 @@ A new Docker image has been published for xCAT 2.14.6.
 ```
 Please refer to [Quick Start](https://xcat-docs.readthedocs.io/en/latest/advanced/docker/dockerized_xcat/run_xcat_in_docker_host.html) for the details.
 
-#### Beta support for RHEL 8
+#### Beta support for RHEL 8 GA
 ```
 wget https://raw.githubusercontent.com/xcat2/xcat-core/master/xCAT-server/share/xcat/tools/go-xcat -O - >/tmp/go-xcat
 
