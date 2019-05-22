@@ -1,4 +1,4 @@
-# 2.15 Pre Release Notes (GA Target: 06/07/2019)
+# 2.15 Pre Release Notes (GA Target: 06/21/2019)
 
 ## Highlighted Functions and Changes in Behavior
 
