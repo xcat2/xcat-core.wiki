@@ -1,4 +1,7 @@
 # Test design of xCAT Terraform Provider (phase 1)
+## TO CHECK
+
+groups=__TFPOOL-FREE
 
 ## Upstream documents
 
@@ -579,6 +582,5 @@ If user has had xCAT mn already, is it easy for user to integrate xCAT Terraform
 
 *  If there is detailed setup steps (doc)
 *  If the steps is correct and easy to follow.
-
 
 
