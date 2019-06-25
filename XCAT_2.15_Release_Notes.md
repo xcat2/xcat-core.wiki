@@ -1,4 +1,4 @@
-# 2.15 Pre Release Notes (GA Target: 06/21/2019)
+# 2.15 Pre Release Notes (GA Target: TBD, maybe July 2019)
 
 ## Highlighted Functions and Changes in Behavior
 
@@ -81,6 +81,10 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## Key Issues Resolved
 
 ## Restrictions and Known Issues
+
+> If deploying RHEL8 compute nodes after upgrading from a previous xCAT installation, the install of RHEL8 may hang and not complete without much reason given back to the user. This is related to the following issues: [#5794](https://github.com/xcat2/xcat-core/issues/5794) [#5798](https://github.com/xcat2/xcat-core/issues/5798) [#6061](https://github.com/xcat2/xcat-core/issues/6061) [#6090](https://github.com/xcat2/xcat-core/issues/6090)
+
+> The root cause of this is `TLSv1` has been deprecated and unsupported in RHEL8. To check if you are hitting the issue `tabdump site | grep xcatsslversion` and see if `TLSv1` is configured. If so, unset it: `chdef -t site xcatsslversion=`.
 
 [Issue #5121](https://github.com/xcat2/xcat-core/issues/5121) rspconfig failed to set bmc ip etc in some specific condition
  
