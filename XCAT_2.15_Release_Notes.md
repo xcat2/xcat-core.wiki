@@ -7,9 +7,8 @@
 #### Operating System Support
  
 * RHEL 8.0
-  * Flat xCAT cluster setup, xCATd on MN, dependencies, packages, scripts: net, osdeploy, ssh, ntp, pkgs installation, syslogs
-  * hierarchical cluster, SN setup, scripts: servicenode configuration.
-  * long term: cuda, mofed
+
+  * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html?highlight=matrix)
 
 #### Highlighted Changes
 
