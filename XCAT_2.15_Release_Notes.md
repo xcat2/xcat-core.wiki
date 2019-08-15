@@ -10,7 +10,7 @@
 
   * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html?highlight=matrix)
 
-* Drop Management Node support for RHEL 6 ans SLES 11. Support for provisioning RHEL 6 and SLES 11 compute nodes remains.
+* Drop Management Node support for RHEL 6 and SLES 11. Support for provisioning RHEL 6 and SLES 11 compute nodes remains.
 
 #### Highlighted Changes
 
