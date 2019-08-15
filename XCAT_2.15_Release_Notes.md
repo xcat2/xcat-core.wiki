@@ -37,19 +37,19 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
-| IBM Power System AC922      |   RHEL 8.0         |
+| IBM Power System AC922      |   RHEL 8.0             |
 | IBM Power System AC922      |   RHEL-Alt 7.6         |
 | IBM Power System AC922      |   Ubuntu 18.04.2       | 
 | IBM Power S822LC for HPC    |   RHEL 8.0             |  
 | IBM Power S822LC for HPC    |   RHEL 7.6             |  
 | IBM Power S822LC for HPC    |   Ubuntu 16.04.5       | 
 | IBM Power S822LC for HPC    |   Ubuntu 18.04.2       | 
-| IBM Power S822LC for HPC    |   SLES 12.3 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| IBM Power S822LC for HPC    |   SLES 12.3            |
 | iDataPlex M4 DX360          |   RHEL 8.0             |
 | iDataPlex M4 DX360          |   RHEL 7.6             |
 | iDataPlex M4 DX360          |   Ubuntu 16.04.5       | 
 | iDataPlex M4 DX360          |   Ubuntu 18.04.2       |
-| iDataPlex M4 DX360          |   SLES 12.3 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| iDataPlex M4 DX360          |   SLES 12.3 SP2        |
 
 ## Key Issues Resolved
 
