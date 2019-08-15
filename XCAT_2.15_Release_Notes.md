@@ -1,4 +1,4 @@
-# 2.15 Pre Release Notes (GA Target: TBD, maybe July 2019)
+# 2.15 Pre Release Notes (GA Target: TBD, maybe September 2019)
 
 ## Highlighted Functions and Changes in Behavior
 
@@ -10,37 +10,12 @@
   * Flat xCAT cluster setup, xCATd on MN, dependencies, packages, scripts: net, osdeploy, ssh, ntp, pkgs installation, syslogs
   * hierarchical cluster, SN setup, scripts: servicenode configuration.
   * long term: cuda, mofed
-* sles15 
 
 #### Highlighted Functions
 
 * xcat-core enhancement
   * [containerize xCAT](https://github.com/xcat2/xcat2-task-management/issues/405)
-    * [xcat-docker centos image](https://github.com/xcat2/xcat-core/issues/5867)  ==> Done
-    * [xcat-docker ubuntu image](https://github.com/xcat2/xcat2-task-management/issues/507) ==> Done
-    * [build and test script for the images](https://github.com/xcat2/xcat2-task-management/issues/508)
-    * create documents
   * [RH8 support](https://github.com/xcat2/xcat2-task-management/issues/443
-    * [RH8 GA ISO download and verification](https://github.com/xcat2/xcat2-task-management/issues/453)
-  * new xcat daemon
-    * db interface
-    * api server?
-  * redfish?
-
-* xcat-inventory enhancement
-  * [xcat-inventory apply prototype?](https://github.com/xcat2/xcat-inventory/issues/150)
-  * [new xCAT-inventory UT framework](https://github.com/xcat2/xcat-inventory/issues/114)
- 
-* ~~[Build Service Framework](https://github.com/xcat2/xcat2-task-management/issues/253)~~
-  * ~~[set up Jenkins master from scratch](https://github.com/xcat2/xcat2-task-management/issues/321)~~
-  * ~~[build xcat-dep in the new build framework](https://github.com/xcat2/xcat2-task-management/issues/332)~~
-
-* HPC-devops
-  * ~~[osimage to setup PowerAI environment](https://github.com/xcat2/xcat2-task-management/issues/299)~~
-  * ~~[osimage to setup ICP cluster](https://github.com/xcat2/xcat2-task-management/issues/349)~~
-  * ~~[osimage to setup DLI 1.2.1 master](https://github.com/xcat2/xcat2-task-management/issues/407)~~
-  * build powerAI1.5.4+edi docker image?
-  * OS+epel+conda+pip offline repo??
 
 ## xCAT Documentation
 
@@ -63,20 +38,19 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 #### Hardware Platform and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
-| IBM Power System AC922      |   RHEL-Alt 7.5         |
-| IBM Power S822LC for HPC    |   RHEL 7.5             |  
-| IBM Power S822LC for HPC    |   Ubuntu 14.04.4       | 
-| IBM Power S822LC for HPC    |   Ubuntu 16.04.1       | 
-| IBM Power S822LC for HPC    |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
-| IBM Power 750               |   RHEL 7.4             |
-| IBM Power 750               |   RHEL 6.9             |
-| IBM Power 750               |   SLES 11 SP4          |
-| iDataPlex M4 DX360          |   RHEL 7.4             |
-| iDataPlex M4 DX360          |   RHEL 6.9             |
-| iDataPlex M4 DX360          |   SLES 11 SP4          |
-| iDataPlex M4 DX360          |   Ubuntu 14.04.4       | 
-| iDataPlex M4 DX360          |   Ubuntu 16.04.1       |
-| iDataPlex M4 DX360          |   SLES 12 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| IBM Power System AC922      |   RHEL 8.0         |
+| IBM Power System AC922      |   RHEL-Alt 7.6         |
+| IBM Power System AC922      |   Ubuntu 18.04.2       | 
+| IBM Power S822LC for HPC    |   RHEL 8.0             |  
+| IBM Power S822LC for HPC    |   RHEL 7.6             |  
+| IBM Power S822LC for HPC    |   Ubuntu 16.04.5       | 
+| IBM Power S822LC for HPC    |   Ubuntu 18.04.2       | 
+| IBM Power S822LC for HPC    |   SLES 12.3 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
+| iDataPlex M4 DX360          |   RHEL 8.0             |
+| iDataPlex M4 DX360          |   RHEL 7.6             |
+| iDataPlex M4 DX360          |   Ubuntu 16.04.5       | 
+| iDataPlex M4 DX360          |   Ubuntu 18.04.2       |
+| iDataPlex M4 DX360          |   SLES 12.3 SP2 [Issue #2322](https://github.com/xcat2/xcat-core/issues/2322)|
 
 ## Key Issues Resolved
 
