@@ -11,11 +11,10 @@
   * hierarchical cluster, SN setup, scripts: servicenode configuration.
   * long term: cuda, mofed
 
-#### Highlighted Functions
+#### Highlighted Changes
 
-* xcat-core enhancement
-  * [containerize xCAT](https://github.com/xcat2/xcat2-task-management/issues/405)
-  * [RH8 support](https://github.com/xcat2/xcat2-task-management/issues/443
+  * xCAT containerization
+  * Removal of KIT support
 
 ## xCAT Documentation
 
@@ -25,8 +24,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.14.5-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Linux/xcat-core/xcat-core-2.14.5-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.14.5-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.14.x_Ubuntu/xcat-core/xcat-core-2.14.5-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.15.0-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.15.x_Linux/xcat-core/xcat-core-2.15-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.15.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.15.x_Ubuntu/xcat-core/xcat-core-2.15-ubuntu.tar.bz2)
 
 
 * xcat-dep 
