@@ -14,7 +14,6 @@
 
 #### Highlighted Changes
 
-  * xCAT containerization
   * Removal of KIT support
 
 ## xCAT Documentation
