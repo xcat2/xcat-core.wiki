@@ -4,10 +4,12 @@ Note: this wiki is only for release information, and security notices.  xCAT use
 
 **ATTENTION:** The xCAT team is going through some internal transition, will update the release plans and target dates when we have some more concrete information. We apologize for this disruption to any plans that are already in place. *\- xCAT Team*
 
-* [xCAT 2.15](https://github.com/xcat2/xcat-core/wiki/XCAT_2.15_Release_Notes) (development)
-* [xCAT 2.14](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.6_Release_Notes) (stable)
-* [xCAT 2.13](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13.11_Release_Notes)
-* [xCAT 2.12](https://github.com/xcat2/xcat-core/wiki/XCAT_2.12.5_Release_Notes)
+| Version       | Release Notes | Issues |
+| ------------- |---------------|-----------------|
+| 2.15 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/43?closed=1) | 
+| 2.14 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/44?closed=1) | 
+| 2.13          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.13_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/34?closed=1) | 
+| 2.12          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.12_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/19?closed=1) | 
 
 ## Security Notices
 
