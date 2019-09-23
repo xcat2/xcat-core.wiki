@@ -1,4 +1,4 @@
-# 2.15 Pre Release Notes (GA Target: TBD, maybe September 2019)
+# 2.15 Pre Release Notes (GA Target: TBD, around October/November 2019)
 
 ## Highlighted Functions and Changes in Behavior
 
