@@ -14,7 +14,9 @@
 
 #### Highlighted Changes
 
-  * Removal of KIT support
+  * Removal of KIT support.
+
+  * conserver is no longer shipped in xcat-dep. It is replaced by goconserver.
 
 ## xCAT Documentation
 
