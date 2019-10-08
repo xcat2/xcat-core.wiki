@@ -1,3 +1,7 @@
+xCAT is an open-source tool for automating deployment, scaling, and management of bare metal severs and virtual machines.
+
+xCAT offers complete management for HPC clusters, RenderFarms, Grids, WebFarms, Online Gaming Infrastructure, Clouds, Datacenters etc. xCAT provides an extensible framework that is based on years of system administration best practices and experiences. It is agile, extensible and powerful.
+
 Note: this wiki is only for release information, and security notices.  xCAT user documentation is at [ReadTheDocs](http://xcat-docs.readthedocs.io/)
 
 ## General Release Information and Planning
