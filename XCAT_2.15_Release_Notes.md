@@ -14,7 +14,7 @@
 
 #### Highlighted Changes
 
-  * Removal of KIT support.
+  * No KITs support on RHEL 8.0 or above.
 
   * conserver is no longer shipped in xcat-dep. It is replaced by goconserver.
 
