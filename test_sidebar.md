@@ -1,5 +1,5 @@
 ## News
-  * TBD, 2019: [xCAT 2.15](XCAT_2.15_Release_Notes) released.
+  * TBD, 2019: [xCAT 2.15](XCAT_2.15_Release_Notes) planned.
   * Mar 29, 2019: [xCAT 2.14.6](XCAT_2.14.6_Release_Notes) released.
   * Dec 07, 2018: [xCAT 2.14.5](XCAT_2.14.5_Release_Notes) released.
   * Oct 19, 2018: [xCAT 2.14.4](XCAT_2.14.4_Release_Notes) released.
