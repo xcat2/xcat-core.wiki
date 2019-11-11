@@ -1,4 +1,4 @@
-# 2.15 Pre Release Notes (GA: November 11 2019)
+# 2.15 Release Notes
 
 ## Highlighted Functions and Changes in Behavior
 
