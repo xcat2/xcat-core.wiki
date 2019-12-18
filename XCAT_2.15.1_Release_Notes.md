@@ -1,4 +1,4 @@
-# 2.15.1 Pre Release Notes (GA Target: TBD, maybe December 2019)
+# 2.15.1 Pre Release Notes (GA Target: TBD, maybe January 31 2020)
 
 ## Highlighted Functions and Changes in Behavior
 
@@ -22,14 +22,14 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.15.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.15.x_Linux/xcat-core/xcat-core-2.15.1-linux.tar.bz2)
-  - Ubuntu    - [xcat-core-2.15.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/2.15.x_Ubuntu/xcat-core/xcat-core-2.15.1-ubuntu.tar.bz2)
+  - RHEL/SLES - [xcat-core-2.15.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap)
+  - Ubuntu    - [xcat-core-2.15.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap)
 
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.14.5-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.14.5-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.14.5-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.14.5-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.15.0-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.15.0-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.15.0-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.15.0-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
