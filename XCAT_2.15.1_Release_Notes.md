@@ -1,4 +1,4 @@
-# 2.15.1 Pre Release Notes (GA Target: TBD, maybe February 28 2020)
+# 2.15.1 Release Notes
 
 ## Highlighted Functions and Changes in Behavior
 
