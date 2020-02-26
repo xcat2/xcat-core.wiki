@@ -13,7 +13,7 @@
 #### Highlighted Changes
 
   * OpenBMC `rspconfig thermalmode` option
-  * Beta support for IC922 nodes
+  * Beta support for IC922 nodes discovery
 
 ## xCAT Documentation
 
