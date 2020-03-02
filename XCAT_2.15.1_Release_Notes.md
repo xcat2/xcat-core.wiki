@@ -6,9 +6,14 @@
 
 #### Operating System Support
  
-* SLES 15, RHEL 8.1, RHEL 7.7
+* RHEL 7.7
 
   * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html?highlight=matrix)
+
+* Beta support for RHEL 8.1 and SLES 15
+
+  * Limited support for `confignetwork`
+  * Limited support for `statelite`
 
 #### Highlighted Changes
 
