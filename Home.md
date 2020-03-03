@@ -6,8 +6,6 @@ Note: this wiki is only for release information, and security notices.  xCAT use
 
 ## General Release Information and Planning
 
-**ATTENTION:** The xCAT team is going through some internal transition, will update the release plans and target dates when we have some more concrete information. We apologize for this disruption to any plans that are already in place. *\- xCAT Team*
-
 | Version       | Release Notes | Issues |
 | ------------- |---------------|-----------------|
 | 2.15.2 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.15.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/46?closed=1) |
