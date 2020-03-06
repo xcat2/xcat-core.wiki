@@ -20,6 +20,10 @@
   * OpenBMC `rspconfig thermalmode` option
   * Beta support for IC922 nodes discovery
 
+
+## Restrictions and Known Issues
+
+  * `go-xcat install` sometimes fails with checksum or signature errors when downloading dependency packages. When that happens, try `go-xcat --xcat-version=2.15 install` or point directly to dependency zip file with `go-xcat --xcat-dep=https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.15.1-linux.tar.bz2 install`
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
@@ -63,4 +67,3 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## [Pull requests](https://github.com/xcat2/xcat-core/pulls?q=is%3Apr+milestone%3A2.15.1+is%3Aclosed) and [Issues Resolved](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+milestone%3A2.15.1+is%3Aclosed)
 
-## Restrictions and Known Issues
