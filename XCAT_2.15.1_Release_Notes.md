@@ -38,8 +38,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-dep 
 
-  - RHEL/SLES - [xcat-dep-2.15.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.15.0-linux.tar.bz2)   
-  - Ubuntu - [xcat-dep-2.15.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.15.0-ubuntu.tar.bz2) 
+  - RHEL/SLES - [xcat-dep-2.15.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Linux/xcat-dep-2.15.1-linux.tar.bz2)   
+  - Ubuntu - [xcat-dep-2.15.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-dep/2.x_Ubuntu/xcat-dep-2.15.1-ubuntu.tar.bz2) 
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
