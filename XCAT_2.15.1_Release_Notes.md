@@ -50,6 +50,9 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Test Environment
 #### Hardware Platform and Operating Systems which have been verified:
+
+* Note: Ubuntu has been tested in non-hierarchical environment only.
+
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
 | IBM Power System AC922      |   RHEL 8.1             |
