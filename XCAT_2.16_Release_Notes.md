@@ -1,4 +1,4 @@
-# 2.16 Pre Release Notes (GA Target: Mid June 20202)
+# 2.16 Pre Release Notes (GA Target: Mid June 2020)
 
 ## Highlighted Functions and Changes in Behavior
 
@@ -52,6 +52,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 15.0            |
 | iDataPlex M4 DX360          |   SLES 12.3            |
 
-## [Issues Resolved](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+milestone%3A2.15.2+is%3Aclosed)
+## [Issues Resolved](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+milestone%3A2.16+is%3Aclosed)
 
 ## Restrictions and Known Issues
