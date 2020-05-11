@@ -8,7 +8,7 @@ Note: this wiki is only for release information, and security notices.  xCAT use
 
 | Version       | Release Notes | Issues |
 | ------------- |---------------|-----------------|
-| 2.15.2 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.15.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/46?closed=1) |
+| 2.16 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/46?closed=1) |
 | 2.15.1 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.15.1_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/45?closed=1) |
 | 2.15          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.15_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/43?closed=1) | 
 | 2.14          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.14.6_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/44?closed=1) | 
