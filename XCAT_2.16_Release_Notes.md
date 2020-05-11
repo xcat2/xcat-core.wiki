@@ -1,4 +1,4 @@
-# 2.15.2 Pre Release Notes (GA Target: TBD)
+# 2.16 Pre Release Notes (GA Target: Mid June 20202)
 
 ## Highlighted Functions and Changes in Behavior
 
