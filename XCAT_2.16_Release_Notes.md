@@ -6,7 +6,10 @@
 
 #### Operating System Support
  
-* 
+* RHEL 8.1 and SLES 15
+
+  * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html?highlight=matrix)
+ 
 #### Highlighted Changes
 
   * 
