@@ -1,4 +1,4 @@
-# 2.16 Pre Release Notes (GA Target: June 17 2020)
+# 2.16 Pre Release Notes (GA Target: June 18 2020)
 
 ## Highlighted Functions and Changes in Behavior
 
