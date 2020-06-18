@@ -1,4 +1,4 @@
-# 2.16 Pre Release Notes (GA June 17 2020)
+# 2.16 Release Notes
 
 ## Highlighted Functions and Changes in Behavior
 
