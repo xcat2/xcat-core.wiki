@@ -58,3 +58,12 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 ## [Issues Resolved](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+milestone%3A2.16+is%3Aclosed)
 
 ## Restrictions and Known Issues
+- When provisioning a node with a diskfull install of RHEL 8.X and installing the NVIDIA CUDA 11 drivers and toolkit as part of the `osimage pkglist`, the diskfull installation fails due to changes in the NVIDIA CUDA packages that are incompatible with kickstart installation. This issue only applies to diskfull installation; diskless installation is not impacted.
+
+  There are two available workarounds for this issue:
+  - The NVIDIA CUDA 11 packages can be added to the `osimage otherpkglist` instead of the `osimage pkglist`. This method will require an additional reboot after installation completes for the NVIDIA driver to be loaded.
+  - xCAT provides a sample postscript that can be used as an example of how to install the NVIDIA CUDA packages for diskfull installs instead of relying on the `osimage` mechanisms. This sample postscript is available here:
+
+  [NVIDIA CUDA 11 diskfull installation postscript](https://github.com/xcat2/xcat-core/tree/9265ef98f4b5ae59466de4476422835c9420ae14/xCAT-server/share/xcat/samples/cuda11)
+
+ 
