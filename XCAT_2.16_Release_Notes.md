@@ -64,6 +64,6 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
   - The NVIDIA CUDA 11 packages can be added to the `osimage otherpkglist` instead of the `osimage pkglist`. This method will require an additional reboot after installation completes for the NVIDIA driver to be loaded.
   - xCAT provides a sample postscript that can be used as an example of how to install the NVIDIA CUDA packages for diskfull installs instead of relying on the `osimage` mechanisms. This sample postscript is available here:
 
-  [NVIDIA CUDA 11 diskfull installation postscript](https://github.com/xcat2/xcat-core/tree/9265ef98f4b5ae59466de4476422835c9420ae14/xCAT-server/share/xcat/samples/cuda11)
+     [NVIDIA CUDA 11 diskfull installation postscript](https://github.com/xcat2/xcat-core/tree/9265ef98f4b5ae59466de4476422835c9420ae14/xCAT-server/share/xcat/samples/cuda11)
 
  
