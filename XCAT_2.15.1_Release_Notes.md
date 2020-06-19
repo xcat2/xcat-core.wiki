@@ -75,5 +75,5 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | iDataPlex M4 DX360          |   SLES 15.0            |
 | iDataPlex M4 DX360          |   SLES 12.3            |
 
-## [Pull requests](https://github.com/xcat2/xcat-core/pulls?q=is%3Apr+milestone%3A2.15.1+is%3Aclosed) and [Issues Resolved](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+milestone%3A2.15.1+is%3Aclosed)
+## [Pull Requests](https://github.com/xcat2/xcat-core/pulls?q=is%3Apr+milestone%3A2.15.1+is%3Aclosed) and [Issues Resolved](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue+milestone%3A2.15.1+is%3Aclosed)
 
