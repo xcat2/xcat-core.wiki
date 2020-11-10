@@ -1,4 +1,4 @@
-# 2.16.1 Pre Release Notes (November 6 2020)
+# 2.16.1 Release Notes (November 6 2020)
 
 ## Highlighted Functions and Changes in Behavior
 
@@ -22,8 +22,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.16.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap)
-  - Ubuntu    - [xcat-core-2.16.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap)
+  - RHEL/SLES - [xcat-core-2.16.1-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.16.1-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.16.1-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.16.0-ubuntu.tar.bz2)
 
 
 * xcat-dep 
