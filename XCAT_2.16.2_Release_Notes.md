@@ -8,7 +8,7 @@
  
 * RHEL 8.3 
 * Beta support for SLES 12.4, SLES 15.1 (ppc64le), SLES 15.2 (x86_64)
-* Community contributed alpha support for Oracle Linux 8.3
+* Alpha support for Oracle Linux 8.3
 
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
