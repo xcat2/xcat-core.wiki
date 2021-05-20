@@ -9,12 +9,13 @@
 * RHEL 8.3 
 * Beta support for SLES 12.4, SLES 15.1 (ppc64le), SLES 15.2 (x86_64)
 * Alpha support for Oracle Linux 8.3 and 7.9
+  * Basic diskfull and diskless provisioning is functional
 
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
 #### Highlighted Changes
-
-  * 
+  * xNBA has been updated to an iPXE 1.20.1 base
+  * Missing file elilo-x86.efi has been added to elilo-xcat-3.14-6_all.deb
 
 ## xCAT Documentation
 
