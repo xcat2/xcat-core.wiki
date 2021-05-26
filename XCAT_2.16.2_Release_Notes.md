@@ -17,7 +17,7 @@
   * xNBA has been updated to an iPXE 1.20.1 base
   * Missing file elilo-x86.efi has been added to elilo-xcat-3.14-6_all.deb
   * RHEL 8: changed default diskfull partitioning from ext4 to xfs
-  * RHEL 8: Updated xcatsnap to search for files for collection from additional locations
+  * RHEL 8: updated xcatsnap to search for files for collection from additional locations
   * SLES 12: changed default diskfull partitioning from btrfs to xfs for ppc64le
   * getinstdisk now supports OS install on nvme disks
 
