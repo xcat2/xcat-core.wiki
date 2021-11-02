@@ -1,4 +1,4 @@
-# 2.16.3 Release Notes (under development)
+# 2.16.3 Release Notes (November 2021)
 
 ## Highlighted Functions and Changes in Behavior
 
