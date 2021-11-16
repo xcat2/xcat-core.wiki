@@ -1,4 +1,4 @@
-# 2.16.3 Release Notes (planned for November 2021)
+# 2.16.3 Release Notes (November 17 2021)
 
 ## Highlighted Functions and Changes in Behavior
 
@@ -8,11 +8,21 @@
  
 * RHEL 8.4
 
+* Beta support for Oracle Linux 8.4 and Rocky Linux 8.4
+
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
 #### Highlighted Changes
 
- *
+ * Updated xCAT Genesis Base (xCAT-genesis-base-ppc64-2.16.3) to support IBM Power System AC922 servers out of the box and no longer require rebuilding after installation
+
+ * Virtual Machine QEMU-KVM machine type can now be configured via vmothersetting=machine
+
+ * xNBA has been updated to an iPXE 1.21.1 base
+
+ * xCAT Genesis boot for x86_64 updated to no longer use elilo during UEFI boot
+
+ * Improvements to the logic for disabling firewalld during node installation on RHEL 8
 
 ## xCAT Documentation
 
@@ -36,18 +46,18 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 #### Hardware Platforms and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
-| IBM Power System AC922      |   RHEL 8.3             |
+| IBM Power System AC922      |   RHEL 8.4             |
 | IBM Power System AC922      |   RHEL 8.2             |
 | IBM Power System AC922      |   RHEL 7.6-Alt         |
 | IBM Power System AC922      |   SLES 15.1            |
 | IBM Power System AC922      |   Ubuntu 18.04.2       | 
-| IBM Power System S822LC     |   RHEL 8.3             |  
+| IBM Power System S822LC     |   RHEL 8.4             |
 | IBM Power System S822LC     |   RHEL 8.2             |  
 | IBM Power System S822LC     |   RHEL 7.7             |  
 | IBM Power System S822LC     |   SLES 12.4            |  
 | IBM Power System S822LC     |   Ubuntu 18.04.2       | 
 | IBM Power System S822LC     |   Ubuntu 16.04.5       | 
-| IBM iDataPlex M4 DX360      |   RHEL 8.3             |
+| IBM iDataPlex M4 DX360      |   RHEL 8.4             |
 | IBM iDataPlex M4 DX360      |   RHEL 8.2             |
 | IBM iDataPlex M4 DX360      |   RHEL 7.6             |
 | IBM iDataPlex M4 DX360      |   SLES 15.2            |
