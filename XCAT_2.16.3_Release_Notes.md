@@ -24,7 +24,7 @@
 
  * Improvements to the logic for disabling firewalld during node installation on RHEL 8
 
- * Improvements to go-xcat to display more accurate "In Repository" information on rpm based systems
+ * Improvements to go-xcat to display more accurate "In Repository" information on RHEL based systems
 
 ## xCAT Documentation
 
