@@ -8,8 +8,9 @@ Note: this wiki is only for release information, and security notices.  xCAT use
 
 | Version       | Release Notes | Issues |
 | ------------- |---------------|-----------------|
-| 2.16.3 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/49?closed=1) |
-| 2.16.2 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/48?closed=1) |
+| 2.16.4 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.4_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/50?closed=1) |
+| 2.16.3 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/49?closed=1) |
+| 2.16.2        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/48?closed=1) |
 | 2.16.1        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.1_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/47?closed=1) |
 | 2.16          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/46?closed=1) |
 | 2.15.1        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.15.1_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/45?closed=1) |
