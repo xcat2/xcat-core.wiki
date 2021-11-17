@@ -1,4 +1,5 @@
 ## News
+  * Nov 17, 2021: [xCAT 2.16.3](XCAT_2.16.3_Release_Notes) released.
   * May 25, 2021: [xCAT 2.16.2](XCAT_2.16.2_Release_Notes) released.
   * Nov 06, 2020: [xCAT 2.16.1](XCAT_2.16.1_Release_Notes) released.
   * Jun 17, 2020: [xCAT 2.16](XCAT_2.16_Release_Notes) released.
