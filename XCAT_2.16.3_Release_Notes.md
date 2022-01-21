@@ -45,7 +45,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 ## Test Environment
 #### Hardware Platforms and Operating Systems which have been verified:
-| Hardware  Platform          | Operation System       | 
+| Hardware  Platform          | Operating System       | 
 |-----------------------------|------------------------|
 | IBM Power System AC922      |   RHEL 8.4             |
 | IBM Power System AC922      |   RHEL 8.2             |
