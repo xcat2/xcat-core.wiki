@@ -8,7 +8,7 @@
  
 * RHEL8.5
 
-* SLES15 SP3 on x86
+* Beta support for SLES15 SP3
 
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
