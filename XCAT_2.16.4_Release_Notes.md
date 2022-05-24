@@ -6,13 +6,15 @@
 
 #### Operating System Support
  
-* 
+* RHEL8.5
+
+* SLES15 SP3 on x86
 
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
 #### Highlighted Changes
 
- * 
+ * OpenBMC Python framework support on RHEL 8
 
 ## xCAT Documentation
 
@@ -36,20 +38,24 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 #### Hardware Platforms and Operating Systems which have been verified:
 | Hardware  Platform          | Operation System       | 
 |-----------------------------|------------------------|
+| IBM Power System AC922      |   RHEL 8.5             |
 | IBM Power System AC922      |   RHEL 8.4             |
 | IBM Power System AC922      |   RHEL 8.2             |
 | IBM Power System AC922      |   RHEL 7.6-Alt         |
 | IBM Power System AC922      |   SLES 15.1            |
-| IBM Power System AC922      |   Ubuntu 18.04.2       | 
+| IBM Power System AC922      |   Ubuntu 18.04.2       |
+| IBM Power System S822LC     |   RHEL 8.5             |
 | IBM Power System S822LC     |   RHEL 8.4             |
 | IBM Power System S822LC     |   RHEL 8.2             |  
 | IBM Power System S822LC     |   RHEL 7.7             |  
 | IBM Power System S822LC     |   SLES 12.4            |  
 | IBM Power System S822LC     |   Ubuntu 18.04.2       | 
-| IBM Power System S822LC     |   Ubuntu 16.04.5       | 
+| IBM Power System S822LC     |   Ubuntu 16.04.5       |
+| IBM iDataPlex M4 DX360      |   RHEL 8.5             | 
 | IBM iDataPlex M4 DX360      |   RHEL 8.4             |
 | IBM iDataPlex M4 DX360      |   RHEL 8.2             |
 | IBM iDataPlex M4 DX360      |   RHEL 7.6             |
+| IBM iDataPlex M4 DX360      |   SLES 15.3            |
 | IBM iDataPlex M4 DX360      |   SLES 15.2            |
 | IBM iDataPlex M4 DX360      |   SLES 12.4            |
 | IBM iDataPlex M4 DX360      |   Ubuntu 18.04.2       |
