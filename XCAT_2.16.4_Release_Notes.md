@@ -15,6 +15,8 @@
 #### Highlighted Changes
 
  * OpenBMC Python framework support on RHEL 8
+ 
+ * Alpha support for provisioning diskful X86 compute node with Ubuntu 20.04. For restrictions and workarounds see https://github.com/xcat2/xcat-core/pull/6975
 
 ## xCAT Documentation
 
