@@ -1,4 +1,4 @@
-# 2.16.4 Release Notes (Draft)
+# 2.16.4 Release Notes (June 20 2022)
 
 ## Highlighted Functions and Changes in Behavior
 
