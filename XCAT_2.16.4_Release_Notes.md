@@ -6,15 +6,19 @@
 
 #### Operating System Support
  
-* RHEL8.5
+* RHEL 8.5
 
-* Beta support for SLES15 SP3
+* Beta support for SLES15 SP3, Oracle Linux 8.5, and Rocky Linux 8.5
 
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
 #### Highlighted Changes
 
  * OpenBMC Python framework support on RHEL 8
+
+ * Documentation and test case improvements
+
+ * ed25519 ssh host key improvements
  
  * Alpha support for provisioning diskful X86 compute node with Ubuntu 20.04. For restrictions and workarounds see https://github.com/xcat2/xcat-core/pull/6975
 
