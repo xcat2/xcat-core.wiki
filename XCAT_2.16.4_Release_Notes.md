@@ -27,8 +27,8 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 
 * xcat-core  
 
-  - RHEL/SLES - [xcat-core-2.16.4-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap)
-  - Ubuntu    - [xcat-core-2.16.4-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap)
+  - RHEL/SLES - [xcat-core-2.16.4-linux.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Linux/core-snap/xcat-core-2.16.4-linux.tar.bz2)
+  - Ubuntu    - [xcat-core-2.16.4-ubuntu.tar.bz2](https://xcat.org/files/xcat/xcat-core/devel/Ubuntu/core-snap/xcat-core-2.16.4-ubuntu.tar.bz2)
 
 
 * xcat-dep 
