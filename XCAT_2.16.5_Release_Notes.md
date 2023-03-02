@@ -1,4 +1,4 @@
-# 2.16.5 Release Notes (Draft)
+# 2.16.5 Release Notes (March 8, 2023)
 
 ## Highlighted Functions and Changes in Behavior
 
