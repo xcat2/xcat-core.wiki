@@ -53,7 +53,7 @@ xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
 | IBM iDataPlex M4 DX360      |   RHEL 8.4             |
 | IBM iDataPlex M4 DX360      |   RHEL 7.6             |
 | IBM iDataPlex M4 DX360      |   SLES 15.4            |
-| IBM iDataPlex M4 DX360      |   SLES 12.4            |
+| IBM iDataPlex M4 DX360      |   SLES 12.5            |
 | IBM iDataPlex M4 DX360      |   Ubuntu 18.04.2       |
 | IBM iDataPlex M4 DX360      |   Ubuntu 16.04.6       | 
 
