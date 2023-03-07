@@ -17,6 +17,8 @@
  
 #### Highlighted Changes
 
+* Support for AppStream Modules on RHEL8
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
