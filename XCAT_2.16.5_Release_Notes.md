@@ -13,13 +13,13 @@
 
 * Alpha support for RHEL 9.0
 
-* Alpha support for deploying diskfull Ubuntu 20.04.1 compute node using "legacy" installer
-
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
 #### Highlighted Changes
 
 * Support for AppStream Modules on RHEL8
+
+* Documentation and test case improvements
 
 ## xCAT Documentation
 
