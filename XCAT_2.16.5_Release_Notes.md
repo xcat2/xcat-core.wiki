@@ -9,7 +9,7 @@
 
 * RHEL 8.6
 
-* Beta support for SLES15 SP4, Oracle Linux 8.5, and Rocky Linux 8.5
+* Beta support for SLES12.5, SLES15 SP4, Oracle Linux 8.5, and Rocky Linux 8.5
 
 * Alpha support for RHEL 9.0
 
