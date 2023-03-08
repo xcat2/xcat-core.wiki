@@ -6,7 +6,6 @@
 
 #### Operating System Support
 
-
 * RHEL 8.6
 
 * Beta support for SLES12 SP5, SLES15 SP4, Oracle Linux 8.5, Rocky Linux 8.5 and Alma Linux 8.6
@@ -31,10 +30,13 @@
 
 * Enable go-xcat to insall xCAT on Alma Linux
 
+## Security Advisory
+
+* xCAT 2.16.5 contains the fix for [CVE-2023-27486 Insufficient authorization validation between zones when xCAT zones are enabled](https://github.com/xcat2/xcat-core/security/advisories/GHSA-hpxg-7428-6jvv) 
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
-
 
 ## Download xCAT
 
