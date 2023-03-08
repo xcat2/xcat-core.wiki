@@ -21,6 +21,16 @@
 
 * Documentation and test case improvements
 
+* Add force option to update_mlnx_adapter_firmware script
+
+* Changed KVM virtual machine default audio support from ac97 to ich6
+
+* mknb: Correctly specify initrd file when generating netboot configs
+
+* Improve packimage time zone handling when osimage does not contain an exlist
+
+* Enable go-xcat to insall xCAT on Alma Linux
+
 ## xCAT Documentation
 
 xCAT documentation is hosted on ReadTheDocs:  http://xcat-docs.readthedocs.io/
