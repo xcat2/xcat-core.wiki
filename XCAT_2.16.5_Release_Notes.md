@@ -10,7 +10,7 @@
 
 * Beta support for SLES12 SP5, SLES15 SP4, Oracle Linux 8.5, Rocky Linux 8.5 and Alma Linux 8.6
 
-* Alpha support for RHEL 9.0. See: https://github.com/xcat2/xcat-core/issues/7416
+* Alpha support for RHEL 9.0. See: [RHEL 9 support](https://github.com/xcat2/xcat-core/issues/7416)
 
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
