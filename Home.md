@@ -2,7 +2,7 @@ xCAT is an open-source tool for automating deployment, scaling, and management o
 
 xCAT offers complete management for HPC clusters, RenderFarms, Grids, WebFarms, Online Gaming Infrastructure, Clouds, Datacenters etc. xCAT provides an extensible framework that is based on years of system administration best practices and experiences. It is agile, extensible and powerful.
 
-### _NOTE: On September 1, 2023, the xCAT maintainers announced the archive of the project on December 1, 2023. In response to that announcement, members of the xCAT community have expressed interest in continuing the project and are in the process of forming a plan to maintain the project into the future. In light of these developments, the xCAT project will not be archived on December 1, 2023 in order to allow the community time to develop a plan for future stewardship of the project._
+### _NOTE: The next release will be 2.17, the first non-IBM release, to be released by the xCA    T consortium._
 
 Note: this wiki is only for release information, and security notices.  xCAT user documentation is at [ReadTheDocs](http://xcat-docs.readthedocs.io/)
 
