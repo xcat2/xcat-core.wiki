@@ -6,9 +6,20 @@
 
 #### Operating System Support
 
+* RHEL/Alma/Rocky 9.4
+* RHEL/Alma/Rocky 8.10
 * For complete list of supported operating systems see [xCAT2 Release Information](https://xcat-docs.readthedocs.io/en/latest/overview/xcat2_release.html) and [Compute node support matrix](https://xcat-docs.readthedocs.io/en/latest/advanced/mixed_cluster/support_matrix.html)
  
 #### Highlighted Changes
+
+* Support for newer IPMI ciphers
+* Alpha support for aarch64 (requires manual setup of qemu-user-static and grub2)
+* Support for building stateless images for ppc64le and aarch64 on x86_64 management node (requires manual setup of qemu-user-static and grub2)
+* grub2 boot support for x86_64 and aarch64
+* Support for macvtap VM nics
+* Improve EL 9 support (especially confignetwork)
+* Improve Dell/Supermicro BMC support
+* Genesis fixes
 
 ## xCAT Documentation
 
