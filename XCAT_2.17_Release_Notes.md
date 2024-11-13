@@ -13,9 +13,9 @@
 #### Highlighted Changes
 
 * Support for newer IPMI ciphers
-* Alpha support for aarch64 (requires manual setup of qemu-user-static and grub2)
-* Support for building stateless images for ppc64le and aarch64 on x86_64 management node (requires manual setup of qemu-user-static and grub2)
-* grub2 boot support for x86_64 and aarch64
+* Alpha support for aarch64 (requires manual setup of [qemu-user-static](https://xcat-docs.readthedocs.io/en/stable/advanced/mixed_cluster/building_stateless_images.html#cross-build-ppc64-aarch64-stateless-statelite-image-on-x86-64-management-node) and [grub2](https://xcat-docs.readthedocs.io/en/stable/guides/install-guides/yum/grub2.html))
+* Support for building stateless images for ppc64le and aarch64 on x86_64 management node (requires manual setup of [qemu-user-static](https://xcat-docs.readthedocs.io/en/stable/advanced/mixed_cluster/building_stateless_images.html#cross-build-ppc64-aarch64-stateless-statelite-image-on-x86-64-management-node) and [grub2](https://xcat-docs.readthedocs.io/en/stable/guides/install-guides/yum/grub2.html))
+* [grub2 boot support](https://xcat-docs.readthedocs.io/en/stable/guides/install-guides/yum/grub2.html) for x86_64 and aarch64
 * Support for macvtap VM nics
 * Improve EL 9 support (especially confignetwork)
 * Improve Dell/Supermicro BMC support
