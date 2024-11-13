@@ -1,4 +1,4 @@
-# 2.17 Release Notes (TBD)
+# 2.17 Release Notes (November 13, 2024)
 
 ## Highlighted Functions and Changes in Behavior
 
