@@ -2,7 +2,7 @@ xCAT is an open-source tool for automating deployment, scaling, and management o
 
 xCAT offers complete management for HPC clusters, RenderFarms, Grids, WebFarms, Online Gaming Infrastructure, Clouds, Datacenters etc. xCAT provides an extensible framework that is based on years of system administration best practices and experiences. It is agile, extensible and powerful.
 
-### _NOTE: The next release will be 2.17, the first non-IBM release, to be released by the xCA    T consortium._
+### _NOTE: Release 2.17 is the first non-IBM release released by the xCAT consortium._
 
 Note: this wiki is only for release information, and security notices.  xCAT user documentation is at [ReadTheDocs](http://xcat-docs.readthedocs.io/)
 
@@ -12,8 +12,8 @@ Note: this wiki is only for release information, and security notices.  xCAT use
 
 | Version       | Release Notes | Issues |
 | ------------- |---------------|-----------------|
-| 2.17 (development) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.17_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/53?closed=1) |
-| 2.16.5 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.5_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/51?closed=1) |
+| 2.17 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.17_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/53?closed=1) |
+| 2.16.5        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.5_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/51?closed=1) |
 | 2.16.4        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.4_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/50?closed=1) |
 | 2.16.3        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.3_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/49?closed=1) |
 | 2.16.2        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.2_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/48?closed=1) |
