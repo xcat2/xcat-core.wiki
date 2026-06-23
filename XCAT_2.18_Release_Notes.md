@@ -1,4 +1,4 @@
-# xCAT 2.18 Release Notes
+# xCAT 2.18 Release Notes (June 22, 2026)
 
 xCAT 2.18.0 was released on June 22, 2026. This release brings full support for
 Enterprise Linux 10 (RHEL 10 / AlmaLinux 10) on x86_64, along with a large set of
