@@ -15,11 +15,12 @@ Complete OS support details are available in the
 and the Compute node support matrix documentation.
 
 Only EL10 packages are being provided as part of this release but this was a major
-update the underlying depencies xCAT uses, our goal is to support the
+update the underlying depencies xCAT uses, supporting the
 following targets
 
 Platform | Arch
 ---|---
+EL8 | x86_64, ppc64le
 EL9 | x86_64, ppc64le
 EL10 | x86_64, ppc64le
 Ubuntu 22.04 LTS | x86_64, ppc64el
@@ -100,20 +101,23 @@ Linux 10 toolchains and runtime components:
 
 ## Download xCAT
 
-xCAT 2.18.0 for Enterprise Linux 10 is distributed as signed **yum repositories**:
+xCAT 2.18.0 for Enterprise Linux 8, 9, 10 is distributed as signed **yum repositories**:
 
-- **xcat-core:** <https://xcat.org/files/xcat/repos/yum/2.18/rc1/>
-- **xcat-dep:** <https://xcat.org/files/xcat/repos/yum/devel/xcat-dep/rh10/x86_64/>
+- **xcat-core:** <https://xcat.org/files/xcat/repos/yum/2.18/xcat-core/>
+- **xcat-dep/rh10** <https://xcat.org/files/xcat/repos/yum/latest/xcat-dep/rh10/>
+- **xcat-dep/rh9** <https://xcat.org/files/xcat/repos/yum/latest/xcat-dep/rh9/>
+- **xcat-dep/rh10** <https://xcat.org/files/xcat/repos/yum/latest/xcat-dep/rh8/>
+
 
 Example `/etc/yum.repos.d/xcat-core.repo`:
 
 ```ini
 [xcat-core]
 name=xCAT 2.18 Core
-baseurl=https://xcat.org/files/xcat/repos/yum/2.18/rc1/
+baseurl=https://xcat.org/files/xcat/repos/yum/2.18/xcat-core/
 enabled=1
 gpgcheck=1
-gpgkey=https://xcat.org/files/xcat/repos/yum/2.18/rc1/repodata/repomd.xml.key
+gpgkey=https://xcat.org/files/xcat/repos/yum/2.18/xcat-core/repodata/repomd.xml.key
 ```
 
 Then:
