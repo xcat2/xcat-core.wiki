@@ -167,7 +167,7 @@ ppc64le (KVM), covering BIOS and UEFI, stateless and stateful:
 
 ## Key Issues Resolved
 
-## [Pull Requests](https://github.com/xcat2/xcat-core/pulls?q=is%3Apr+milestone%3A2.18+is%3Aclosed+) and [Issues](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue%20milestone%3A2.18%20is%3Aclosed) Resolved
+[Pull Requests](https://github.com/xcat2/xcat-core/pulls?q=is%3Apr+milestone%3A2.18+is%3Aclosed+) and [Issues](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue%20milestone%3A2.18%20is%3Aclosed) Resolved
 
 ## Documentation
 
