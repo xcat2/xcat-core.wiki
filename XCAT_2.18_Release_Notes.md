@@ -165,6 +165,10 @@ ppc64le (KVM), covering BIOS and UEFI, stateless and stateful:
 | Ubuntu 24.04 LTS | x86_64, ppc64le | Kea 2.4.1 |
 | Ubuntu 26.04 LTS | x86_64 | Kea 3.0.3 |
 
+## Key Issues Resolved
+
+## [Pull Requests](https://github.com/xcat2/xcat-core/pulls?q=is%3Apr+milestone%3A2.18+is%3Aclosed+) and [Issues](https://github.com/xcat2/xcat-core/issues?q=is%3Aissue%20milestone%3A2.18%20is%3Aclosed) Resolved
+
 ## Documentation
 
 Complete documentation is hosted at <https://xcat-docs.readthedocs.io/>.
