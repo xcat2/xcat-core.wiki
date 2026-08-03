@@ -132,27 +132,6 @@ The complete source change set is in the
 
 No 2.18.2 offline tarball bundle was published with this GitHub release. Use
 the signed yum repositories above or the source archives from GitHub.
-
-## Full Provisioning Test
-
-A fresh management node and compute node were validated end to end in KVM:
-
-| Platform | Arch | Node | Deployment |
-|---|---|---|---|
-| Rocky Linux 9.7 | x86_64 | Management | n/a |
-| Rocky Linux 9.7 | x86_64 | Compute | stateful |
-
-## DHCP Backend Tests
-
-The Kea path involved in the reported provisioning failure was retested from
-firmware boot through xNBA, Anaconda, postscripts, static network setup, and
-final install status. The compute node completed provisioning with its xCAT
-reservation rather than a dynamic address.
-
-| Platform | Arch | DHCP backend | Boot path |
-|---|---|---|---|
-| Rocky Linux 9.7 | x86_64 | Kea | xNBA, stateful |
-
 ## Key Issues Resolved
 
 [Pull Requests included in xCAT 2.18.2](https://github.com/xcat2/xcat-core/compare/2.18.0...2.18.2)
