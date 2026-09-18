@@ -1,9 +1,6 @@
 # xCAT 2.19.0
 
-1136 commits and 181 merged pull requests since 2.18.2.
-
-Two changes define this release: Genesis is now built with OpenEmbedded and shipped as packages,
-and riscv64 is a supported architecture for both management and compute nodes.
+This release has carries two main improvements: *Genesis* is now built with *OpenEmbedded* and shipped as packages, and *riscv64* is now supported for both management and compute nodes.
 
 ## Genesis is built with OpenEmbedded
 
