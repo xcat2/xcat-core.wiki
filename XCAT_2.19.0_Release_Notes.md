@@ -81,19 +81,6 @@ compute node gets a lease:
 - #7855 `makedns` leaves records behind because named cannot verify its own TSIG key
 - #7839 a compute node cannot resolve the management node by short name
 
-## Upgrading
-
-**The `latest` dependency channel no longer serves every platform 2.18 served.** `latest/xcat-dep`
-now points at 2.19, which carries `rh8`, `rh9`, `rh10` and `common` for yum, and `jammy`, `noble`,
-`resolute` for apt. These are gone from `latest`:
-
-| Platform | Where it still exists |
-|---|---|
-| RHEL 7 | `repos/yum/2.18/xcat-dep/rh7` |
-| Ubuntu 20.04 (focal) | `repos/apt/2.18/xcat-dep` |
-
-If you run one of those, pin the repository at the `2.18` URL instead of `latest`.
-
 ## Installation
 
 ### EL (RHEL, AlmaLinux, Rocky 8, 9 and 10)
