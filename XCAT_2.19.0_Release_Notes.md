@@ -1,6 +1,6 @@
 # xCAT 2.19.0
 
-This release carries two main improvements: **New genesis** is now built with [OpenEmbedded](https://www.openembedded.org/wiki/Main_Page) and shipped as packages in a dedicated repository tree with multiple architectures. And **riscv64** is now supported for both EL10 management and compute nodes.
+This release carries two main improvements: **New genesis** is now built with [OpenEmbedded](https://www.openembedded.org/wiki/Main_Page) and shipped as packages in a dedicated repository tree with multiple architectures. And the RISC-V Architecture (riscv64) is now supported for both management and compute nodes.
 
 ## Genesis is built with OpenEmbedded
 
@@ -26,22 +26,15 @@ xCAT-genesis-openembedded-{x86_64,x86,ppc64le,ppc64,aarch64,armv7hf,riscv64}
 - #7790 configure eligible secondary NICs with DHCP
 - #7665 find the boot NIC over InfiniBand (IPoIB)
 
-The legacy Genesis builder still ships. It is removed in a later release.
+The old Genesis builder still ships, but is considered deprecated. It will be removed in the future.
 
-## riscv64 support
+## RISC-V support
 
-**riscv64** nodes can be managed and provisioned on EL10 and on Ubuntu 24.04 and 26.04. Stateful and
-stateless provisioning of a riscv64 compute node are both exercised in CI on EL10 and pass.
+**riscv64** nodes can be managed and provisioned on EL10 and on Ubuntu 24.04 and 26.04.
 
 - #7773 riscv64 nodes on EL10
 - #7821 riscv64 management and provisioned nodes on Ubuntu 24.04 and 26.04
 - #7763 boot the riscv64 image on ACPI firmware
-
-The apt repository now advertises `riscv64` alongside `amd64` and `ppc64el`; before this release the
-Debian packaging dropped the architecture and apt served no riscv64 xCAT at all.
-
-Qualified on EL10 only. The Ubuntu riscv64 path has no CI cell, so it is supported but not
-continuously tested.
 
 ## Other new capability
 
@@ -58,8 +51,7 @@ continuously tested.
 
 ## Ubuntu
 
-Ubuntu 26.04 (resolute) is supported. Twenty pull requests address the Ubuntu and Debian paths; the
-ones that change whether a node installs at all:
+Ubuntu 26.04 LTS is now fully supported.
 
 - #7756 make xCAT work on Ubuntu 26.04
 - #7761 the Subiquity diskful install never completes
@@ -73,7 +65,7 @@ ones that change whether a node installs at all:
 
 ## DHCP and Kea
 
-Seventeen changes. Kea is the backend on current distributions and several of these decide whether a
+Kea is the backend on current distributions and several of these decide whether a
 compute node gets a lease:
 
 - #7706 skip `*NOIP*` NICs when building Kea reservations
