@@ -1,4 +1,4 @@
-# xCAT 2.19.0
+# xCAT 2.19
 
 This release carries two main improvements: **New genesis** is now built with [OpenEmbedded](https://www.openembedded.org/wiki/Main_Page) and shipped as packages in a dedicated repository tree with multiple architectures. And the RISC-V Architecture (riscv64) is now supported for both management and compute nodes.
 
