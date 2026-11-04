@@ -90,12 +90,12 @@ The core suites are `focal`, `jammy`, `noble` and `resolute`, each with one comp
 ```sh
 curl -fsSL https://xcat.org/files/xcat/repos/apt/2.19/xcat-core/apt.key \
   | gpg --dearmor -o /usr/share/keyrings/xcat-core.gpg
-curl -fsSL https://xcat.org/files/xcat/repos/apt/latest/xcat-dep/apt.key \
+curl -fsSL https://xcat.org/files/xcat/repos/apt/2.19/xcat-dep/apt.key \
   | gpg --dearmor -o /usr/share/keyrings/xcat-dep.gpg
 codename=$(. /etc/os-release && echo "$VERSION_CODENAME")
 cat > /etc/apt/sources.list.d/xcat.list <<EOF
 deb [signed-by=/usr/share/keyrings/xcat-core.gpg] https://xcat.org/files/xcat/repos/apt/2.19/xcat-core $codename main
-deb [signed-by=/usr/share/keyrings/xcat-dep.gpg] https://xcat.org/files/xcat/repos/apt/latest/xcat-dep $codename main
+deb [signed-by=/usr/share/keyrings/xcat-dep.gpg] https://xcat.org/files/xcat/repos/apt/2.19/xcat-dep $codename main
 EOF
 apt-get update
 apt-get install -y xcat
