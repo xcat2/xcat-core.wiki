@@ -14,9 +14,6 @@ Note: this wiki is only for release information, and security notices.  xCAT use
 | ------------- |---------------|-----------------|
 | 2.20 (stable) | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.20_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/59?closed=1) |
 | 2.19          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.19_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/56?closed=1) |
-- test_sidebar.md: add this as the first line under ## News:
-  * Nov 13, 2026: [xCAT 2.20](XCAT_2.20_Release_Notes) released.
-XCAT_2.19_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/56?closed=1) |
 | 2.18          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.18_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/55?closed=1) |
 | 2.17          | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.17_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/53?closed=1) |
 | 2.16.5        | [Release Notes](https://github.com/xcat2/xcat-core/wiki/XCAT_2.16.5_Release_Notes) | [Closed Issues/PR](https://github.com/xcat2/xcat-core/milestone/51?closed=1) |
