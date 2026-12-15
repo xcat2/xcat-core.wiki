@@ -1,5 +1,8 @@
 # xCAT 2.20
 
+> Looking for the current maintenance release? See the
+> [xCAT 2.20.1 release notes](XCAT_2.20.1_Release_Notes).
+
 xCAT 2.20 adds IPv6-only provisioning, openEuler LTS, openSUSE Leap 15.6 and SELinux on the
 management node. x86_64 nodes can now boot with the upstream iPXE loader and
 UEFI Secure Boot, and stateless root images can be distributed over UFTP multicast.
@@ -130,8 +133,8 @@ The `xCAT-release` package configures the `latest` channel, not `2.20`.
 
 ```sh
 cd /etc/yum.repos.d
-curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-core/openeuler20.03sp4/x86_64/xcat-core.repo
-curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-dep/openeuler20.03sp4/x86_64/xcat-dep.repo
+curl -fsSO https://xcat.org/files/xcat/repos/openeuler/2.20/xcat-core/openeuler20.03sp4/x86_64/xcat-core.repo
+curl -fsSO https://xcat.org/files/xcat/repos/openeuler/2.20/xcat-dep/openeuler20.03sp4/x86_64/xcat-dep.repo
 curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-dep/common/xcat-dep-common.repo
 dnf install -y xCAT
 ```
@@ -140,8 +143,8 @@ dnf install -y xCAT
 
 ```sh
 cd /etc/yum.repos.d
-curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-core/openeuler22.03sp4/x86_64/xcat-core.repo
-curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-dep/openeuler22.03sp4/x86_64/xcat-dep.repo
+curl -fsSO https://xcat.org/files/xcat/repos/openeuler/2.20/xcat-core/openeuler22.03sp4/x86_64/xcat-core.repo
+curl -fsSO https://xcat.org/files/xcat/repos/openeuler/2.20/xcat-dep/openeuler22.03sp4/x86_64/xcat-dep.repo
 curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-dep/common/xcat-dep-common.repo
 dnf install -y xCAT
 ```
@@ -150,8 +153,8 @@ dnf install -y xCAT
 
 ```sh
 cd /etc/yum.repos.d
-curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-core/openeuler24.03sp4/x86_64/xcat-core.repo
-curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-dep/openeuler24.03sp4/x86_64/xcat-dep.repo
+curl -fsSO https://xcat.org/files/xcat/repos/openeuler/2.20/xcat-core/openeuler24.03sp4/x86_64/xcat-core.repo
+curl -fsSO https://xcat.org/files/xcat/repos/openeuler/2.20/xcat-dep/openeuler24.03sp4/x86_64/xcat-dep.repo
 curl -fsSO https://xcat.org/files/xcat/repos/yum/2.20/xcat-dep/common/xcat-dep-common.repo
 dnf install -y xCAT
 ```
