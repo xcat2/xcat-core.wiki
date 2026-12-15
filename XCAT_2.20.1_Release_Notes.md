@@ -11,11 +11,10 @@ Only the core packages are new. No dependency package changed, so 2.20.1 install
 
 ### openEuler repositories move to repos/openeuler
 
-On openEuler, `go-xcat` and the repository files of `xCAT-release` named `repos/openeuler/...`,
-which did not exist, so `go-xcat` could not install xCAT. The openEuler `xcat-core` and `xcat-dep`
-repositories are now published under `repos/openeuler/2.20` and `repos/openeuler/latest`. See
-[#8109](https://github.com/xcat2/xcat-core/pull/8109), a backport of
-[#8091](https://github.com/xcat2/xcat-core/pull/8091).
+The openEuler core repositories under `repos/yum/{2.20,latest}/xcat-core/openeuler*` stay and serve
+2.20.1 too, so a 2.20.0 openEuler node updates with `dnf update`. The new `xCAT-release` then
+writes repository files that name `repos/openeuler/latest`. Use `repos/openeuler` for a new
+installation.
 
 The openEuler core repositories under `repos/yum/{2.20,latest}/xcat-core/openeuler*` are removed.
 A node installed from that path fails `dnf update` until its repository file names the new path:
