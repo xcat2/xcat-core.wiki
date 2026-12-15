@@ -1,3 +1,0 @@
-xCAT 2.20.1 is a maintenance release of the 2.20 series. The openEuler xcat-core and xcat-dep repositories move to repos/openeuler/, so go-xcat installs xCAT on openEuler again (#8109). The openEuler core repositories under repos/yum/ are removed: a node installed from that path must update its xcat-core.repo, as the release notes describe. Only the core packages are new; 2.20.1 installs against the xcat-dep repositories of 2.20.0.
-
-Release notes: https://github.com/xcat2/xcat-core/wiki/XCAT_2.20.1_Release_Notes
